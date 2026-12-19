@@ -102,7 +102,7 @@
 | [10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://zerojudge.tw/ShowProblem?problemid=a799) | ZeroJudge | a799 | 已完成 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [1. 成績指標.cpp](https://zerojudge.tw/ShowProblem?problemid=b964) | ZeroJudge | b964 | 已完成 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
-| [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
+| [00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [APCS 2017-0304-1秘密差.cpp](https://zerojudge.tw/ShowProblem?problemid=c290) | ZeroJudge | c290 | 已完成 | [zerojudge/c290.cpp](zerojudge/c290.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://zerojudge.tw/ShowProblem?problemid=c295) | ZeroJudge | c295 | 已完成 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://zerojudge.tw/ShowProblem?problemid=c461) | ZeroJudge | c461 | 已完成 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
