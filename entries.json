@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuheoo2hj7v",
+      "title": "電話客服中心 (重複題).cpp",
+      "filename": "電話客服中心 (重複題).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int code[26]={\n        10,11,12,13,14,15,16,17,34,\n        18,19,20,21,22,35,23,24,25,\n        26,27,28,29,32,30,31,33\n    };\n    string in;\n    while (cin>>in){\n        int base_sum=0;\n        for(int i=0;i<8;i++){\n            int digit=in[i]-'0';\n            int weight=8-i;\n            base_sum+=digit*weight;\n        }\n        base_sum+=(in[8]-'0');\n        for(int i=0;i<26;i++){\n            int d1=code[i]/10;\n            int d2=code[i]%10;\n            int total=d1*1+d2*9+base_sum;\n            if(total%10==0){\n                cout<<char('A'+i);\n            }\n        }\n        cout<<\"\\n\";\n    }\n}\n",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a054",
+      "notes": "同tcirc a002",
+      "created": 1797688651106,
+      "updated": 1797688651106
+    },
+    {
       "id": "emxuhc4f0bwdc",
       "title": "Sagit's 計分程式.cpp",
       "filename": "Sagit's 計分程式.cpp",

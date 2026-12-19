@@ -87,6 +87,7 @@
 | [平面圓形切割.cpp](https://zerojudge.tw/ShowProblem?problemid=a042) | ZeroJudge | a042 | 已完成 | [zerojudge/a042.cpp](zerojudge/a042.cpp) |
 | [空間切割.cpp](https://zerojudge.tw/ShowProblem?problemid=a044) | ZeroJudge | a044 | 已完成 | [zerojudge/a044.cpp](zerojudge/a044.cpp) |
 | [Sagit's 計分程式.cpp](https://zerojudge.tw/ShowProblem?problemid=a053) | ZeroJudge | a053 | 已完成 | [zerojudge/a053.cpp](zerojudge/a053.cpp) |
+| [電話客服中心 (重複題).cpp](https://zerojudge.tw/ShowProblem?problemid=a054) | ZeroJudge | a054 | 已完成 | [zerojudge/a054.cpp](zerojudge/a054.cpp) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
@@ -268,3 +269,9 @@ ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
 **心得**
 
 純遞迴通式
+
+### 電話客服中心 (重複題).cpp
+
+**心得**
+
+同tcirc a002
