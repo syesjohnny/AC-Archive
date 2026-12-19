@@ -11,9 +11,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a009",
-      "notes": "",
+      "notes": "ans.find(in[j])!=string::npos 可以ㄒ",
       "created": 1797685561224,
-      "updated": 1797685565606
+      "updated": 1797685577293
     },
     {
       "id": "emxufj0g6oxhk",

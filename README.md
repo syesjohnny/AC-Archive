@@ -207,3 +207,9 @@ python 的 len(a) 在 cpp 中用 a.size() 替代
 **心得**
 
 to_string 等價 python str()
+
+### 沒有手機的下課時間.cpp
+
+**心得**
+
+ans.find(in[j])!=string::npos 可以ㄒ
