@@ -7,6 +7,7 @@
 | [電話客服中心.cpp](https://judge.tcirc.tw/problem/a002) | TCIRC | a002 | 已完成 | [tcirc/a002.cpp](tcirc/a002.cpp) |
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
+| [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
 | [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
@@ -54,7 +55,6 @@
 | 習題 Q-1-2. 合成函數(2) (APCS201902).cpp | — | — | 已完成 | [unsorted/習題 Q-1-2. 合成函數(2) (APCS201902).cpp](unsorted/%E7%BF%92%E9%A1%8C%20Q-1-2.%20%E5%90%88%E6%88%90%E5%87%BD%E6%95%B8%282%29%20%28APCS201902%29.cpp) |
 | 該減肥了！.cpp | — | — | 已完成 | [unsorted/該減肥了！.cpp](unsorted/%E8%A9%B2%E6%B8%9B%E8%82%A5%E4%BA%86%EF%BC%81.cpp) |
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
-| 電腦教室.cpp | — | — | 已完成 | [unsorted/電腦教室.cpp](unsorted/%E9%9B%BB%E8%85%A6%E6%95%99%E5%AE%A4.cpp) |
 
 ## 問題與心得
 
