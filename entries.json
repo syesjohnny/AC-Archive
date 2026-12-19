@@ -268,12 +268,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint eval(){\n\tstring a;\n\tint x,y;\n\tcin>>a;\n\tif(a==\"f\"){\n\t\tx=eval();\n\t\treturn 2*x-1;\n\t}else if(a==\"g\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\treturn x+2*y-3;\n\t}else{\n\t\treturn stoi(a);\n\t}\n}\nint main(){\n\tcout<<eval();\n} \n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "AP325"
+      ],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968399,
-      "updated": 1797682010961
+      "updated": 1797683826877
     },
     {
       "id": "emxudfg9a5e88",
