@@ -11,7 +11,7 @@
 | [獨角蟲進化計算器.cpp](https://judge.tcirc.tw/problem/a005) | TCIRC | a005 | 已完成 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://judge.tcirc.tw/problem/a007) | TCIRC | a007 | 已完成 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [盈虧互補.cpp](https://judge.tcirc.tw/problem/a008) | TCIRC | a008 | 已完成 | [tcirc/a008.cpp](tcirc/a008.cpp) |
-| [沒有手機的下課時間.cpp](https://judge.tcirc.tw/problem/a009) | TCIRC | a009 | 未完成 | [tcirc/a009.cpp](tcirc/a009.cpp) |
+| [沒有手機的下課時間.cpp](https://judge.tcirc.tw/problem/a009) | TCIRC | a009 | 已完成 | [tcirc/a009.cpp](tcirc/a009.cpp) |
 | [加減乘除.cpp](https://judge.tcirc.tw/problem/a011) | TCIRC | a011 | 已完成 | [tcirc/a011.cpp](tcirc/a011.cpp) |
 | [Johnny B. Goode.cpp](https://judge.tcirc.tw/problem/a012) | TCIRC | a012 | 已完成 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://judge.tcirc.tw/problem/a013) | TCIRC | a013 | 已完成 | [tcirc/a013.cpp](tcirc/a013.cpp) |

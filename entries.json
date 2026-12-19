@@ -7,13 +7,15 @@
       "filename": "沒有手機的下課時間.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a,b,k;\n\tstring ans,in;\n\tcin>>ans;\n\tcin>>k;\n\tfor(int i=0;i<k;i++){\n\t\tcin>>in;\n\t\ta=0,b=0;\n\t    for(int j=0;j<4;j++){\n\t        if(in[j]==ans[j]){\n\t            a++;\n\t        }else if(ans.find(in[j])!=string::npos) {\n\t            b++;\n\t        }\n\t    }\n\t    cout<<a<<\"A\"<<b<<\"B\\n\";\n\t} \n}",
-      "status": "todo",
-      "tags": [],
+      "status": "done",
+      "tags": [
+        "tip"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a009",
       "notes": "ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面",
       "created": 1797685561224,
-      "updated": 1797685599629
+      "updated": 1797685605502
     },
     {
       "id": "emxufj0g6oxhk",
