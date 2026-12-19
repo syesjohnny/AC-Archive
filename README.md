@@ -19,6 +19,7 @@
 | [文文的求婚--續集 (Case 版).cpp](https://judge.tcirc.tw/problem/a028) | TCIRC | a028 | 已完成 | [tcirc/a028.cpp](tcirc/a028.cpp) |
 | [分組報告.cpp](https://judge.tcirc.tw/problem/a029) | TCIRC | a029 | 已完成 | [tcirc/a029.cpp](tcirc/a029.cpp) |
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
+| [山六九之旅.cpp](https://judge.tcirc.tw/problem/a031) | TCIRC | a031 | 已完成 | [tcirc/a031.cpp](tcirc/a031.cpp) |
 | [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [我愛偶數.cpp](https://judge.tcirc.tw/problem/a034) | TCIRC | a034 | 已完成 | [tcirc/a034.cpp](tcirc/a034.cpp) |
 | [伏林的三角地.cpp](https://judge.tcirc.tw/problem/a035) | TCIRC | a035 | 已完成 | [tcirc/a035.cpp](tcirc/a035.cpp) |
@@ -53,7 +54,6 @@
 | 上學去吧！.cpp | — | — | 已完成 | [unsorted/上學去吧！.cpp](unsorted/%E4%B8%8A%E5%AD%B8%E5%8E%BB%E5%90%A7%EF%BC%81.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
 | 小明的作業.cpp | — | — | 已完成 | [unsorted/小明的作業.cpp](unsorted/%E5%B0%8F%E6%98%8E%E7%9A%84%E4%BD%9C%E6%A5%AD.cpp) |
-| 山六九之旅.cpp | — | — | 已完成 | [unsorted/山六九之旅.cpp](unsorted/%E5%B1%B1%E5%85%AD%E4%B9%9D%E4%B9%8B%E6%97%85.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 
 ## 問題與心得
