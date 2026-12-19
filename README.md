@@ -54,6 +54,7 @@
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | [我變輕惹⁉︎⁈.cpp](https://judge.tcirc.tw/problem/b008) | TCIRC | b008 | 已完成 | [tcirc/b008.cpp](tcirc/b008.cpp) |
 | [姐妹校交流.cpp](https://judge.tcirc.tw/problem/b011) | TCIRC | b011 | 未完成 | [tcirc/b011.cpp](tcirc/b011.cpp) |
+| [不及格的危機.cpp](https://judge.tcirc.tw/problem/b012) | TCIRC | b012 | 未完成 | [tcirc/b012.cpp](tcirc/b012.cpp) |
 | [Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
@@ -61,7 +62,6 @@
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
-| 不及格的危機.cpp | — | — | 未完成 | [unsorted/不及格的危機.cpp](unsorted/%E4%B8%8D%E5%8F%8A%E6%A0%BC%E7%9A%84%E5%8D%B1%E6%A9%9F.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
@@ -216,3 +216,9 @@ to_string 等價 python str()
 **心得**
 
 ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
+
+### 不及格的危機.cpp
+
+**心得**
+
+雅ㄓㄡ
