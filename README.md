@@ -62,5 +62,5 @@
 
 **心得**
 
-cout<<fixed<<setprecision(n)<<x;
-可設定顯示經度
+1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
+2. c++
