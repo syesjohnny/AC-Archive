@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugvznou73p",
+      "title": "迴文.cpp",
+      "filename": "迴文.cpp",
+      "lang": "cpp",
+      "code": "#include <iostream>\n#include <string>\n\nusing namespace std;\nstring a,b;\nint main() {\n\tcin>>a;\n\tfor(int i=a.length()-1;i>=0;i--){\n\t\tb+=a[i];\n\t}\n\n\tif(a==b){\n\t\tcout<<\"yes\";\n\t}else{\n\t\tcout<<\"no\";\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a022",
+      "notes": "",
+      "created": 1797687778884,
+      "updated": 1797687778884
+    },
+    {
       "id": "emxugvdpyxpvm",
       "title": "大數運算.cpp",
       "filename": "大數運算.cpp",
