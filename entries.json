@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhrj9uh7sh",
+      "title": "排序.cpp",
+      "filename": "排序.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    while(cin>>n){\n        vector<int>b(n);\n        for(int i=0;i<n;i++)cin>>b[i];\n        sort(b.begin(),b.end());\n        for(int i=0;i<n;i++){\n            if(i)cout<<' ';\n            cout<<b[i];\n        }\n        cout<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a104",
+      "notes": "",
+      "created": 1797689250642,
+      "updated": 1797689250642
+    },
+    {
       "id": "emxuhpo7624cs",
       "title": "麥哲倫的陰謀.cpp",
       "filename": "麥哲倫的陰謀.cpp",
