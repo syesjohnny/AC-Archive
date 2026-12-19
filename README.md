@@ -8,6 +8,7 @@
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
+| [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | -我也愛偶數 (swap 版).cpp | — | — | 已完成 | [unsorted/-我也愛偶數 (swap 版).cpp](unsorted/-%E6%88%91%E4%B9%9F%E6%84%9B%E5%81%B6%E6%95%B8%20%28swap%20%E7%89%88%29.cpp) |
@@ -54,7 +55,6 @@
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
 | 電腦教室.cpp | — | — | 已完成 | [unsorted/電腦教室.cpp](unsorted/%E9%9B%BB%E8%85%A6%E6%95%99%E5%AE%A4.cpp) |
 | 電話客服中心.cpp | — | — | 已完成 | [unsorted/電話客服中心.cpp](unsorted/%E9%9B%BB%E8%A9%B1%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83.cpp) |
-| 電電的三角形.cpp | — | — | 已完成 | [unsorted/電電的三角形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E4%B8%89%E8%A7%92%E5%BD%A2.cpp) |
 
 ## 問題與心得
 
