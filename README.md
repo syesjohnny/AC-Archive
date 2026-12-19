@@ -55,3 +55,12 @@
 | 電電的三角形.cpp | — | — | 已完成 | [unsorted/電電的三角形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E4%B8%89%E8%A7%92%E5%BD%A2.cpp) |
 | 電電的強迫症.cpp | — | — | 已完成 | [unsorted/電電的強迫症.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E5%BC%B7%E8%BF%AB%E7%97%87.cpp) |
 | 電電的梯形.cpp | — | — | 已完成 | [unsorted/電電的梯形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E6%A2%AF%E5%BD%A2.cpp) |
+
+## 問題與心得
+
+### 糟糕，我發燒了！.cpp
+
+**心得**
+
+cout<<fixed<<setprecision(n)<<x;
+可ㄧ

@@ -41,9 +41,9 @@
       ],
       "issues": "",
       "source": "",
-      "notes": "",
+      "notes": "cout<<fixed<<setprecision(n)<<x;\n可ㄧ",
       "created": 1797681968417,
-      "updated": 1797682255924
+      "updated": 1797682262628
     },
     {
       "id": "emxudfg9s5wty",
