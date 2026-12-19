@@ -9,6 +9,7 @@
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [該減肥了！.cpp](https://judge.tcirc.tw/problem/a024) | TCIRC | a024 | 已完成 | [tcirc/a024.cpp](tcirc/a024.cpp) |
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
+| [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [買鉛筆.cpp](https://judge.tcirc.tw/problem/a042) | TCIRC | a042 | 已完成 | [tcirc/a042.cpp](tcirc/a042.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
@@ -54,7 +55,6 @@
 | 文文的求婚--續集 (EOF 版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (EOF 版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%28EOF%20%E7%89%88%29.cpp) |
 | 文文的求婚--續集 (n 行版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (n 行版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%28n%20%E8%A1%8C%E7%89%88%29.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
-| 班際籃球賽.cpp | — | — | 已完成 | [unsorted/班際籃球賽.cpp](unsorted/%E7%8F%AD%E9%9A%9B%E7%B1%83%E7%90%83%E8%B3%BD.cpp) |
 
 ## 問題與心得
 
