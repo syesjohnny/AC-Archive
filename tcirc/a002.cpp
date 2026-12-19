@@ -19,7 +19,7 @@ int main(){
             int d1=code[i]/10;
             int d2=code[i]%10;
             int total=d1*1+d2*9+base_sum;
-            if(total % 10 == 0){
+            if(total%10==0){
                 cout<<char('A'+i);
             }
         }
