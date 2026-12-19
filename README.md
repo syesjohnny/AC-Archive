@@ -13,6 +13,7 @@
 | [中華民國萬歲.cpp](https://judge.tcirc.tw/problem/a014) | TCIRC | a014 | 已完成 | [tcirc/a014.cpp](tcirc/a014.cpp) |
 | [妳那裡現在幾點了.cpp](https://judge.tcirc.tw/problem/a015) | TCIRC | a015 | 已完成 | [tcirc/a015.cpp](tcirc/a015.cpp) |
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
+| [BASIC 的 SGN 函數.cpp](https://judge.tcirc.tw/problem/a017) | TCIRC | a017 | 已完成 | [tcirc/a017.cpp](tcirc/a017.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [ㄑㄧˊ 數.cpp](https://judge.tcirc.tw/problem/a020) | TCIRC | a020 | 已完成 | [tcirc/a020.cpp](tcirc/a020.cpp) |
 | [三人行必有我師.cpp](https://judge.tcirc.tw/problem/a021) | TCIRC | a021 | 已完成 | [tcirc/a021.cpp](tcirc/a021.cpp) |
@@ -50,7 +51,6 @@
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | 0 與 1.cpp | — | — | 已完成 | [unsorted/0 與 1.cpp](unsorted/0%20%E8%88%87%201.cpp) |
 | 1.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
-| BASIC 的 SGN 函數.cpp | — | — | 已完成 | [unsorted/BASIC 的 SGN 函數.cpp](unsorted/BASIC%20%E7%9A%84%20SGN%20%E5%87%BD%E6%95%B8.cpp) |
 | a737.10041 - Vito's family.cpp | — | — | 已完成 | [unsorted/a737.10041 - Vito's family.cpp](unsorted/a737.10041%20-%20Vito%27s%20family.cpp) |
 | b043Queue 模板題.cpp | — | — | 已完成 | [unsorted/b043Queue 模板題.cpp](unsorted/b043Queue%20%E6%A8%A1%E6%9D%BF%E9%A1%8C.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
