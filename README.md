@@ -19,6 +19,7 @@
 | [買鉛筆.cpp](https://judge.tcirc.tw/problem/a042) | TCIRC | a042 | 已完成 | [tcirc/a042.cpp](tcirc/a042.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
+| [串串的強迫症.cpp](https://judge.tcirc.tw/problem/b004) | TCIRC | b004 | 已完成 | [tcirc/b004.cpp](tcirc/b004.cpp) |
 | [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
@@ -41,7 +42,6 @@
 | 三人行必有我師.cpp | — | — | 已完成 | [unsorted/三人行必有我師.cpp](unsorted/%E4%B8%89%E4%BA%BA%E8%A1%8C%E5%BF%85%E6%9C%89%E6%88%91%E5%B8%AB.cpp) |
 | 上學去吧！.cpp | — | — | 已完成 | [unsorted/上學去吧！.cpp](unsorted/%E4%B8%8A%E5%AD%B8%E5%8E%BB%E5%90%A7%EF%BC%81.cpp) |
 | 中華民國萬歲.cpp | — | — | 已完成 | [unsorted/中華民國萬歲.cpp](unsorted/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%90%AC%E6%AD%B2.cpp) |
-| 串串的強迫症.cpp | — | — | 已完成 | [unsorted/串串的強迫症.cpp](unsorted/%E4%B8%B2%E4%B8%B2%E7%9A%84%E5%BC%B7%E8%BF%AB%E7%97%87.cpp) |
 | 伏林的三角地.cpp | — | — | 已完成 | [unsorted/伏林的三角地.cpp](unsorted/%E4%BC%8F%E6%9E%97%E7%9A%84%E4%B8%89%E8%A7%92%E5%9C%B0.cpp) |
 | 分組報告.cpp | — | — | 已完成 | [unsorted/分組報告.cpp](unsorted/%E5%88%86%E7%B5%84%E5%A0%B1%E5%91%8A.cpp) |
 | 加減乘除.cpp | — | — | 已完成 | [unsorted/加減乘除.cpp](unsorted/%E5%8A%A0%E6%B8%9B%E4%B9%98%E9%99%A4.cpp) |
