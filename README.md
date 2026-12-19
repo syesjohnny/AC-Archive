@@ -27,6 +27,7 @@
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [山六九之旅.cpp](https://judge.tcirc.tw/problem/a031) | TCIRC | a031 | 已完成 | [tcirc/a031.cpp](tcirc/a031.cpp) |
 | [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
+| [hello, world.cpp](https://judge.tcirc.tw/problem/a033) | TCIRC | a033 | 已完成 | [tcirc/a033.cpp](tcirc/a033.cpp) |
 | [我愛偶數.cpp](https://judge.tcirc.tw/problem/a034) | TCIRC | a034 | 已完成 | [tcirc/a034.cpp](tcirc/a034.cpp) |
 | [伏林的三角地.cpp](https://judge.tcirc.tw/problem/a035) | TCIRC | a035 | 已完成 | [tcirc/a035.cpp](tcirc/a035.cpp) |
 | [我也愛偶數.cpp](https://judge.tcirc.tw/problem/a036) | TCIRC | a036 | 已完成 | [tcirc/a036.cpp](tcirc/a036.cpp) |
@@ -52,7 +53,6 @@
 | b043Queue 模板題.cpp | — | — | 已完成 | [unsorted/b043Queue 模板題.cpp](unsorted/b043Queue%20%E6%A8%A1%E6%9D%BF%E9%A1%8C.cpp) |
 | c123.00514 - Rails.cpp | — | — | 已完成 | [unsorted/c123.00514 - Rails.cpp](unsorted/c123.00514%20-%20Rails.cpp) |
 | f105.鐵路.cpp | — | — | 已完成 | [unsorted/f105.鐵路.cpp](unsorted/f105.%E9%90%B5%E8%B7%AF.cpp) |
-| hello, world.cpp | — | — | 已完成 | [unsorted/hello, world.cpp](unsorted/hello%2C%20world.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 
