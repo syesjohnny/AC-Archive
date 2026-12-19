@@ -58,6 +58,12 @@
 
 ## 問題與心得
 
+### BASIC 的 SGN 函數.cpp
+
+**心得**
+
+國小
+
 ### Johnny B. Goode.cpp
 
 **問題**
