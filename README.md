@@ -4,6 +4,7 @@
 
 | 題目 | 評測站 | 題號 | 狀態 | 檔案 |
 |---|---|---|---|---|
+| [電話客服中心.cpp](https://judge.tcirc.tw/problem/a002) | TCIRC | a002 | 已完成 | [tcirc/a002.cpp](tcirc/a002.cpp) |
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
@@ -54,7 +55,6 @@
 | 該減肥了！.cpp | — | — | 已完成 | [unsorted/該減肥了！.cpp](unsorted/%E8%A9%B2%E6%B8%9B%E8%82%A5%E4%BA%86%EF%BC%81.cpp) |
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
 | 電腦教室.cpp | — | — | 已完成 | [unsorted/電腦教室.cpp](unsorted/%E9%9B%BB%E8%85%A6%E6%95%99%E5%AE%A4.cpp) |
-| 電話客服中心.cpp | — | — | 已完成 | [unsorted/電話客服中心.cpp](unsorted/%E9%9B%BB%E8%A9%B1%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83.cpp) |
 
 ## 問題與心得
 
