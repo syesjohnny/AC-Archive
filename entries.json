@@ -111,9 +111,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a002",
-      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉ㄧ",
+      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-",
       "created": 1797681968412,
-      "updated": 1797683139238
+      "updated": 1797683147883
     },
     {
       "id": "emxudfg9lcuii",
