@@ -514,9 +514,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a039",
-      "notes": "max裡要套大瓜ㄏㄠ",
+      "notes": "max裡要套大括號",
       "created": 1797681968383,
-      "updated": 1797684446616
+      "updated": 1797684450504
     },
     {
       "id": "emxudfg8u2589",
@@ -527,7 +527,7 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "",
+      "source": "https://judge.tcirc.tw/problem/a022",
       "notes": "",
       "created": 1797681968382,
       "updated": 1797682047321
