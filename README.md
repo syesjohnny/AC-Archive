@@ -37,6 +37,7 @@
 | [買鉛筆.cpp](https://judge.tcirc.tw/problem/a042) | TCIRC | a042 | 已完成 | [tcirc/a042.cpp](tcirc/a042.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
+| [Hello,TCFSH!.cpp](https://judge.tcirc.tw/problem/b003) | TCIRC | b003 | 已完成 | [tcirc/b003.cpp](tcirc/b003.cpp) |
 | [串串的強迫症.cpp](https://judge.tcirc.tw/problem/b004) | TCIRC | b004 | 已完成 | [tcirc/b004.cpp](tcirc/b004.cpp) |
 | [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
@@ -47,7 +48,6 @@
 | 0 與 1.cpp | — | — | 已完成 | [unsorted/0 與 1.cpp](unsorted/0%20%E8%88%87%201.cpp) |
 | 1.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 | BASIC 的 SGN 函數.cpp | — | — | 已完成 | [unsorted/BASIC 的 SGN 函數.cpp](unsorted/BASIC%20%E7%9A%84%20SGN%20%E5%87%BD%E6%95%B8.cpp) |
-| Hello,TCFSH!.cpp | — | — | 已完成 | [unsorted/Hello,TCFSH!.cpp](unsorted/Hello%2CTCFSH%21.cpp) |
 | a737.10041 - Vito's family.cpp | — | — | 已完成 | [unsorted/a737.10041 - Vito's family.cpp](unsorted/a737.10041%20-%20Vito%27s%20family.cpp) |
 | b043Queue 模板題.cpp | — | — | 已完成 | [unsorted/b043Queue 模板題.cpp](unsorted/b043Queue%20%E6%A8%A1%E6%9D%BF%E9%A1%8C.cpp) |
 | c123.00514 - Rails.cpp | — | — | 已完成 | [unsorted/c123.00514 - Rails.cpp](unsorted/c123.00514%20-%20Rails.cpp) |
