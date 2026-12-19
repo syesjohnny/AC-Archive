@@ -197,3 +197,9 @@ python 的 len(a) 在 cpp 中用 a.size() 替代
 
 1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
 2. c++使用double更精準
+
+### 提款卡密碼.cpp
+
+**心得**
+
+to_string 等價 python str()

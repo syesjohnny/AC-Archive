@@ -11,9 +11,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a003",
-      "notes": "",
+      "notes": "to_string 等價 python str()",
       "created": 1797685300767,
-      "updated": 1797685309236
+      "updated": 1797685323678
     },
     {
       "id": "emxudfg9wnws5",
