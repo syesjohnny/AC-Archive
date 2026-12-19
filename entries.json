@@ -544,10 +544,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "",
+      "source": "https://judge.tcirc.tw/problem/a003,",
       "notes": "to_string 等價 python str()",
       "created": 1797685300767,
-      "updated": 1797689009828
+      "updated": 1797689016896
     },
     {
       "id": "emxudfg9wnws5",
