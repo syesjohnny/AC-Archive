@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxughi9j5wte",
+      "title": "因數分解.cpp",
+      "filename": "因數分解.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,p,d;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a;\n    d=a;\n    for(int i=2;i<d+1;i++){\n    \tp=0;\n    \twhile(1){\n    \t\tif(a%i==0){\n    \t\t\ta/=i;\n    \t\t\tp+=1;\n\t\t\t}else{\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t\tif(p>0){\n\t\t\tcout<<i;\n\t\t\tif(p>1)cout<<\"^\"<<p;\n\t\t\tif(a!=1)cout<<\" * \";\n\t\t}\n\t\t\n\t}\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a010",
+      "notes": "",
+      "created": 1797687103159,
+      "updated": 1797687103159
+    },
+    {
       "id": "emxugg2vtfpt7",
       "title": "解碼器.cpp",
       "filename": "解碼器.cpp",
