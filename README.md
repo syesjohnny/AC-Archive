@@ -216,9 +216,3 @@ to_string 等價 python str()
 **心得**
 
 ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
-
-### 不及格的危機.cpp
-
-**心得**
-
-雅ㄓㄡ
