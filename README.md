@@ -4,6 +4,7 @@
 
 | 題目 | 評測站 | 題號 | 狀態 | 檔案 |
 |---|---|---|---|---|
+| [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
@@ -46,7 +47,6 @@
 | 文文的求婚--續集 (n 行版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (n 行版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%28n%20%E8%A1%8C%E7%89%88%29.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 | 班際籃球賽.cpp | — | — | 已完成 | [unsorted/班際籃球賽.cpp](unsorted/%E7%8F%AD%E9%9A%9B%E7%B1%83%E7%90%83%E8%B3%BD.cpp) |
-| 糟糕，我發燒了！.cpp | — | — | 已完成 | [unsorted/糟糕，我發燒了！.cpp](unsorted/%E7%B3%9F%E7%B3%95%EF%BC%8C%E6%88%91%E7%99%BC%E7%87%92%E4%BA%86%EF%BC%81.cpp) |
 | 習題 Q-1-2. 合成函數(2) (APCS201902).cpp | — | — | 已完成 | [unsorted/習題 Q-1-2. 合成函數(2) (APCS201902).cpp](unsorted/%E7%BF%92%E9%A1%8C%20Q-1-2.%20%E5%90%88%E6%88%90%E5%87%BD%E6%95%B8%282%29%20%28APCS201902%29.cpp) |
 | 該減肥了！.cpp | — | — | 已完成 | [unsorted/該減肥了！.cpp](unsorted/%E8%A9%B2%E6%B8%9B%E8%82%A5%E4%BA%86%EF%BC%81.cpp) |
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
