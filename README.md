@@ -11,6 +11,7 @@
 | [妳那裡現在幾點了.cpp](https://judge.tcirc.tw/problem/a015) | TCIRC | a015 | 已完成 | [tcirc/a015.cpp](tcirc/a015.cpp) |
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
+| [ㄑㄧˊ 數.cpp](https://judge.tcirc.tw/problem/a020) | TCIRC | a020 | 已完成 | [tcirc/a020.cpp](tcirc/a020.cpp) |
 | [三人行必有我師.cpp](https://judge.tcirc.tw/problem/a021) | TCIRC | a021 | 已完成 | [tcirc/a021.cpp](tcirc/a021.cpp) |
 | [上學去吧！.cpp](https://judge.tcirc.tw/problem/a022) | TCIRC | a022 | 已完成 | [tcirc/a022.cpp](tcirc/a022.cpp) |
 | [文文的求婚--續集 (1 行版).cpp](https://judge.tcirc.tw/problem/a023) | TCIRC | a023 | 已完成 | [tcirc/a023.cpp](tcirc/a023.cpp) |
@@ -52,7 +53,6 @@
 | c123.00514 - Rails.cpp | — | — | 已完成 | [unsorted/c123.00514 - Rails.cpp](unsorted/c123.00514%20-%20Rails.cpp) |
 | f105.鐵路.cpp | — | — | 已完成 | [unsorted/f105.鐵路.cpp](unsorted/f105.%E9%90%B5%E8%B7%AF.cpp) |
 | hello, world.cpp | — | — | 已完成 | [unsorted/hello, world.cpp](unsorted/hello%2C%20world.cpp) |
-| ㄑㄧˊ 數.cpp | — | — | 已完成 | [unsorted/ㄑㄧˊ 數.cpp](unsorted/%E3%84%91%E3%84%A7%CB%8A%20%E6%95%B8.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 
