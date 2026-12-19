@@ -41,9 +41,9 @@
       ],
       "issues": "",
       "source": "",
-      "notes": "cout<<fixed<<setprecision(n)<<x;\n可設定顯示經度",
+      "notes": "cout<<fixed<<setprecision(n)<<x;\n可設定顯示經度\n",
       "created": 1797681968417,
-      "updated": 1797682274763
+      "updated": 1797682280651
     },
     {
       "id": "emxudfg9s5wty",
