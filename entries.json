@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufevj3i8oc",
+      "title": "提款卡密碼.cpp",
+      "filename": "提款卡密碼.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tstring a;\n\twhile(cin>>a){\n\t\tstring b=\"\";\n\t\tfor(int i=0,len=a.size();i<len-1;i++){\n\t\t\tb+=to_string(abs(a[i]-a[i+1]));\n\t\t}\n\t\tcout<<b<<\"\\n\";\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797685300767,
+      "updated": 1797685303087
+    },
+    {
       "id": "emxudfg9wnws5",
       "title": "邊緣的串串.cpp",
       "filename": "邊緣的串串.cpp",
