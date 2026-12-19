@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhc4f0bwdc",
+      "title": "Sagit's 計分程式.cpp",
+      "filename": "Sagit's 計分程式.cpp",
+      "lang": "cpp",
+      "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint ans,a;\n\nint main() {\n\tcin>>ans;\n\tfor(int i;i<ans;i++){\n\t\tif (i<10){\n\t\t\ta+=6;\n\t\t}\n\t\telse if (i<20){\n\t\t\ta+=2;\n\t\t}\n\t\telse{\n\t\t\ta+=1;\n\t\t}\n\t}\n\tif(ans>=40){\n\t\ta=100;\n\t}\n\tcout<<a;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a053",
+      "notes": "",
+      "created": 1797688531548,
+      "updated": 1797688531549
+    },
+    {
       "id": "emxuhb5gur5d7",
       "title": "空間切割.cpp",
       "filename": "空間切割.cpp",
