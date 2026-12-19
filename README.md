@@ -102,6 +102,7 @@
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://zerojudge.tw/ShowProblem?problemid=a799) | ZeroJudge | a799 | 已完成 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
+| [十二生肖 (延伸)](https://zerojudge.tw/ShowProblem?problemid=c636) | ZeroJudge | c636 | 已完成 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
@@ -293,3 +294,9 @@ ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
 **心得**
 
 do while可以保證跑一次
+
+### 十二生肖 (延伸)
+
+**心得**
+
+套一個+12取負數餘

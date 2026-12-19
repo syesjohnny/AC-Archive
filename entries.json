@@ -2,6 +2,22 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxui9cjila25",
+      "title": "十二生肖 (延伸)",
+      "filename": "十二生肖 (延伸)",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long k;\n    vector<string>z={\"鼠\",\"牛\",\"虎\",\"兔\",\"龍\",\"蛇\",\"馬\",\"羊\",\"猴\",\"雞\",\"狗\",\"豬\"};\n    while(cin>>k){\n        k=k>0?(k-1)%12:((k%12)+12)%12;\n        cout<<z[k]<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [
+        "tip"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c636",
+      "notes": "套一個+12取負數餘",
+      "created": 1797690081745,
+      "updated": 1797690081746
+    },
+    {
       "id": "emxui562p6640",
       "title": "正值國.cpp",
       "filename": "正值國.cpp",
