@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugemmzj6ag",
+      "title": "簡易加法.cpp",
+      "filename": "簡易加法.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b;\n    cout<<a+b;\n    return 0;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797686968859,
+      "updated": 1797686968859
+    },
+    {
       "id": "emxugds4d6w24",
       "title": "一元二次方程式.cpp",
       "filename": "一元二次方程式.cpp",
