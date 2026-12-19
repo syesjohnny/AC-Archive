@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxui0lw3zi15",
+      "title": "明明愛數數.cpp",
+      "filename": "明明愛數數.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    while(cin>>a>>b){\n        long long c=a,s=0;\n        do{s+=a++;}while(s<=b);\n        cout<<a-c<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a215",
+      "notes": "do while可以保證跑一次",
+      "created": 1797689673939,
+      "updated": 1797689673939
+    },
+    {
       "id": "emxuhz4aktnst",
       "title": "乘乘樂.cpp",
       "filename": "乘乘樂.cpp",
