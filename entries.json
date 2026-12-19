@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuk0nx5gnzq",
+      "title": "APCS 2017-0304-1秘密差.cpp",
+      "filename": "APCS 2017-0304-1秘密差.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    string s;\n    cin>>s;\n    int b=0,c=0;\n    for(int i=0;i<(int)s.size();i++){\n        if(i%2==0)b+=s[i]-'0';\n        else c+=s[i]-'0';\n    }\n    cout<<abs(b-c);\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c290",
+      "notes": "",
+      "created": 1797693035801,
+      "updated": 1797693035801
+    },
+    {
       "id": "emxujyyop8y58",
       "title": "1. 成績指標.cpp",
       "filename": "1. 成績指標.cpp",
