@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxukhrl2e30d",
+      "title": "APCS 類似題 - 小崴的特殊編碼.cpp",
+      "filename": "APCS 類似題 - 小崴的特殊編碼.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    while(cin>>n){\n        string s;\n        s.reserve(n);\n        for(int i=0;i<n;i++){\n            int d=0,x;\n            for(int j=0;j<4;j++){\n                cin>>x;\n                d+=x<<j;\n            }\n            if(d==10)s.push_back('A');\n            else if(d==14)s.push_back('B');\n            else if(d==4)s.push_back('C');\n            else if(d==11)s.push_back('D');\n            else if(d==1)s.push_back('E');\n            else s.push_back('F');\n        }\n        cout<<s<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=e283",
+      "notes": "",
+      "created": 1797693833702,
+      "updated": 1797693833702
+    },
+    {
       "id": "emxukgq0m9p29",
       "title": "apcs 交錯字串 (Alternating Strings).cpp",
       "filename": "apcs 交錯字串 (Alternating Strings).cpp",

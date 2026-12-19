@@ -109,6 +109,7 @@
 | [apcs 交錯字串 (Alternating Strings).cpp](https://zerojudge.tw/ShowProblem?problemid=c462) | ZeroJudge | c462 | 未完成 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
 | [十二生肖 (延伸)](https://zerojudge.tw/ShowProblem?problemid=c636) | ZeroJudge | c636 | 已完成 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [3的倍数.cpp](https://zerojudge.tw/ShowProblem?problemid=d124) | ZeroJudge | d124 | 已完成 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
+| [APCS 類似題 - 小崴的特殊編碼.cpp](https://zerojudge.tw/ShowProblem?problemid=e283) | ZeroJudge | e283 | 已完成 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [2. Pair.cpp](https://zerojudge.tw/ShowProblem?problemid=n368) | ZeroJudge | n368 | 已完成 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [小明的次方和(簡單版).cpp](https://zerojudge.tw/ShowProblem?problemid=q082) | ZeroJudge | q082 | 未完成 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
