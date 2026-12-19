@@ -21,7 +21,6 @@ int main() {
 			cout<<"No";
 			return 0;
 		}
-    	
 	}
 	cout<<"Yes";
 	return 0;
