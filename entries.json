@@ -2,6 +2,22 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxujtmiiogbm",
+      "title": "找最大值、最小值與其出現的位置.cpp",
+      "filename": "找最大值、最小值與其出現的位置.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    cin>>n;\n    long long x,mx=LLONG_MIN,mn=LLONG_MAX;\n    int pi=1,ni=1;\n    for(int i=1;i<=n;i++){\n        cin>>x;\n        if(x>mx)mx=x,pi=i;\n        if(x<mn)mn=x,ni=i;\n    }\n    cout<<mx<<' '<<pi<<'\\n'<<mn<<' '<<ni<<'\\n';\n}",
+      "status": "done",
+      "tags": [
+        "tip"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=s207",
+      "notes": "LLONG_MIN LLONG_MAX 快速調取正負上限",
+      "created": 1797692707386,
+      "updated": 1797692707386
+    },
+    {
       "id": "emxujq5us9311",
       "title": "小明的次方和(簡單版).cpp",
       "filename": "小明的次方和(簡單版).cpp",

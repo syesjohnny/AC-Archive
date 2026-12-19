@@ -106,6 +106,7 @@
 | [3的倍数.cpp](https://zerojudge.tw/ShowProblem?problemid=d124) | ZeroJudge | d124 | 已完成 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [小明的次方和(簡單版).cpp](https://zerojudge.tw/ShowProblem?problemid=q082) | ZeroJudge | q082 | 未完成 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
+| [找最大值、最小值與其出現的位置.cpp](https://zerojudge.tw/ShowProblem?problemid=s207) | ZeroJudge | s207 | 已完成 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
@@ -302,6 +303,12 @@ do while可以保證跑一次
 **心得**
 
 套一個+12取負數餘
+
+### 找最大值、最小值與其出現的位置.cpp
+
+**心得**
+
+LLONG_MIN LLONG_MAX 快速調取正負上限
 
 ### 小明的次方和(簡單版).cpp
 
