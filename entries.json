@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugg2vtfpt7",
+      "title": "解碼器.cpp",
+      "filename": "解碼器.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring str;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    getline(cin,str);\n    for(int i=0;i<str.size();i++){\n    \tcout<<char(str[i]-7);\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a009",
+      "notes": "",
+      "created": 1797687036569,
+      "updated": 1797687036569
+    },
+    {
       "id": "emxugds4d6w24",
       "title": "一元二次方程式.cpp",
       "filename": "一元二次方程式.cpp",
