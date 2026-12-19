@@ -5,7 +5,7 @@ int main() {
     long long a,b,c;
 	cin>>a>>b>>c;
     if(a+b<=c){
-        cout << "NULL";
+        cout<<"NULL";
     } 
     else {
         long long lhs=a*a+b*b;
