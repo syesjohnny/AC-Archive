@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugjp30efb5",
+      "title": "羅馬數字.cpp",
+      "filename": "羅馬數字.cpp",
+      "lang": "cpp",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a013",
+      "notes": "",
+      "created": 1797687205308,
+      "updated": 1797687205308
+    },
+    {
       "id": "emxughi9j5wte",
       "title": "因數分解.cpp",
       "filename": "因數分解.cpp",
