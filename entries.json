@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhz4aktnst",
+      "title": "乘乘樂.cpp",
+      "filename": "乘乘樂.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int t;\n    cin>>t;\n    while(t--){\n        string s;\n        cin>>s;\n        long long p=1;\n        for(char c:s)p*=c-'0';\n        cout<<p<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a149",
+      "notes": "",
+      "created": 1797689604476,
+      "updated": 1797689604476
+    },
+    {
       "id": "emxuhxcltaisg",
       "title": "You Cannot Pass.cpp",
       "filename": "You Cannot Pass.cpp",
