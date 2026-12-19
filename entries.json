@@ -317,21 +317,21 @@
       "source": "https://judge.tcirc.tw/problem/a036",
       "notes": "等差級數",
       "created": 1797681968396,
-      "updated": 1797683897171
+      "updated": 1797683900314
     },
     {
       "id": "emxudfg97ocrr",
-      "title": "-我也愛偶數 (swap 版).cpp",
+      "title": "我也愛偶數 (swap 版).cpp",
       "filename": "-我也愛偶數 (swap 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    if(a>b){\n    \tswap(a,b);\n\t}\n\n    if(a%2!=0){\n    \ta+=1;\n\t}\n\tif(b%2!=0){\n\t\tb-=1;\n\t}\n\tcout<<(a+b)*(((b-a)/2)+1)/2;\n}\n",
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "",
+      "source": "https://judge.tcirc.tw/problem/a037",
       "notes": "",
       "created": 1797681968395,
-      "updated": 1797682017729
+      "updated": 1797683906231
     },
     {
       "id": "emxudfg96y37j",
