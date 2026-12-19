@@ -111,9 +111,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a002",
-      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-用 ascii得到int",
+      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-用 ascii 得到 int",
       "created": 1797681968412,
-      "updated": 1797683241493
+      "updated": 1797683344099
     },
     {
       "id": "emxudfg9lcuii",
