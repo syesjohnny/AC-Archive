@@ -7,7 +7,7 @@
 | [哈囉.cpp](https://judge.tcirc.tw/problem/a001) | TCIRC | a001 | 已完成 | [tcirc/a001.cpp](tcirc/a001.cpp) |
 | [電話客服中心.cpp](https://judge.tcirc.tw/problem/a002) | TCIRC | a002 | 已完成 | [tcirc/a002.cpp](tcirc/a002.cpp) |
 | [提款卡密碼.cpp](https://judge.tcirc.tw/problem/a003) | TCIRC | a003 | 已完成 | [tcirc/a003.cpp](tcirc/a003.cpp) |
-| [經濟大恐慌.cpp](https://judge.tcirc.tw/problem/a004) | TCIRC | a004 | 未完成 | [tcirc/a004.cpp](tcirc/a004.cpp) |
+| [經濟大恐慌.cpp](https://judge.tcirc.tw/problem/a004) | TCIRC | a004 | 已完成 | [tcirc/a004.cpp](tcirc/a004.cpp) |
 | [獨角蟲進化計算器.cpp](https://judge.tcirc.tw/problem/a005) | TCIRC | a005 | 已完成 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://judge.tcirc.tw/problem/a007) | TCIRC | a007 | 已完成 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [加減乘除.cpp](https://judge.tcirc.tw/problem/a011) | TCIRC | a011 | 已完成 | [tcirc/a011.cpp](tcirc/a011.cpp) |

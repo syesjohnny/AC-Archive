@@ -21,13 +21,13 @@
       "filename": "經濟大恐慌.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a,b;\n\tint sum=0;\n\tcin>>a;\n\tfor(int i=0;i<a;i++){\n\t\tcin>>b;\n\t\tsum+=(i+1)*b;\n\t}\n\tcout<<sum;\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a004",
       "notes": "",
       "created": 1797685362866,
-      "updated": 1797685364754
+      "updated": 1797685428600
     },
     {
       "id": "emxufevj3i8oc",
