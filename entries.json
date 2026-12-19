@@ -639,12 +639,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    stack<int> st,check;\n    int in;\n    for(int i=0;i<n;i++){\n    \tst.push(n-i);\n\t}\n\t\n\tfor(int i=0;i<n;i++){\n    \tcin>>in;\n    \twhile(!st.empty() && (check.empty() || check.top() != in)){\n    \t\tcheck.push(st.top());\n    \t\tst.pop();\n\t\t}\n\t\tif(!check.empty()&&check.top()==in){\n\t\t\tcheck.pop();\n\t\t}else{\n\t\t\tcout<<\"No\";\n\t\t\treturn 0;\n\t\t}\n    \t\n\t}\n\tcout<<\"Yes\";\n\treturn 0;\n\t\n\t\n}\n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "stack"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=f105",
       "notes": "",
       "created": 1797681968375,
-      "updated": 1797684706591
+      "updated": 1797684723963
     },
     {
       "id": "emxudfg8kg5br",
