@@ -201,9 +201,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a032",
-      "notes": "經典單淘汰制",
+      "notes": "經典單淘汰制 n-1 秒殺",
       "created": 1797681968404,
-      "updated": 1797683655957
+      "updated": 1797683661553
     },
     {
       "id": "emxudfg9fkm6o",
