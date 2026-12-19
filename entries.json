@@ -581,12 +581,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string a,b;\n    while(1){\n    \tgetline(cin,a);\n    \tif(a==\"\"){\n    \t\tbreak;\n\t\t}\n    \tgetline(cin,b);\n    \tcout<<a<<\" and \"<<b<<\" sitting in the tree\\n\";\n\t}\n}\n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "tip"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a007",
       "notes": "getline可取得整行 不像直接cin會用空格分開",
       "created": 1797681968379,
-      "updated": 1797684598712
+      "updated": 1797684607570
     },
     {
       "id": "emxudfg8qtisu",
