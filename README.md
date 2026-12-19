@@ -4,6 +4,7 @@
 
 | 題目 | 評測站 | 題號 | 狀態 | 檔案 |
 |---|---|---|---|---|
+| [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | -我也愛偶數 (swap 版).cpp | — | — | 已完成 | [unsorted/-我也愛偶數 (swap 版).cpp](unsorted/-%E6%88%91%E4%B9%9F%E6%84%9B%E5%81%B6%E6%95%B8%20%28swap%20%E7%89%88%29.cpp) |
 | 0 與 1.cpp | — | — | 已完成 | [unsorted/0 與 1.cpp](unsorted/0%20%E8%88%87%201.cpp) |
 | 1.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
@@ -49,7 +50,6 @@
 | 誰比較長 (一).cpp | — | — | 已完成 | [unsorted/誰比較長 (一).cpp](unsorted/%E8%AA%B0%E6%AF%94%E8%BC%83%E9%95%B7%20%28%E4%B8%80%29.cpp) |
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
 | 還要等多久啊.cpp | — | — | 已完成 | [unsorted/還要等多久啊.cpp](unsorted/%E9%82%84%E8%A6%81%E7%AD%89%E5%A4%9A%E4%B9%85%E5%95%8A.cpp) |
-| 邊緣的串串.cpp | — | — | 已完成 | [unsorted/邊緣的串串.cpp](unsorted/%E9%82%8A%E7%B7%A3%E7%9A%84%E4%B8%B2%E4%B8%B2.cpp) |
 | 電腦教室.cpp | — | — | 已完成 | [unsorted/電腦教室.cpp](unsorted/%E9%9B%BB%E8%85%A6%E6%95%99%E5%AE%A4.cpp) |
 | 電話客服中心.cpp | — | — | 已完成 | [unsorted/電話客服中心.cpp](unsorted/%E9%9B%BB%E8%A9%B1%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83.cpp) |
 | 電電的三角形.cpp | — | — | 已完成 | [unsorted/電電的三角形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E4%B8%89%E8%A7%92%E5%BD%A2.cpp) |
