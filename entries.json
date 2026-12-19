@@ -73,7 +73,7 @@
     },
     {
       "id": "emxug8tjw2rob",
-      "title": "簡易加法",
+      "title": "簡易加法.cpp",
       "filename": "a002. 簡易加法",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b;\n    cout<<a+b;\n    return 0;\n}",
@@ -83,7 +83,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a002",
       "notes": "",
       "created": 1797686697890,
-      "updated": 1797686944269
+      "updated": 1797686976388
     },
     {
       "id": "emxug7hwmedxp",
