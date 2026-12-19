@@ -58,6 +58,12 @@
 
 ## 問題與心得
 
+### You can say that again!.cpp
+
+**心得**
+
+getlineㄑ
+
 ### 三人行必有我師.cpp
 
 **心得**
