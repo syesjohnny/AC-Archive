@@ -6,14 +6,14 @@
       "title": "可樂成癮患者.cpp",
       "filename": "可樂成癮患者.cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b,last,sum;\n    cin>>a>>b;\n    sum=a+b;\n    sum+=b/3;\n    a+=b/3;\n    while(a>=5){\n\tlast=a/5;\n\tsum+=last;\n\ta=(a%5)+last;\n    }\n    cout<<sum;\n}\n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b,last,sum;\n    cin>>a>>b;\n    sum=a+b;\n    sum+=b/3;\n    a+=b/3;\n    while(a>=5){\n\t    last=a/5;\n\t    sum+=last;\n\t    a=(a%5)+last;\n    }\n    cout<<sum;\n}\n",
       "status": "todo",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797686050116,
-      "updated": 1797686050116
+      "updated": 1797686061084
     },
     {
       "id": "emxufteooq8hv",
