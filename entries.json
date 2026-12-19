@@ -122,12 +122,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint n;\n\tcin>>n;\n\tvector<int> a(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>a[i];\n\t}\n\tcout<<*max_element(a.begin(),a.end());\n\n} \n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "tip"
+      ],
       "issues": "錯誤使用max_element，嘗試輸出指標而編譯錯誤",
       "source": "https://judge.tcirc.tw/problem/a030",
       "notes": "1. 等價 python 中的 max()\n2. max_element 前要加*取值",
       "created": 1797681968409,
-      "updated": 1797683339422
+      "updated": 1797683486894
     },
     {
       "id": "emxudfg9kbe2e",
