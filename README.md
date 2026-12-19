@@ -63,7 +63,7 @@
 **問題**
 
 原來用float過不了，但是改了double就過了
-原因是在double比float大了
+原因是在double比float大了多了32個位元
 
 **心得**
 
