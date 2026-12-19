@@ -11,7 +11,7 @@ int main() {
 	
 	for(int i=0;i<n;i++){
     	cin>>in;
-    	while(!st.empty() && (check.empty() || check.top() != in)){
+    	while(!st.empty()&&(check.empty()||check.top()!=in)){
     		check.push(st.top());
     		st.pop();
 		}
