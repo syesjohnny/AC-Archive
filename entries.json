@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuh6dvu02ai",
+      "title": "阿姆斯壯數.cpp",
+      "filename": "阿姆斯壯數.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint a,b,k,d;\n\nint main(){\n\tcin>>a>>b;\n\tfor(int i=a;i<=b;i++){\n\t\tk=0;\n\t\tstring s=to_string(i);\n\t\tint len=s.length();\n\t\tfor(int j=0;j<len;j++){\n\t\t\tint digit=s[j]-'0';\n\t\t\tint p=1;\n\t\t\tfor(int t=0;t<len;t++)p*=digit;\n\t\t\tk+=p;\n\t\t}\n\t\tif(k==i){\n\t\t\tcout<<k<<\" \";\n\t\t\td+=1;\n\t\t}\n\t}\n\tif(d==0){\n\t\tcout<<\"none\";\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a040",
+      "notes": "",
+      "created": 1797688263882,
+      "updated": 1797688263882
+    },
+    {
       "id": "emxuh29pi9c25",
       "title": "數字翻轉.cpp",
       "filename": "數字翻轉.cpp",

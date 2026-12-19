@@ -83,6 +83,7 @@
 | [最大公因數(GCD).cpp](https://zerojudge.tw/ShowProblem?problemid=a024) | ZeroJudge | a024 | 已完成 | [zerojudge/a024.cpp](zerojudge/a024.cpp) |
 | [二進位制轉換.cpp](https://zerojudge.tw/ShowProblem?problemid=a034) | ZeroJudge | a034 | 已完成 | [zerojudge/a034.cpp](zerojudge/a034.cpp) |
 | [數字翻轉.cpp](https://zerojudge.tw/ShowProblem?problemid=a038) | ZeroJudge | a038 | 已完成 | [zerojudge/a038.cpp](zerojudge/a038.cpp) |
+| [阿姆斯壯數.cpp](https://zerojudge.tw/ShowProblem?problemid=a040) | ZeroJudge | a040 | 已完成 | [zerojudge/a040.cpp](zerojudge/a040.cpp) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
