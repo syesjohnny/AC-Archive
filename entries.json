@@ -1570,7 +1570,7 @@
     },
     {
       "id": "emxudfg8chb2s",
-      "title": "a737.10041 - Vito's family.cpp",
+      "title": "10041 - Vito's family.cpp",
       "filename": "a737.10041 - Vito's family.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    for(int i=0;i<n;i++){\n    \tint k,p;\n    \tcin>>k;\n    \tvector<int> vc(k);\n    \tfor(int j=0;j<k;j++){\n    \t\tcin>>vc[j];\n\t\t}\n\t\tsort(vc.begin(),vc.end());\n        int mid=vc[k/2];\n        int ans=0;\n        for (int j=0;j<k;j++) {\n            ans+=abs(vc[j]-mid);\n        }\n        cout<<ans<<\"\\n\";\n\t}\n}\n",
@@ -1580,7 +1580,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a737",
       "notes": "很直覺的直接求和對於中位數的距離",
       "created": 1797681968364,
-      "updated": 1797684968531
+      "updated": 1797694077046
     },
     {
       "id": "emxudfg8ax6mw",

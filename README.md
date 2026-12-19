@@ -99,7 +99,7 @@
 | [數數愛明明.cpp](https://zerojudge.tw/ShowProblem?problemid=a216) | ZeroJudge | a216 | 已完成 | [zerojudge/a216.cpp](zerojudge/a216.cpp) |
 | [明明愛明明](https://zerojudge.tw/ShowProblem?problemid=a224) | ZeroJudge | a224 | 未完成 | [zerojudge/a224.txt](zerojudge/a224.txt) |
 | [新手訓練 ~ for + if.cpp](https://zerojudge.tw/ShowProblem?problemid=a244) | ZeroJudge | a244 | 已完成 | [zerojudge/a244.cpp](zerojudge/a244.cpp) |
-| [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
+| [10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://zerojudge.tw/ShowProblem?problemid=a799) | ZeroJudge | a799 | 已完成 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [1. 成績指標.cpp](https://zerojudge.tw/ShowProblem?problemid=b964) | ZeroJudge | b964 | 已完成 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
@@ -132,7 +132,7 @@
 
 第一次學 DP
 
-### a737.10041 - Vito's family.cpp
+### 10041 - Vito's family.cpp
 
 **心得**
 
