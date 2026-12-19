@@ -58,7 +58,7 @@
 
 ## 問題與心得
 
-### K-I-S-S-I-N-G.cpp
+### Johnny B. Goode.cpp
 
 **心得**
 

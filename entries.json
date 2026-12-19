@@ -581,14 +581,12 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string a,b;\n    while(1){\n    \tgetline(cin,a);\n    \tif(a==\"\"){\n    \t\tbreak;\n\t\t}\n    \tgetline(cin,b);\n    \tcout<<a<<\" and \"<<b<<\" sitting in the tree\\n\";\n\t}\n}\n",
       "status": "done",
-      "tags": [
-        "tip"
-      ],
+      "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a007",
-      "notes": "getline可取得整行 不像直接cin會用空格分開",
+      "notes": "",
       "created": 1797681968379,
-      "updated": 1797684607570
+      "updated": 1797684628640
     },
     {
       "id": "emxudfg8qtisu",
@@ -597,12 +595,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string n;\n    getline(cin,n);\n    cout<<\"Go, \"<<n<<\", go go\";\n}\n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "tip"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a012",
-      "notes": "",
+      "notes": "getline可取得整行 不像直接cin會用空格分開",
       "created": 1797681968378,
-      "updated": 1797684619803
+      "updated": 1797684630363
     },
     {
       "id": "emxudfg8ptxkx",
