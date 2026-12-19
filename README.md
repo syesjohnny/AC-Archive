@@ -60,7 +60,11 @@
 
 ### 糟糕，我發燒了！.cpp
 
+**問題**
+
+f
+
 **心得**
 
 1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
-2. c++使用double更
+2. c++使用double更精準
