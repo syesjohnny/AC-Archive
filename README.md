@@ -11,6 +11,7 @@
 | [獨角蟲進化計算器.cpp](https://judge.tcirc.tw/problem/a005) | TCIRC | a005 | 已完成 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://judge.tcirc.tw/problem/a007) | TCIRC | a007 | 已完成 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [盈虧互補.cpp](https://judge.tcirc.tw/problem/a008) | TCIRC | a008 | 已完成 | [tcirc/a008.cpp](tcirc/a008.cpp) |
+| [沒有手機的下課時間.cpp](https://judge.tcirc.tw/problem/a009) | TCIRC | a009 | 未完成 | [tcirc/a009.cpp](tcirc/a009.cpp) |
 | [加減乘除.cpp](https://judge.tcirc.tw/problem/a011) | TCIRC | a011 | 已完成 | [tcirc/a011.cpp](tcirc/a011.cpp) |
 | [Johnny B. Goode.cpp](https://judge.tcirc.tw/problem/a012) | TCIRC | a012 | 已完成 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://judge.tcirc.tw/problem/a013) | TCIRC | a013 | 已完成 | [tcirc/a013.cpp](tcirc/a013.cpp) |
@@ -59,7 +60,6 @@
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
-| 沒有手機的下課時間.cpp | — | — | 未完成 | [unsorted/沒有手機的下課時間.cpp](unsorted/%E6%B2%92%E6%9C%89%E6%89%8B%E6%A9%9F%E7%9A%84%E4%B8%8B%E8%AA%B2%E6%99%82%E9%96%93.cpp) |
 
 ## 問題與心得
 
