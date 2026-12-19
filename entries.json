@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufsto7381g",
+      "title": "山谷的回聲.cpp",
+      "filename": "山谷的回聲.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int k;\n    cin>>k;\n    for(int i=0;i<k;i++){\n    \tcout<<\"Hello, World!\\n\";\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://judge.tcirc.tw/problem/b016",
+      "notes": "",
+      "created": 1797685951543,
+      "updated": 1797685952704
+    },
+    {
       "id": "emxufs21lhp6p",
       "title": "串串的三角形.cpp",
       "filename": "串串的三角形.cpp",
