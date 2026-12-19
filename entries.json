@@ -9,11 +9,11 @@
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b,last,sum;\n    cin>>a>>b;\n    sum=a+b;\n    sum+=b/3;\n    a+=b/3;\n    while(a>=5){\n\t    last=a/5;\n\t    sum+=last;\n\t    a=(a%5)+last;\n    }\n    cout<<sum;\n}\n",
       "status": "todo",
       "tags": [],
-      "issues": "有點小複雜，用紙筆先演算一次比較不會ㄘㄨㄛ",
+      "issues": "",
       "source": "https://judge.tcirc.tw/problem/b018",
-      "notes": "",
+      "notes": "有點小複雜，用紙筆先演算一次比較不會錯",
       "created": 1797686050116,
-      "updated": 1797686094977
+      "updated": 1797686100252
     },
     {
       "id": "emxufteooq8hv",
