@@ -58,6 +58,7 @@
 | [閏年問題.cpp](https://judge.tcirc.tw/problem/b013) | TCIRC | b013 | 已完成 | [tcirc/b013.cpp](tcirc/b013.cpp) |
 | [串串的三角形.cpp](https://judge.tcirc.tw/problem/b014) | TCIRC | b014 | 未完成 | [tcirc/b014.cpp](tcirc/b014.cpp) |
 | [山谷的回聲.cpp](https://judge.tcirc.tw/problem/b016) | TCIRC | b016 | 已完成 | [tcirc/b016.cpp](tcirc/b016.cpp) |
+| [病毒的增生.cpp](https://judge.tcirc.tw/problem/b017) | TCIRC | b017 | 未完成 | [tcirc/b017.cpp](tcirc/b017.cpp) |
 | [Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
