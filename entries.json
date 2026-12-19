@@ -2,6 +2,22 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxujq5us9311",
+      "title": "小明的次方和(簡單版).cpp",
+      "filename": "小明的次方和(簡單版).cpp",
+      "lang": "cpp",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [
+        "tip"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q082",
+      "notes": "python 這裡寫起來方便多了",
+      "created": 1797692545828,
+      "updated": 1797692545829
+    },
+    {
       "id": "emxuiddkddjke",
       "title": "3的倍数.cpp",
       "filename": "3的倍数.cpp",
