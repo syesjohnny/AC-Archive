@@ -71,6 +71,7 @@
 | [a003.兩光法師占卜術.cpp](https://zerojudge.tw/ShowProblem?problemid=a003) | ZeroJudge | a003 | 已完成 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
 | [a004.文文的求婚.cpp](https://zerojudge.tw/ShowProblem?problemid=a004) | ZeroJudge | a004 | 已完成 | [zerojudge/a004.cpp](zerojudge/a004.cpp) |
 | [a005.Eva 的回家作業.cpp](https://zerojudge.tw/ShowProblem?problemid=a005) | ZeroJudge | a005 | 已完成 | [zerojudge/a005.cpp](zerojudge/a005.cpp) |
+| [一元二次方程式.cpp](https://zerojudge.tw/ShowProblem?problemid=a006) | ZeroJudge | a006 | 已完成 | [zerojudge/a006.cpp](zerojudge/a006.cpp) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |

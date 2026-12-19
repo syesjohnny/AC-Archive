@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugds4d6w24",
+      "title": "一元二次方程式.cpp",
+      "filename": "一元二次方程式.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c,d;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b>>c;\n    d=b*b-4*a*c;\n    if(d>0){\n    \tcout<<\"Two different roots x1=\"<<(sqrt(d)-b)/(2*a)<<\" , x2=\"<<(-sqrt(d)-b)/(2*a);\n\t}else if(d==0){\n\t\tcout<<\"Two same roots x=\"<<(sqrt(d)-b)/(2*a);\n\t}else{\n\t\tcout<<\"No real root\";\n\t}\n    return 0;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a006",
+      "notes": "",
+      "created": 1797686929309,
+      "updated": 1797686929309
+    },
+    {
       "id": "emxugcbvy7xfy",
       "title": "a005.Eva 的回家作業.cpp",
       "filename": "a005.Eva 的回家作業.cpp",
