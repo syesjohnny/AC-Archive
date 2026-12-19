@@ -60,6 +60,10 @@
 
 ### Johnny B. Goode.cpp
 
+**問題**
+
+原資測沒過 因為沒用getl
+
 **心得**
 
 getline可取得整行 不像直接cin會用空格分開

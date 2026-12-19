@@ -598,11 +598,11 @@
       "tags": [
         "tip"
       ],
-      "issues": "",
+      "issues": "原資測沒過 因為沒用getl",
       "source": "https://judge.tcirc.tw/problem/a012",
       "notes": "getline可取得整行 不像直接cin會用空格分開",
       "created": 1797681968378,
-      "updated": 1797684630363
+      "updated": 1797684648070
     },
     {
       "id": "emxudfg8ptxkx",
