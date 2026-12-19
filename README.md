@@ -62,7 +62,7 @@
 
 **心得**
 
-1. stoi 等價 python int()
+stoi 等價 python int()
 
 ### 該減肥了！.cpp
 
