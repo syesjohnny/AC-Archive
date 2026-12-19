@@ -63,7 +63,7 @@
 **問題**
 
 原來用float過不了，但是改了double就過了
-原因是在double比float大了多了32個位元 如int跟long long差異
+原因是在double比float大了多了32個位元 如int跟long long差異一樣
 
 **心得**
 
