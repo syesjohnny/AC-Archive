@@ -13,6 +13,7 @@
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [我愛偶數.cpp](https://judge.tcirc.tw/problem/a034) | TCIRC | a034 | 已完成 | [tcirc/a034.cpp](tcirc/a034.cpp) |
+| [伏林的三角地.cpp](https://judge.tcirc.tw/problem/a035) | TCIRC | a035 | 已完成 | [tcirc/a035.cpp](tcirc/a035.cpp) |
 | [我也愛偶數.cpp](https://judge.tcirc.tw/problem/a036) | TCIRC | a036 | 已完成 | [tcirc/a036.cpp](tcirc/a036.cpp) |
 | [我也愛偶數 (swap 版).cpp](https://judge.tcirc.tw/problem/a037) | TCIRC | a037 | 已完成 | [tcirc/a037.cpp](tcirc/a037.cpp) |
 | [我不說髒話.cpp](https://judge.tcirc.tw/problem/a038) | TCIRC | a038 | 已完成 | [tcirc/a038.cpp](tcirc/a038.cpp) |
@@ -42,7 +43,6 @@
 | 三人行必有我師.cpp | — | — | 已完成 | [unsorted/三人行必有我師.cpp](unsorted/%E4%B8%89%E4%BA%BA%E8%A1%8C%E5%BF%85%E6%9C%89%E6%88%91%E5%B8%AB.cpp) |
 | 上學去吧！.cpp | — | — | 已完成 | [unsorted/上學去吧！.cpp](unsorted/%E4%B8%8A%E5%AD%B8%E5%8E%BB%E5%90%A7%EF%BC%81.cpp) |
 | 中華民國萬歲.cpp | — | — | 已完成 | [unsorted/中華民國萬歲.cpp](unsorted/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%90%AC%E6%AD%B2.cpp) |
-| 伏林的三角地.cpp | — | — | 已完成 | [unsorted/伏林的三角地.cpp](unsorted/%E4%BC%8F%E6%9E%97%E7%9A%84%E4%B8%89%E8%A7%92%E5%9C%B0.cpp) |
 | 分組報告.cpp | — | — | 已完成 | [unsorted/分組報告.cpp](unsorted/%E5%88%86%E7%B5%84%E5%A0%B1%E5%91%8A.cpp) |
 | 加減乘除.cpp | — | — | 已完成 | [unsorted/加減乘除.cpp](unsorted/%E5%8A%A0%E6%B8%9B%E4%B9%98%E9%99%A4.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
