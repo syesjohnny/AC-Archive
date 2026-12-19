@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxui562p6640",
+      "title": "正值國.cpp",
+      "filename": "正值國.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long x;\n    cin>>x;\n    cout<<abs(x)<<'\\n';\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a799",
+      "notes": "",
+      "created": 1797689886721,
+      "updated": 1797689886721
+    },
+    {
       "id": "emxui35ahnrgz",
       "title": "新手訓練 ~ for + if.cpp",
       "filename": "新手訓練 ~ for + if.cpp",
