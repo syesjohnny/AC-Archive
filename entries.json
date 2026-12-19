@@ -78,14 +78,14 @@
       "title": "電電的強迫症.cpp",
       "filename": "電電的強迫症.cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n\twhile(cin>>a>>b){\n\t\tcout<<__gcd(a,b);\n\t}\n}\n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n\twhile(cin>>a>>b){\n\t\tcout<<gcd(a,b);\n\t}\n}\n",
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b001",
       "notes": "",
       "created": 1797681968414,
-      "updated": 1797682571886
+      "updated": 1797682908481
     },
     {
       "id": "emxudfg9pmx8e",
