@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxui1jmq4m3z",
+      "title": "數數愛明明.cpp",
+      "filename": "數數愛明明.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a;\n    while(cin>>a)cout<<a*(a+1)/2<<' '<<a*(a+1)*(a+2)/6<<'\\n';\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a216",
+      "notes": "",
+      "created": 1797689717666,
+      "updated": 1797689719459
+    },
+    {
       "id": "emxui0lw3zi15",
       "title": "明明愛數數.cpp",
       "filename": "明明愛數數.cpp",
