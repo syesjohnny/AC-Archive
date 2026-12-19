@@ -66,8 +66,8 @@
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://judge.tcirc.tw/problem/d026) | TCIRC | d026 | 已完成 | [tcirc/d026.cpp](tcirc/d026.cpp) |
-| [a001. 哈囉.cpp](https://zerojudge.tw/ShowProblem?problemid=a001) | ZeroJudge | a001 | 已完成 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
-| [a002. 簡易加法](https://zerojudge.tw/ShowProblem?problemid=a002) | ZeroJudge | a002 | 已完成 | [zerojudge/a002. 簡易加法](zerojudge/a002.%20%E7%B0%A1%E6%98%93%E5%8A%A0%E6%B3%95) |
+| [哈囉.cpp](https://zerojudge.tw/ShowProblem?problemid=a001) | ZeroJudge | a001 | 已完成 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
+| [簡易加法](https://zerojudge.tw/ShowProblem?problemid=a002) | ZeroJudge | a002 | 已完成 | [zerojudge/a002. 簡易加法](zerojudge/a002.%20%E7%B0%A1%E6%98%93%E5%8A%A0%E6%B3%95) |
 | [兩光法師占卜術.cpp](https://zerojudge.tw/ShowProblem?problemid=a003) | ZeroJudge | a003 | 已完成 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
 | [文文的求婚.cpp](https://zerojudge.tw/ShowProblem?problemid=a004) | ZeroJudge | a004 | 已完成 | [zerojudge/a004.cpp](zerojudge/a004.cpp) |
 | [Eva 的回家作業.cpp](https://zerojudge.tw/ShowProblem?problemid=a005) | ZeroJudge | a005 | 已完成 | [zerojudge/a005.cpp](zerojudge/a005.cpp) |

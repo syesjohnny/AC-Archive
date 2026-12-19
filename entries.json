@@ -59,7 +59,7 @@
     },
     {
       "id": "emxug8tjw2rob",
-      "title": "a002. 簡易加法",
+      "title": "簡易加法",
       "filename": "a002. 簡易加法",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b;\n    cout<<a+b;\n    return 0;\n}",
@@ -69,11 +69,11 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a002",
       "notes": "",
       "created": 1797686697890,
-      "updated": 1797686697890
+      "updated": 1797686944269
     },
     {
       "id": "emxug7hwmedxp",
-      "title": "a001. 哈囉.cpp",
+      "title": "哈囉.cpp",
       "filename": "",
       "lang": "cpp",
       "code": "#include <iostream>\nusing namespace std;\nstring a;\nint main() {\n\tcin>>a;\n\tcout << \"hello, \" << a;\n}",
@@ -83,7 +83,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a001",
       "notes": "",
       "created": 1797686636196,
-      "updated": 1797686653655
+      "updated": 1797686949359
     },
     {
       "id": "emxufy47h3opc",
