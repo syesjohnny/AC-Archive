@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufj0g6oxhk",
+      "title": "盈虧互補.cpp",
+      "filename": "盈虧互補.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nlong long sumn(long long n){\n    long long sum=1;\n    for(long long i=2;i*i<=n;++i){\n        if(n%i==0){\n            sum+=i;\n            if(i!=n/i){\n                sum+=n/i;\n            }\n        }\n    }\n    return sum;\n}\nint main(){\n\tint a,b;\n\twhile(cin>>a&&a!=0){\n\t\tb=sumn(a);\n\t\tif(b==a){\n\t\t\tcout<<\"=\"<<a<<\"\\n\";\n\t\t}else if(a==sumn(b)){\n\t\t\tcout<<b<<\"\\n\";\n\t\t}else{\n\t\t\tcout<<0<<\"\\n\";\n\t\t}\n\t}\n}\n",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://judge.tcirc.tw/problem/a008",
+      "notes": "",
+      "created": 1797685493766,
+      "updated": 1797685497941
+    },
+    {
       "id": "emxufh3rukwqt",
       "title": "獨角蟲進化計算器.cpp",
       "filename": "獨角蟲進化計算器.cpp",
