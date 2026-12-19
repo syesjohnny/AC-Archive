@@ -104,7 +104,7 @@
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [十二生肖 (延伸)](https://zerojudge.tw/ShowProblem?problemid=c636) | ZeroJudge | c636 | 已完成 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [3的倍数.cpp](https://zerojudge.tw/ShowProblem?problemid=d124) | ZeroJudge | d124 | 已完成 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
-| [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
+| [鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
