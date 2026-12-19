@@ -125,9 +125,9 @@
       "tags": [],
       "issues": "錯誤使用max_element，嘗試輸出指標而編譯錯誤",
       "source": "https://judge.tcirc.tw/problem/a030",
-      "notes": "1.等價 pt\n2.max_element前要加*取值",
+      "notes": "1.等價 python 中的 max()\n2.max_element 前要加*取值",
       "created": 1797681968409,
-      "updated": 1797683325216
+      "updated": 1797683334504
     },
     {
       "id": "emxudfg9kbe2e",
