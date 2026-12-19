@@ -1435,10 +1435,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://judge.tcirc.tw/problem/a019",
+      "source": "https://judge.tcirc.tw/problem/a019,https://zerojudge.tw/ShowProblem?problemid=d063",
       "notes": "可以將 bool 和 int 運算 true=1 false=0",
       "created": 1797681968361,
-      "updated": 1797685029912
+      "updated": 1797690184366
     }
   ]
 }
