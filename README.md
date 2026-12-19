@@ -62,7 +62,8 @@
 
 **心得**
 
-1.stoi等價pythonin
+1. stoi 等價 python int()
+2.
 
 ### 該減肥了！.cpp
 
