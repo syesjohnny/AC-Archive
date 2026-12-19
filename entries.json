@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxujxiw9dg89",
+      "title": "2. Pair.cpp",
+      "filename": "2. Pair.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    cin>>n;\n    vector<pair<int,int>>p(n);\n    vector<long long>v(n);\n    for(int i=0;i<n;i++){\n        cin>>p[i].first>>p[i].second;\n        v[i]=max({0,p[i].first,p[i].second});\n    }\n    sort(v.rbegin(),v.rend());\n    long long s=0;\n    for(int i=0;i<n;i++){\n        s+=v[i];\n        cout<<s<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=n368",
+      "notes": "",
+      "created": 1797692889321,
+      "updated": 1797692889321
+    },
+    {
       "id": "emxujtmiiogbm",
       "title": "找最大值、最小值與其出現的位置.cpp",
       "filename": "找最大值、最小值與其出現的位置.cpp",
