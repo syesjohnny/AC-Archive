@@ -644,10 +644,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://judge.tcirc.tw/problem/a002",
+      "source": "https://judge.tcirc.tw/problem/a002,https://zerojudge.tw/ShowProblem?problemid=a054",
       "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-用 ascii 得到 int",
       "created": 1797681968412,
-      "updated": 1797683344099
+      "updated": 1797689054403
     },
     {
       "id": "emxudfg9lcuii",
