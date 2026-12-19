@@ -64,6 +64,12 @@
 
 可以將 bool 和 int 運算 true=1 false=0
 
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP
+
 ### a737.10041 - Vito's family.cpp
 
 **心得**
