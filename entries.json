@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuglkl5gtiu",
+      "title": "五則運算.cpp",
+      "filename": "五則運算.cpp",
+      "lang": "cpp",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a017",
+      "notes": "",
+      "created": 1797687292793,
+      "updated": 1797687292793
+    },
+    {
       "id": "emxugkb0cgofb",
       "title": "矩陣的翻轉.cpp",
       "filename": "矩陣的翻轉.cpp",
