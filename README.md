@@ -98,6 +98,7 @@
 | [明明愛數數.cpp](https://zerojudge.tw/ShowProblem?problemid=a215) | ZeroJudge | a215 | 已完成 | [zerojudge/a215.cpp](zerojudge/a215.cpp) |
 | [數數愛明明.cpp](https://zerojudge.tw/ShowProblem?problemid=a216) | ZeroJudge | a216 | 已完成 | [zerojudge/a216.cpp](zerojudge/a216.cpp) |
 | [明明愛明明](https://zerojudge.tw/ShowProblem?problemid=a224) | ZeroJudge | a224 | 未完成 | [zerojudge/a224.txt](zerojudge/a224.txt) |
+| [新手訓練 ~ for + if.cpp](https://zerojudge.tw/ShowProblem?problemid=a244) | ZeroJudge | a244 | 已完成 | [zerojudge/a244.cpp](zerojudge/a244.cpp) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |

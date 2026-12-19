@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxui35ahnrgz",
+      "title": "新手訓練 ~ for + if.cpp",
+      "filename": "新手訓練 ~ for + if.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int t,a;\n    long long b,c;\n    cin>>t;\n    while(t--){\n        cin>>a>>b>>c;\n        cout<<(a==1?b+c:a==2?b-c:a==3?b*c:b/c)<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a244",
+      "notes": "",
+      "created": 1797689792393,
+      "updated": 1797689792394
+    },
+    {
       "id": "emxui26oaryd4",
       "title": "明明愛明明",
       "filename": "明明愛明明",
