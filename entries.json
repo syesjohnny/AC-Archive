@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufwkpf6op9",
+      "title": "電電找因數.cpp",
+      "filename": "電電找因數.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n  int a;\n  vector<int> k;\n  while(cin>>a){\n    k.clear();\n    for(int i=1;i*i<a+1;i++){\n      if(a%i==0){\n        k.push_back(i);\n      }\n    }\n    for(int i=0,len=k.size();i<len;i++){\n      cout<<k[i]<<\" \";\n    }\n    for(int i=0,len=k.size();i<len;i++){\n      if(k[len-i-1]!=a/(k[len-i-1])){\n        cout<<a/(k[len-i-1])<<\" \";\n      }\n    }\n    cout<<\"\\n\";\n  }\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797686126547,
+      "updated": 1797686126547
+    },
+    {
       "id": "emxufuxqcma5f",
       "title": "可樂成癮患者.cpp",
       "filename": "可樂成癮患者.cpp",

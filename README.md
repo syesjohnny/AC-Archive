@@ -68,6 +68,7 @@
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
+| 電電找因數.cpp | — | — | 未完成 | [unsorted/電電找因數.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E6%89%BE%E5%9B%A0%E6%95%B8.cpp) |
 
 ## 問題與心得
 
