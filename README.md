@@ -16,6 +16,7 @@
 | [文文的求婚--續集 (0 尾版).cpp](https://judge.tcirc.tw/problem/a026) | TCIRC | a026 | 已完成 | [tcirc/a026.cpp](tcirc/a026.cpp) |
 | [文文的求婚--續集 (EOF 版).cpp](https://judge.tcirc.tw/problem/a027) | TCIRC | a027 | 已完成 | [tcirc/a027.cpp](tcirc/a027.cpp) |
 | [文文的求婚--續集 (Case 版).cpp](https://judge.tcirc.tw/problem/a028) | TCIRC | a028 | 已完成 | [tcirc/a028.cpp](tcirc/a028.cpp) |
+| [分組報告.cpp](https://judge.tcirc.tw/problem/a029) | TCIRC | a029 | 已完成 | [tcirc/a029.cpp](tcirc/a029.cpp) |
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [我愛偶數.cpp](https://judge.tcirc.tw/problem/a034) | TCIRC | a034 | 已完成 | [tcirc/a034.cpp](tcirc/a034.cpp) |
@@ -50,7 +51,6 @@
 | 三人行必有我師.cpp | — | — | 已完成 | [unsorted/三人行必有我師.cpp](unsorted/%E4%B8%89%E4%BA%BA%E8%A1%8C%E5%BF%85%E6%9C%89%E6%88%91%E5%B8%AB.cpp) |
 | 上學去吧！.cpp | — | — | 已完成 | [unsorted/上學去吧！.cpp](unsorted/%E4%B8%8A%E5%AD%B8%E5%8E%BB%E5%90%A7%EF%BC%81.cpp) |
 | 中華民國萬歲.cpp | — | — | 已完成 | [unsorted/中華民國萬歲.cpp](unsorted/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%90%AC%E6%AD%B2.cpp) |
-| 分組報告.cpp | — | — | 已完成 | [unsorted/分組報告.cpp](unsorted/%E5%88%86%E7%B5%84%E5%A0%B1%E5%91%8A.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
 | 小明的作業.cpp | — | — | 已完成 | [unsorted/小明的作業.cpp](unsorted/%E5%B0%8F%E6%98%8E%E7%9A%84%E4%BD%9C%E6%A5%AD.cpp) |
 | 山六九之旅.cpp | — | — | 已完成 | [unsorted/山六九之旅.cpp](unsorted/%E5%B1%B1%E5%85%AD%E4%B9%9D%E4%B9%8B%E6%97%85.cpp) |
