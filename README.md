@@ -18,6 +18,7 @@
 | [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
+| [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://judge.tcirc.tw/problem/d026) | TCIRC | d026 | 已完成 | [tcirc/d026.cpp](tcirc/d026.cpp) |
 | -我也愛偶數 (swap 版).cpp | — | — | 已完成 | [unsorted/-我也愛偶數 (swap 版).cpp](unsorted/-%E6%88%91%E4%B9%9F%E6%84%9B%E5%81%B6%E6%95%B8%20%28swap%20%E7%89%88%29.cpp) |
@@ -39,7 +40,6 @@
 | 中華民國萬歲.cpp | — | — | 已完成 | [unsorted/中華民國萬歲.cpp](unsorted/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%90%AC%E6%AD%B2.cpp) |
 | 串串的強迫症.cpp | — | — | 已完成 | [unsorted/串串的強迫症.cpp](unsorted/%E4%B8%B2%E4%B8%B2%E7%9A%84%E5%BC%B7%E8%BF%AB%E7%97%87.cpp) |
 | 伏林的三角地.cpp | — | — | 已完成 | [unsorted/伏林的三角地.cpp](unsorted/%E4%BC%8F%E6%9E%97%E7%9A%84%E4%B8%89%E8%A7%92%E5%9C%B0.cpp) |
-| 例題 P-1-1. 合成函數(1).cpp | — | — | 已完成 | [unsorted/例題 P-1-1. 合成函數(1).cpp](unsorted/%E4%BE%8B%E9%A1%8C%20P-1-1.%20%E5%90%88%E6%88%90%E5%87%BD%E6%95%B8%281%29.cpp) |
 | 分組報告.cpp | — | — | 已完成 | [unsorted/分組報告.cpp](unsorted/%E5%88%86%E7%B5%84%E5%A0%B1%E5%91%8A.cpp) |
 | 加減乘除.cpp | — | — | 已完成 | [unsorted/加減乘除.cpp](unsorted/%E5%8A%A0%E6%B8%9B%E4%B9%98%E9%99%A4.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
