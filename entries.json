@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugazz4uy9c",
+      "title": "a004.文文的求婚.cpp",
+      "filename": "a004.文文的求婚.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n    while(cin>>a){\n    if(a%400==0){\n    \tcout<<\"閏年\\n\";\n\t}else if(a%100!=0&&a%4==0){\n\t\tcout<<\"閏年\\n\";\n\t}else{\n\t\tcout<<\"平年\\n\";\n\t}\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a004",
+      "notes": "",
+      "created": 1797686799520,
+      "updated": 1797686799520
+    },
+    {
       "id": "emxuga7563dlm",
       "title": "a003.兩光法師占卜術.cpp",
       "filename": "a003.兩光法師占卜術.cpp",
