@@ -329,9 +329,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a037",
-      "notes": "很直白的 就a比b大",
+      "notes": "很直白的 就a比b大swap一次",
       "created": 1797681968395,
-      "updated": 1797683925118
+      "updated": 1797683931539
     },
     {
       "id": "emxudfg96y37j",
