@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhb5gur5d7",
+      "title": "空間切割.cpp",
+      "filename": "空間切割.cpp",
+      "lang": "cpp",
+      "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint a;\n\nint main() {\n\twhile(std::cin>>a){\n\t\tcout<<(a*a*a+5*a+6)/6<<endl;\n\t}\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a044",
+      "notes": "純遞迴通式",
+      "created": 1797688486254,
+      "updated": 1797688486254
+    },
+    {
       "id": "emxuh9fdr7fo7",
       "title": "平面圓形切割.cpp",
       "filename": "平面圓形切割.cpp",
