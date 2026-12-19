@@ -12,7 +12,5 @@ int main() {
 			cout<<p[1].second<<"\n";
 		}
 		
-	}
-	
-	
+	}	
 }

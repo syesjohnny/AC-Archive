@@ -182,14 +182,14 @@
       "title": "棄保效應.cpp",
       "filename": "棄保效應.cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\twhile(cin>>a>>b>>c){\n\t\tpair<long long,char> p[3]={{a,'A'},{b,'B'},{c,'C'}};\n\t\tsort(p,p+3);\n\t\tif(p[2].first>p[0].first+p[1].first){\n\t\t\tcout<<p[2].second<<\"\\n\";\n\t\t}\n\t\telse{\n\t\t\tcout<<p[1].second<<\"\\n\";\n\t\t}\n\t\t\n\t}\n\t\n\t\n}\n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\twhile(cin>>a>>b>>c){\n\t\tpair<long long,char> p[3]={{a,'A'},{b,'B'},{c,'C'}};\n\t\tsort(p,p+3);\n\t\tif(p[2].first>p[0].first+p[1].first){\n\t\t\tcout<<p[2].second<<\"\\n\";\n\t\t}\n\t\telse{\n\t\t\tcout<<p[1].second<<\"\\n\";\n\t\t}\n\t\t\n\t}\t\n}\n",
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968405,
-      "updated": 1797681997577
+      "updated": 1797683529069
     },
     {
       "id": "emxudfg9g8a2m",
