@@ -166,13 +166,14 @@
       "status": "done",
       "tags": [
         "APCS",
-        "AP325"
+        "AP325",
+        "遞迴"
       ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/d002",
-      "notes": "",
+      "notes": "1.stoi等價pythonin",
       "created": 1797681968406,
-      "updated": 1797683432961
+      "updated": 1797683461137
     },
     {
       "id": "emxudfg9hs3u3",
