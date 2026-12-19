@@ -259,13 +259,13 @@
       "filename": "例題 P-1-1. 合成函數(1).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint eval(){\n\tstring a;\n\tint x,y;\n\tcin>>a;\n\tif(a==\"f\"){\n\t\tx=eval();\n\t\treturn 2*x-1;\n\t}else if(a==\"g\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\treturn x+2*y-3;\n\t}else{\n\t\treturn stoi(a);\n\t}\n}\nint main(){\n\tcout<<eval();\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968399,
-      "updated": 1797681968399
+      "updated": 1797682010961
     },
     {
       "id": "emxudfg9a5e88",
@@ -273,13 +273,13 @@
       "filename": "我愛偶數.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    if(a%2!=0){\n    \ta+=1;\n\t}\n\tif(b%2!=0){\n\t\tb-=1;\n\t}\n\tcout<<(b-a)/2+1;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968398,
-      "updated": 1797681968398
+      "updated": 1797682012609
     },
     {
       "id": "emxudfg99zg77",
@@ -287,13 +287,13 @@
       "filename": "我不說髒話.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    for(int i=0;i<a;i++){\n    \tcout<<\"I don't say swear words!\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968397,
-      "updated": 1797681968397
+      "updated": 1797682014658
     },
     {
       "id": "emxudfg986518",
@@ -301,13 +301,13 @@
       "filename": "我也愛偶數.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    if(a%2!=0){\n    \ta+=1;\n\t}\n\tif(b%2!=0){\n\t\tb-=1;\n\t}\n\tcout<<(a+b)*(((b-a)/2)+1)/2;\n    \n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968396,
-      "updated": 1797681968396
+      "updated": 1797682016041
     },
     {
       "id": "emxudfg97ocrr",
@@ -315,13 +315,13 @@
       "filename": "-我也愛偶數 (swap 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    if(a>b){\n    \tswap(a,b);\n\t}\n\n    if(a%2!=0){\n    \ta+=1;\n\t}\n\tif(b%2!=0){\n\t\tb-=1;\n\t}\n\tcout<<(a+b)*(((b-a)/2)+1)/2;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968395,
-      "updated": 1797681968395
+      "updated": 1797682017729
     },
     {
       "id": "emxudfg96y37j",
@@ -329,13 +329,13 @@
       "filename": "串串的強迫症.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"\\\\I am Chuang Chuang\\\"\\n\\n\\\\He is Diang Diang\\\"\";\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968394,
-      "updated": 1797681968394
+      "updated": 1797682019585
     },
     {
       "id": "emxudfg96c91z",
@@ -343,13 +343,13 @@
       "filename": "伏林的三角地.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    double a,b,c;\n    cin>>a>>b>>c;\n    double s=(a+b+c)/2;\n    cout<<(long long)(s*(s-a)*(s-b)*(s-c));\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968394,
-      "updated": 1797681968394
+      "updated": 1797682021417
     },
     {
       "id": "emxudfg95bmcd",
@@ -357,13 +357,13 @@
       "filename": "加減乘除.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    string n;\n\twhile(cin>>a>>n>>b){\n\t    if(n==\"+\"){\n\t    \tcout<<a+b;\n\t\t}else if(n==\"-\"){\n\t\t\tcout<<a-b;\n\t\t}else if(n==\"*\"){\n\t\t\tcout<<a*b;\n\t\t}else{\n\t\t\tcout<<a/b;\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968393,
-      "updated": 1797681968393
+      "updated": 1797682023048
     },
     {
       "id": "emxudfg941dmb",
@@ -371,13 +371,13 @@
       "filename": "文文的求婚--續集 (n 行版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a,b;\n    cin>>b;\n    for(int i=0;i<b;i++){\n\t    cin>>a;\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968392,
-      "updated": 1797681968392
+      "updated": 1797682024864
     },
     {
       "id": "emxudfg93woy4",
@@ -385,13 +385,13 @@
       "filename": "文文的求婚--續集 (EOF 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    while(cin>>a){\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968391,
-      "updated": 1797681968391
+      "updated": 1797682027450
     },
     {
       "id": "emxudfg927vht",
@@ -399,13 +399,13 @@
       "filename": "文文的求婚--續集 (Case 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a,b;\n    cin>>b;\n    for(int i=0;i<b;i++){\n\t    cin>>a;\n\t    cout<<\"Case \"<<i+1<<\": \";\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968390,
-      "updated": 1797681968390
+      "updated": 1797682029809
     },
     {
       "id": "emxudfg91y2r4",
@@ -413,13 +413,13 @@
       "filename": "文文的求婚--續集 (1 行版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    if(a%4==0&&a%100!=0||a%400==0){\n    \tcout<<\"a leap year\";\n\t}else{\n\t\tcout<<\"a normal year\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968389,
-      "updated": 1797681968389
+      "updated": 1797682031849
     },
     {
       "id": "emxudfg90o1my",
@@ -427,13 +427,13 @@
       "filename": "文文的求婚--續集 (0 尾版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    while(cin>>a&&a!=0){\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968388,
-      "updated": 1797681968388
+      "updated": 1797682033929
     },
     {
       "id": "emxudfg8z01ln",
