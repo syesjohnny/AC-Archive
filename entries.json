@@ -8,12 +8,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    cin>>a>>b;\n    cout<<a%b;\n}\n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "basic"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b007",
       "notes": "",
       "created": 1797681968420,
-      "updated": 1797682128440
+      "updated": 1797682170381
     },
     {
       "id": "emxudfg9uq13u",
