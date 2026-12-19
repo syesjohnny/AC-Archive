@@ -7,6 +7,7 @@
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
+| [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | -我也愛偶數 (swap 版).cpp | — | — | 已完成 | [unsorted/-我也愛偶數 (swap 版).cpp](unsorted/-%E6%88%91%E4%B9%9F%E6%84%9B%E5%81%B6%E6%95%B8%20%28swap%20%E7%89%88%29.cpp) |
 | 0 與 1.cpp | — | — | 已完成 | [unsorted/0 與 1.cpp](unsorted/0%20%E8%88%87%201.cpp) |
@@ -54,7 +55,6 @@
 | 電話客服中心.cpp | — | — | 已完成 | [unsorted/電話客服中心.cpp](unsorted/%E9%9B%BB%E8%A9%B1%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83.cpp) |
 | 電電的三角形.cpp | — | — | 已完成 | [unsorted/電電的三角形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E4%B8%89%E8%A7%92%E5%BD%A2.cpp) |
 | 電電的強迫症.cpp | — | — | 已完成 | [unsorted/電電的強迫症.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E5%BC%B7%E8%BF%AB%E7%97%87.cpp) |
-| 電電的梯形.cpp | — | — | 已完成 | [unsorted/電電的梯形.cpp](unsorted/%E9%9B%BB%E9%9B%BB%E7%9A%84%E6%A2%AF%E5%BD%A2.cpp) |
 
 ## 問題與心得
 
