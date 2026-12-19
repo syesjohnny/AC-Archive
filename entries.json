@@ -125,9 +125,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a030",
-      "notes": "",
+      "notes": "max_element前要加",
       "created": 1797681968409,
-      "updated": 1797683204847
+      "updated": 1797683216894
     },
     {
       "id": "emxudfg9kbe2e",
