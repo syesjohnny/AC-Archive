@@ -63,4 +63,4 @@
 **心得**
 
 1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
-2. c++的
+2. c++使用ㄐㄧ
