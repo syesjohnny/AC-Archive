@@ -5,6 +5,7 @@
 | 題目 | 評測站 | 題號 | 狀態 | 檔案 |
 |---|---|---|---|---|
 | [還要等多久啊.cpp](https://judge.tcirc.tw/problem/a018) | TCIRC | a018 | 已完成 | [tcirc/a018.cpp](tcirc/a018.cpp) |
+| [誰比較長 (一).cpp](https://judge.tcirc.tw/problem/b002) | TCIRC | b002 | 已完成 | [tcirc/b002.cpp](tcirc/b002.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | -我也愛偶數 (swap 版).cpp | — | — | 已完成 | [unsorted/-我也愛偶數 (swap 版).cpp](unsorted/-%E6%88%91%E4%B9%9F%E6%84%9B%E5%81%B6%E6%95%B8%20%28swap%20%E7%89%88%29.cpp) |
 | 0 與 1.cpp | — | — | 已完成 | [unsorted/0 與 1.cpp](unsorted/0%20%E8%88%87%201.cpp) |
@@ -48,7 +49,6 @@
 | 糟糕，我發燒了！.cpp | — | — | 已完成 | [unsorted/糟糕，我發燒了！.cpp](unsorted/%E7%B3%9F%E7%B3%95%EF%BC%8C%E6%88%91%E7%99%BC%E7%87%92%E4%BA%86%EF%BC%81.cpp) |
 | 習題 Q-1-2. 合成函數(2) (APCS201902).cpp | — | — | 已完成 | [unsorted/習題 Q-1-2. 合成函數(2) (APCS201902).cpp](unsorted/%E7%BF%92%E9%A1%8C%20Q-1-2.%20%E5%90%88%E6%88%90%E5%87%BD%E6%95%B8%282%29%20%28APCS201902%29.cpp) |
 | 該減肥了！.cpp | — | — | 已完成 | [unsorted/該減肥了！.cpp](unsorted/%E8%A9%B2%E6%B8%9B%E8%82%A5%E4%BA%86%EF%BC%81.cpp) |
-| 誰比較長 (一).cpp | — | — | 已完成 | [unsorted/誰比較長 (一).cpp](unsorted/%E8%AA%B0%E6%AF%94%E8%BC%83%E9%95%B7%20%28%E4%B8%80%29.cpp) |
 | 買鉛筆.cpp | — | — | 已完成 | [unsorted/買鉛筆.cpp](unsorted/%E8%B2%B7%E9%89%9B%E7%AD%86.cpp) |
 | 電腦教室.cpp | — | — | 已完成 | [unsorted/電腦教室.cpp](unsorted/%E9%9B%BB%E8%85%A6%E6%95%99%E5%AE%A4.cpp) |
 | 電話客服中心.cpp | — | — | 已完成 | [unsorted/電話客服中心.cpp](unsorted/%E9%9B%BB%E8%A9%B1%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83.cpp) |
