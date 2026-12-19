@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxug7hwmedxp",
+      "title": "貼上的程式碼",
+      "filename": "",
+      "lang": "cpp",
+      "code": "#include <iostream>\nusing namespace std;\nstring a;\nint main() {\n\tcin>>a;\n\tcout << \"hello, \" << a;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a001",
+      "notes": "",
+      "created": 1797686636196,
+      "updated": 1797686636196
+    },
+    {
       "id": "emxufy47h3opc",
       "title": "十二生肖.cpp",
       "filename": "",
