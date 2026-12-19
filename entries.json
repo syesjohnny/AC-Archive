@@ -495,14 +495,14 @@
       "title": "山六九之旅.cpp",
       "filename": "山六九之旅.cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<(a>=6)*590+(a>=12)*200+(a>=18)*100-(a>=60)*491;\n\t\n} \n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<(a>=6)*590+(a>=12)*200+(a>=18)*100-(a>=60)*491;\n} \n",
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a031",
       "notes": "",
       "created": 1797681968384,
-      "updated": 1797684306502
+      "updated": 1797684312656
     },
     {
       "id": "emxudfg8voupj",
