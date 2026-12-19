@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugkb0cgofb",
+      "title": "矩陣的翻轉.cpp",
+      "filename": "矩陣的翻轉.cpp",
+      "lang": "cpp",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a015",
+      "notes": "",
+      "created": 1797687233724,
+      "updated": 1797687233724
+    },
+    {
       "id": "emxugjp30efb5",
       "title": "羅馬數字.cpp",
       "filename": "羅馬數字.cpp",
