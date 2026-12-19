@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufo2bdp798",
+      "title": "我變輕惹⁉︎⁈.cpp",
+      "filename": "我變輕惹⁉︎⁈.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tdouble a;\n\twhile(cin>>a){\n\t\tcout<<fixed<<setprecision(5)<<a*0.1654<<\"\\n\";\n\t}\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://judge.tcirc.tw/problem/b008",
+      "notes": "",
+      "created": 1797685729465,
+      "updated": 1797685733896
+    },
+    {
       "id": "emxufkgi0mrya",
       "title": "沒有手機的下課時間.cpp",
       "filename": "沒有手機的下課時間.cpp",
