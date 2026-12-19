@@ -5,7 +5,7 @@ int a,b,po;
 
 int main() {
 	cin>>a;
-	for(int i=0; i<to_string(a).length();i++){
+	for(int i=0;i<to_string(a).length();i++){
 		po=1;
 		for(int j=1;j<=i;j++){
 			po*=10;
