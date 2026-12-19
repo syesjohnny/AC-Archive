@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugcbvy7xfy",
+      "title": "a005.Eva 的回家作業.cpp",
+      "filename": "a005.Eva 的回家作業.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c,d,e,f;\n\tios::sync_with_stdio(0);\n    cin.tie(0);\n\tcin>>a;\n\tfor(int i;i<a;i++){\n\t\tcin>>b>>c>>d>>e;\n\t\tif(c-b==d-c){\n\t\t\tcout<<b<<\" \"<<c<<\" \"<<d<<\" \"<<e<<\" \"<<e+c-b<<endl;\n\t\t}else{\n\t\t\tcout<<b<<\" \"<<c<<\" \"<<d<<\" \"<<e<<\" \"<<e*c/b<<endl;\n\t\t}\n\t}\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a005",
+      "notes": "up jo",
+      "created": 1797686861614,
+      "updated": 1797686861614
+    },
+    {
       "id": "emxugazz4uy9c",
       "title": "a004.文文的求婚.cpp",
       "filename": "a004.文文的求婚.cpp",
