@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufh3rukwqt",
+      "title": "獨角蟲進化計算器.cpp",
+      "filename": "獨角蟲進化計算器.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    cout<<(a+b-2)/11;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://judge.tcirc.tw/problem/a005",
+      "notes": "",
+      "created": 1797685404762,
+      "updated": 1797685406927
+    },
+    {
       "id": "emxufg7g2noi2",
       "title": "經濟大恐慌.cpp",
       "filename": "經濟大恐慌.cpp",
