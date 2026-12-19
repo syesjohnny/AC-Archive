@@ -87,6 +87,7 @@
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
+| 平面圓形切割.cpp | — | — | 已完成 | [unsorted/平面圓形切割.cpp](unsorted/%E5%B9%B3%E9%9D%A2%E5%9C%93%E5%BD%A2%E5%88%87%E5%89%B2.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
@@ -253,3 +254,9 @@ ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
 **心得**
 
 因為數列硬要求4個直接硬爆
+
+### 平面圓形切割.cpp
+
+**心得**
+
+純遞迴通式

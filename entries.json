@@ -2,6 +2,22 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuh9fdr7fo7",
+      "title": "平面圓形切割.cpp",
+      "filename": "平面圓形切割.cpp",
+      "lang": "cpp",
+      "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint a;\n\nint main() {\n\twhile(std::cin>>a){\n\t\tcout<<2*a+(a-2)*(a-1)<<endl;\n\t}\n}",
+      "status": "done",
+      "tags": [
+        "https://zerojudge.tw/ShowProblem?problemid=a042"
+      ],
+      "issues": "",
+      "source": "",
+      "notes": "純遞迴通式",
+      "created": 1797688405792,
+      "updated": 1797688408248
+    },
+    {
       "id": "emxuh6dvu02ai",
       "title": "阿姆斯壯數.cpp",
       "filename": "阿姆斯壯數.cpp",
