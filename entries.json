@@ -1277,10 +1277,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://judge.tcirc.tw/problem/a031",
+      "source": "https://judge.tcirc.tw/problem/a031,https://zerojudge.tw/ShowProblem?problemid=d460",
       "notes": "無使用if else",
       "created": 1797681968384,
-      "updated": 1797684339507
+      "updated": 1797692965985
     },
     {
       "id": "emxudfg8voupj",
