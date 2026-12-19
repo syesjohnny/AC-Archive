@@ -6,14 +6,14 @@
       "title": "數字翻轉.cpp",
       "filename": "數字翻轉.cpp",
       "lang": "cpp",
-      "code": "#include <iostream>\n\nusing namespace std;\nint a,b,po;\n\nint main() {\n\tcin>>a;\n\t//54321\n\tfor(int i=0; i<to_string(a).length();i++){\n\t\tpo=1;\n\t\tfor(int j=1;j<=i;j++){\n\t\t\tpo*=10;\n\t\t}\n\t\tb+=po*stoi(std::string(1,to_string(a)[i]));\n\t}\n\n\tcout<<b;\n}",
+      "code": "#include <iostream>\n\nusing namespace std;\nint a,b,po;\n\nint main() {\n\tcin>>a;\n\tfor(int i=0; i<to_string(a).length();i++){\n\t\tpo=1;\n\t\tfor(int j=1;j<=i;j++){\n\t\t\tpo*=10;\n\t\t}\n\t\tb+=po*stoi(std::string(1,to_string(a)[i]));\n\t}\n\n\tcout<<b;\n}",
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a038",
       "notes": "",
       "created": 1797688071846,
-      "updated": 1797688071847
+      "updated": 1797688081926
     },
     {
       "id": "emxuh1e9jco7h",
