@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufy47h3opc",
+      "title": "貼上的程式碼",
+      "filename": "",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string animal[12]={\"Rat\",\"Ox\",\"Tiger\",\"Hare\",\"Dragon\",\"Snake\",\"Horse\",\"Sheep\",\"Monkey\",\"Rooster\",\"Dog\",\"Pig\"};\n    int n;\n    while(cin>>n) {\n        cout<<animal[(n-4)%12]<<\"\\n\";\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797686198542,
+      "updated": 1797686201133
+    },
+    {
       "id": "emxufwkpf6op9",
       "title": "電電找因數.cpp",
       "filename": "電電找因數.cpp",
