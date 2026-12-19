@@ -147,13 +147,13 @@ stoi 等價 python int()
 
 **心得**
 
-運用pair快速解題
+運用 pair 快速解題
 
 ### 該減肥了！.cpp
 
 **心得**
 
-可以將bool和int運算 true=1 false=0
+可以將 bool和int運算 true=1 false=0
 
 ### 電腦教室.cpp
 

@@ -141,7 +141,7 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a024",
-      "notes": "可以將bool和int運算 true=1 false=0",
+      "notes": "可以將 bool和int運算 true=1 false=0",
       "created": 1797681968408,
       "updated": 1797683388660
     },
@@ -187,9 +187,9 @@
       "tags": [],
       "issues": "理解題目花了點時間",
       "source": "",
-      "notes": "運用pair快速解題",
+      "notes": "運用 pair 快速解題",
       "created": 1797681968405,
-      "updated": 1797683581896
+      "updated": 1797685014411
     },
     {
       "id": "emxudfg9g8a2m",
