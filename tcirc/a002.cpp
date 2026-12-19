@@ -1,6 +1,6 @@
 #include <bits/stdc++.h> 
 using namespace std;
-int main(){
+int main() {
     int code[26]={
         10,11,12,13,14,15,16,17,34,
         18,19,20,21,22,35,23,24,25,
