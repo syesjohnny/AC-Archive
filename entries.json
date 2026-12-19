@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhfhwp4mq6",
+      "title": "MOD3.cpp",
+      "filename": "MOD3.cpp",
+      "lang": "cpp",
+      "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint k,t,x,y,z;\nint main(){\n\tcin>>k;\n\tfor(int i=0;i<k;i++){\n\t\tcin>>t;\n\t\tif(t%3==0){\n\t\t\tx+=1;\n\t\t}else if(t%3==1){\n\t\t\ty+=1;\n\t\t}else{\n\t\t\tz+=1;\n\t\t}\n\t}\n\tcout<<x<<\" \"<<y<<\" \"<<z;\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a058",
+      "notes": "",
+      "created": 1797688689001,
+      "updated": 1797688689001
+    },
+    {
       "id": "emxuheoo2hj7v",
       "title": "電話客服中心 (重複題).cpp",
       "filename": "電話客服中心 (重複題).cpp",
