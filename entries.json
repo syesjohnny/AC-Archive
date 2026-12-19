@@ -111,7 +111,7 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a002",
-      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-用ascii得到int",
+      "notes": "1. 大量初始化資料分行寫比較不會亂掉😩\n2. 文字可以藉由+-用 ascii得到int",
       "created": 1797681968412,
       "updated": 1797683241493
     },
@@ -125,9 +125,9 @@
       "tags": [],
       "issues": "錯誤使用max_element，嘗試輸出指標而編譯錯誤",
       "source": "https://judge.tcirc.tw/problem/a030",
-      "notes": "1.等價 python 中的 max()\n2.max_element 前要加*取值",
+      "notes": "1. 等價 python 中的 max()\n2. max_element 前要加*取值",
       "created": 1797681968409,
-      "updated": 1797683334504
+      "updated": 1797683339422
     },
     {
       "id": "emxudfg9kbe2e",

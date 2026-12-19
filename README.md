@@ -66,15 +66,15 @@
 
 **心得**
 
-1.等價 python 中的 max()
-2.max_element 前要加*取值
+1. 等價 python 中的 max()
+2. max_element 前要加*取值
 
 ### 電話客服中心.cpp
 
 **心得**
 
 1. 大量初始化資料分行寫比較不會亂掉😩
-2. 文字可以藉由+-用ascii得到int
+2. 文字可以藉由+-用 ascii得到int
 
 ### 誰比較長 (一).cpp
 
