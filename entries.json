@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhpo7624cs",
+      "title": "麥哲倫的陰謀.cpp",
+      "filename": "麥哲倫的陰謀.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b;\n    while(cin>>a>>b)cout<<b+(a!=b)<<'\\n';\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a095",
+      "notes": "經典邏輯問題",
+      "created": 1797689163714,
+      "updated": 1797689163714
+    },
+    {
       "id": "emxuhidhsagc9",
       "title": "完全平方和.cpp",
       "filename": "完全平方和.cpp",
