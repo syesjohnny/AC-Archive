@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufphema0b2",
+      "title": "不及格的危機.cpp",
+      "filename": "不及格的危機.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tfloat a,b,c;\n\tcin>>a>>b>>c;\n\tif((b*(a-1)+c)/a>=60){\n\t\tcout<<\"PASS\";\n\t}else{\n\t\tcout<<\"FAIL\";\n\t}\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797685795678,
+      "updated": 1797685795678
+    },
+    {
       "id": "emxufoxhqkodo",
       "title": "姐妹校交流.cpp",
       "filename": "姐妹校交流.cpp",
