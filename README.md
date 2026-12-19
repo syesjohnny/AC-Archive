@@ -59,6 +59,7 @@
 | [串串的三角形.cpp](https://judge.tcirc.tw/problem/b014) | TCIRC | b014 | 未完成 | [tcirc/b014.cpp](tcirc/b014.cpp) |
 | [山谷的回聲.cpp](https://judge.tcirc.tw/problem/b016) | TCIRC | b016 | 已完成 | [tcirc/b016.cpp](tcirc/b016.cpp) |
 | [病毒的增生.cpp](https://judge.tcirc.tw/problem/b017) | TCIRC | b017 | 未完成 | [tcirc/b017.cpp](tcirc/b017.cpp) |
+| [可樂成癮患者.cpp](https://judge.tcirc.tw/problem/b018) | TCIRC | b018 | 未完成 | [tcirc/b018.cpp](tcirc/b018.cpp) |
 | [Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
@@ -66,7 +67,6 @@
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
-| 可樂成癮患者.cpp | — | — | 未完成 | [unsorted/可樂成癮患者.cpp](unsorted/%E5%8F%AF%E6%A8%82%E6%88%90%E7%99%AE%E6%82%A3%E8%80%85.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
