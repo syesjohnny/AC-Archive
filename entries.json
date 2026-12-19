@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufoxhqkodo",
+      "title": "姐妹校交流.cpp",
+      "filename": "姐妹校交流.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tfloat a,b;\n\tcin>>a>>b;\n\tcout<<fixed<<setprecision(5)<<b/a;\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797685769870,
+      "updated": 1797685769870
+    },
+    {
       "id": "emxufo2bdp798",
       "title": "我變輕惹⁉︎⁈.cpp",
       "filename": "我變輕惹⁉︎⁈.cpp",
