@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhut03hpvj",
+      "title": "Print it all.cpp",
+      "filename": "Print it all.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    while(cin>>n){\n        bool f=0;\n        for(int i=1;i<n;i++){\n            if(i%7!=0){\n                if(f)cout<<' ';\n                cout<<i;\n                f=1;\n            }\n        }\n        cout<<'\\n';\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a147",
+      "notes": "",
+      "created": 1797689403219,
+      "updated": 1797689403219
+    },
+    {
       "id": "emxuhsdeonk13",
       "title": "質數又來囉.cpp",
       "filename": "質數又來了",
