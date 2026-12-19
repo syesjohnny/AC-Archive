@@ -62,7 +62,7 @@
 
 **問題**
 
-錯誤使用max_element，
+錯誤使用max_element，編譯錯ㄨ
 
 **心得**
 
