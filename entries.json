@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufrajg8f2p",
+      "title": "閏年問題.cpp",
+      "filename": "閏年問題.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    if(a%4==0&&a%100!=0||a%400==0){\n    \tcout<<\"閏年\";\n\t}else{\n\t    cout<<\"平年\";\n\t}\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797685880092,
+      "updated": 1797685880092
+    },
+    {
       "id": "emxufphema0b2",
       "title": "不及格的危機.cpp",
       "filename": "不及格的危機.cpp",
