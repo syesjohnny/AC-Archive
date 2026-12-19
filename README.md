@@ -91,6 +91,7 @@
 | [完全平方和.cpp](https://zerojudge.tw/ShowProblem?problemid=a059) | ZeroJudge | a059 | 已完成 | [zerojudge/a059.cpp](zerojudge/a059.cpp) |
 | [麥哲倫的陰謀.cpp](https://zerojudge.tw/ShowProblem?problemid=a095) | ZeroJudge | a095 | 已完成 | [zerojudge/a095.cpp](zerojudge/a095.cpp) |
 | [排序.cpp](https://zerojudge.tw/ShowProblem?problemid=a104) | ZeroJudge | a104 | 已完成 | [zerojudge/a104.cpp](zerojudge/a104.cpp) |
+| [質數又來了](https://zerojudge.tw/ShowProblem?problemid=a121) | ZeroJudge | a121 | 未完成 | [zerojudge/a121.txt](zerojudge/a121.txt) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |

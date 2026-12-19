@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuhsdeonk13",
+      "title": "質數又來了",
+      "filename": "質數又來了",
+      "lang": "",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a121",
+      "notes": "",
+      "created": 1797689289739,
+      "updated": 1797689289739
+    },
+    {
       "id": "emxuhrj9uh7sh",
       "title": "排序.cpp",
       "filename": "排序.cpp",
