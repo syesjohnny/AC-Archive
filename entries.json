@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxugvdpyxpvm",
+      "title": "大數運算.cpp",
+      "filename": "大數運算.cpp",
+      "lang": "cpp",
+      "code": "暫無",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a021",
+      "notes": "",
+      "created": 1797687750454,
+      "updated": 1797687750454
+    },
+    {
       "id": "emxugrikpezfi",
       "title": "身分證檢驗.cpp",
       "filename": "身分證檢驗.cpp",
