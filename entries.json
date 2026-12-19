@@ -139,9 +139,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a024",
-      "notes": "可以將bool進行",
+      "notes": "可以將bool和int運算 ",
       "created": 1797681968408,
-      "updated": 1797683375041
+      "updated": 1797683380897
     },
     {
       "id": "emxudfg9j0y2y",
