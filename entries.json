@@ -239,13 +239,13 @@
       "filename": "奇怪的老闆.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(false);\n    cin.tie(0);\n\tint n,q;\n\tcin>>n>>q;\n\tvector<int> v(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>v[i];\n\t}\n\tint a,b;\n\tfor(int i=0;i<q;i++){\n\t\tcin>>a>>b;\n\t\tcout<<*max_element(v.begin()+a-1,v.begin()+b)-*min_element(v.begin()+a-1,v.begin()+b)<<\"\\n\";\n\t}\n}\n",
-      "status": "done",
+      "status": "todo",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968400,
-      "updated": 1797682004904
+      "updated": 1797683714099
     },
     {
       "id": "emxudfg9bf7oa",

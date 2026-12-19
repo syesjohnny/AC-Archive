@@ -42,7 +42,7 @@
 | 例題 P-3-2. 括弧配對.cpp | — | — | 已完成 | [unsorted/例題 P-3-2. 括弧配對.cpp](unsorted/%E4%BE%8B%E9%A1%8C%20P-3-2.%20%E6%8B%AC%E5%BC%A7%E9%85%8D%E5%B0%8D.cpp) |
 | 分組報告.cpp | — | — | 已完成 | [unsorted/分組報告.cpp](unsorted/%E5%88%86%E7%B5%84%E5%A0%B1%E5%91%8A.cpp) |
 | 加減乘除.cpp | — | — | 已完成 | [unsorted/加減乘除.cpp](unsorted/%E5%8A%A0%E6%B8%9B%E4%B9%98%E9%99%A4.cpp) |
-| 奇怪的老闆.cpp | — | — | 已完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
+| 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
 | 小明的作業.cpp | — | — | 已完成 | [unsorted/小明的作業.cpp](unsorted/%E5%B0%8F%E6%98%8E%E7%9A%84%E4%BD%9C%E6%A5%AD.cpp) |
 | 山六九之旅.cpp | — | — | 已完成 | [unsorted/山六九之旅.cpp](unsorted/%E5%B1%B1%E5%85%AD%E4%B9%9D%E4%B9%8B%E6%97%85.cpp) |
 | 我不說髒話.cpp | — | — | 已完成 | [unsorted/我不說髒話.cpp](unsorted/%E6%88%91%E4%B8%8D%E8%AA%AA%E9%AB%92%E8%A9%B1.cpp) |
