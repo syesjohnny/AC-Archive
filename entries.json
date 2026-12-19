@@ -355,11 +355,11 @@
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    double a,b,c;\n    cin>>a>>b>>c;\n    double s=(a+b+c)/2;\n    cout<<(long long)(s*(s-a)*(s-b)*(s-c));\n}\n",
       "status": "done",
       "tags": [],
-      "issues": "原來資測一直過不了，套個ll就行了\n原本直接用了海龍公式，不過題",
+      "issues": "原來資測一直過不了，套個ll就行了\n原本直接用了海龍公式，不過題目要的是平方，所以根本",
       "source": "https://judge.tcirc.tw/problem/a035",
       "notes": "",
       "created": 1797681968394,
-      "updated": 1797684064425
+      "updated": 1797684075434
     },
     {
       "id": "emxudfg95bmcd",
