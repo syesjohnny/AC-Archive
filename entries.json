@@ -7,13 +7,13 @@
       "filename": "二進位制轉換.cpp",
       "lang": "cpp",
       "code": "#include <iostream>\n\nusing namespace std;\nint a;\nstring b;\nint main() {\n\twhile (std::cin>>a){\n\n\t\twhile (a!=0){\n\t\t\tb=to_string(a%2)+b;\n\t\t\ta=(a-a%2)/2;\n\t\t}\n\t\tcout<<b<<endl;\n\t\tb=\"\";\n\t}\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a034",
       "notes": "",
       "created": 1797688031095,
-      "updated": 1797688031095
+      "updated": 1797688035920
     },
     {
       "id": "emxugz1heo2vi",
