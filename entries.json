@@ -570,9 +570,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a013",
-      "notes": "getline可取得整行 不像cin一次只",
+      "notes": "getline可取得整行 不像cin會將空格分開",
       "created": 1797681968380,
-      "updated": 1797684557798
+      "updated": 1797684568708
     },
     {
       "id": "emxudfg8r3tbz",
