@@ -115,6 +115,7 @@
 | [2. Pair.cpp](https://zerojudge.tw/ShowProblem?problemid=n368) | ZeroJudge | n368 | 已完成 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [小明的次方和(簡單版).cpp](https://zerojudge.tw/ShowProblem?problemid=q082) | ZeroJudge | q082 | 未完成 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://zerojudge.tw/ShowProblem?problemid=s207) | ZeroJudge | s207 | 已完成 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
+| 冪 (Power).cpp | — | — | 已完成 | [unsorted/冪 (Power).cpp](unsorted/%E5%86%AA%20%28Power%29.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得

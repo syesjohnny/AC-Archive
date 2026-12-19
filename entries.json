@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxukmgue856o",
+      "title": "冪 (Power).cpp",
+      "filename": "冪 (Power).cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    cin>>a>>b;\n    long long c=a;\n    while(a<=b){\n        cout<<a<<'\\n';\n        a*=c;\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797694053062,
+      "updated": 1797694053062
+    },
+    {
       "id": "emxukjj7yo5e1",
       "title": "1. 人力分配.cpp",
       "filename": "1. 人力分配.cpp",
