@@ -7,13 +7,13 @@
       "filename": "閏年問題.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    if(a%4==0&&a%100!=0||a%400==0){\n    \tcout<<\"閏年\";\n\t}else{\n\t    cout<<\"平年\";\n\t}\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
-      "source": "",
+      "source": "https://judge.tcirc.tw/problem/b013",
       "notes": "",
       "created": 1797685880092,
-      "updated": 1797685880092
+      "updated": 1797685887500
     },
     {
       "id": "emxufphema0b2",
