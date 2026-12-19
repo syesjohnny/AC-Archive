@@ -36,12 +36,14 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tdouble x;\n\tcin>>x;\n\tx=(x-32)*5/9;\n    cout<<fixed<<setprecision(3)<<x;\n}\n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "tip"
+      ],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968417,
-      "updated": 1797681979353
+      "updated": 1797682255924
     },
     {
       "id": "emxudfg9s5wty",
