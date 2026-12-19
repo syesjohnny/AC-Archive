@@ -15,7 +15,6 @@
 | [加減乘除.cpp](https://judge.tcirc.tw/problem/a011) | TCIRC | a011 | 已完成 | [tcirc/a011.cpp](tcirc/a011.cpp) |
 | [Johnny B. Goode.cpp](https://judge.tcirc.tw/problem/a012) | TCIRC | a012 | 已完成 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://judge.tcirc.tw/problem/a013) | TCIRC | a013 | 已完成 | [tcirc/a013.cpp](tcirc/a013.cpp) |
-| [中華民國萬歲.cpp](https://judge.tcirc.tw/problem/a014) | TCIRC | a014 | 已完成 | [tcirc/a014.cpp](tcirc/a014.cpp) |
 | [妳那裡現在幾點了.cpp](https://judge.tcirc.tw/problem/a015) | TCIRC | a015 | 已完成 | [tcirc/a015.cpp](tcirc/a015.cpp) |
 | [糟糕，我發燒了！.cpp](https://judge.tcirc.tw/problem/a016) | TCIRC | a016 | 已完成 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [BASIC 的 SGN 函數.cpp](https://judge.tcirc.tw/problem/a017) | TCIRC | a017 | 已完成 | [tcirc/a017.cpp](tcirc/a017.cpp) |
@@ -66,6 +65,7 @@
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://judge.tcirc.tw/problem/d026) | TCIRC | d026 | 已完成 | [tcirc/d026.cpp](tcirc/d026.cpp) |
+| [中華民國萬歲.cpp](https://judge.tcirc.tw/problem/a014https://zerojudge.tw/ShowProblem?problemid=d049) | TCIRC | d049 | 已完成 | [tcirc/d049.cpp](tcirc/d049.cpp) |
 | [哈囉.cpp](https://zerojudge.tw/ShowProblem?problemid=a001) | ZeroJudge | a001 | 已完成 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
 | [簡易加法.cpp](https://zerojudge.tw/ShowProblem?problemid=a002) | ZeroJudge | a002 | 已完成 | [zerojudge/a002. 簡易加法](zerojudge/a002.%20%E7%B0%A1%E6%98%93%E5%8A%A0%E6%B3%95) |
 | [兩光法師占卜術.cpp](https://zerojudge.tw/ShowProblem?problemid=a003) | ZeroJudge | a003 | 已完成 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
