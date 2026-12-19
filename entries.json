@@ -164,12 +164,15 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint eval(){\n\tstring a;\n\tint x,y,z;\n\tcin>>a;\n\tif(a==\"f\"){\n\t\tx=eval();\n\t\treturn 2*x-3;\n\t}else if(a==\"g\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\treturn 2*x+y-7;\n\t}else if(a==\"h\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\tz=eval();\n\t\treturn 3*x-2*y+z;\n\t}else{\n\t\treturn stoi(a);\n\t}\n}\nint main(){\n\tcout<<eval();\n} \n",
       "status": "done",
-      "tags": [],
+      "tags": [
+        "APCS",
+        "AP325"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/d002",
       "notes": "",
       "created": 1797681968406,
-      "updated": 1797683414301
+      "updated": 1797683432961
     },
     {
       "id": "emxudfg9hs3u3",
