@@ -35,13 +35,13 @@
       "filename": "可樂成癮患者.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b,last,sum;\n    cin>>a>>b;\n    sum=a+b;\n    sum+=b/3;\n    a+=b/3;\n    while(a>=5){\n\t    last=a/5;\n\t    sum+=last;\n\t    a=(a%5)+last;\n    }\n    cout<<sum;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b018",
       "notes": "有點小複雜，用紙筆先演算一次比較不會錯",
       "created": 1797686050116,
-      "updated": 1797686100252
+      "updated": 1797686237662
     },
     {
       "id": "emxufteooq8hv",
@@ -49,13 +49,13 @@
       "filename": "病毒的增生.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int k;\n    cin>>k;\n    long long p=1;\n    for(int i=0;i<k;i++){\n    \tp*=2;\n\t}\n    cout<<p;\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b017",
       "notes": "",
       "created": 1797685978776,
-      "updated": 1797685982376
+      "updated": 1797686240253
     },
     {
       "id": "emxufsto7381g",
@@ -77,13 +77,13 @@
       "filename": "串串的三角形.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\n\nusing namespace std;\nint main() {\n    long long a,b,c;\n\tcin>>a>>b>>c;\n    if(a+b<=c){\n        cout<<\"NULL\";\n    } \n    else {\n        long long lhs=a*a+b*b;\n        long long rhs=c*c;\n        if (lhs>rhs){\n            cout<<\"Acute Triangle\";\n        } \n        else if(lhs==rhs){\n            cout<<\"Right Triangle\";\n        } \n        else{\n            cout<<\"Obtuse Triangle\";\n        }\n    }\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b014",
       "notes": "",
       "created": 1797685915737,
-      "updated": 1797685929145
+      "updated": 1797686241669
     },
     {
       "id": "emxufrajg8f2p",
@@ -105,13 +105,13 @@
       "filename": "不及格的危機.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tfloat a,b,c;\n\tcin>>a>>b>>c;\n\tif((b*(a-1)+c)/a>=60){\n\t\tcout<<\"PASS\";\n\t}else{\n\t\tcout<<\"FAIL\";\n\t}\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b012",
       "notes": "",
       "created": 1797685795678,
-      "updated": 1797685816699
+      "updated": 1797686244037
     },
     {
       "id": "emxufoxhqkodo",
@@ -119,13 +119,13 @@
       "filename": "姐妹校交流.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tfloat a,b;\n\tcin>>a>>b;\n\tcout<<fixed<<setprecision(5)<<b/a;\n}",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b011",
       "notes": "",
       "created": 1797685769870,
-      "updated": 1797685774970
+      "updated": 1797686245693
     },
     {
       "id": "emxufo2bdp798",

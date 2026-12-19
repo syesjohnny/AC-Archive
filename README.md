@@ -53,13 +53,13 @@
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
 | [我變輕惹⁉︎⁈.cpp](https://judge.tcirc.tw/problem/b008) | TCIRC | b008 | 已完成 | [tcirc/b008.cpp](tcirc/b008.cpp) |
-| [姐妹校交流.cpp](https://judge.tcirc.tw/problem/b011) | TCIRC | b011 | 未完成 | [tcirc/b011.cpp](tcirc/b011.cpp) |
-| [不及格的危機.cpp](https://judge.tcirc.tw/problem/b012) | TCIRC | b012 | 未完成 | [tcirc/b012.cpp](tcirc/b012.cpp) |
+| [姐妹校交流.cpp](https://judge.tcirc.tw/problem/b011) | TCIRC | b011 | 已完成 | [tcirc/b011.cpp](tcirc/b011.cpp) |
+| [不及格的危機.cpp](https://judge.tcirc.tw/problem/b012) | TCIRC | b012 | 已完成 | [tcirc/b012.cpp](tcirc/b012.cpp) |
 | [閏年問題.cpp](https://judge.tcirc.tw/problem/b013) | TCIRC | b013 | 已完成 | [tcirc/b013.cpp](tcirc/b013.cpp) |
-| [串串的三角形.cpp](https://judge.tcirc.tw/problem/b014) | TCIRC | b014 | 未完成 | [tcirc/b014.cpp](tcirc/b014.cpp) |
+| [串串的三角形.cpp](https://judge.tcirc.tw/problem/b014) | TCIRC | b014 | 已完成 | [tcirc/b014.cpp](tcirc/b014.cpp) |
 | [山谷的回聲.cpp](https://judge.tcirc.tw/problem/b016) | TCIRC | b016 | 已完成 | [tcirc/b016.cpp](tcirc/b016.cpp) |
-| [病毒的增生.cpp](https://judge.tcirc.tw/problem/b017) | TCIRC | b017 | 未完成 | [tcirc/b017.cpp](tcirc/b017.cpp) |
-| [可樂成癮患者.cpp](https://judge.tcirc.tw/problem/b018) | TCIRC | b018 | 未完成 | [tcirc/b018.cpp](tcirc/b018.cpp) |
+| [病毒的增生.cpp](https://judge.tcirc.tw/problem/b017) | TCIRC | b017 | 已完成 | [tcirc/b017.cpp](tcirc/b017.cpp) |
+| [可樂成癮患者.cpp](https://judge.tcirc.tw/problem/b018) | TCIRC | b018 | 已完成 | [tcirc/b018.cpp](tcirc/b018.cpp) |
 | [電電找因數.cpp](https://judge.tcirc.tw/problem/b021) | TCIRC | b021 | 已完成 | [tcirc/b021.cpp](tcirc/b021.cpp) |
 | [十二生肖.cpp](https://judge.tcirc.tw/problem/b023) | TCIRC | b023 | 已完成 | [tcirc/b023.cpp](tcirc/b023.cpp) |
 | [Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
