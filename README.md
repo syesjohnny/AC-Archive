@@ -62,7 +62,7 @@
 
 **心得**
 
-國小
+國小寫 scratch 常遇到過
 
 ### Johnny B. Goode.cpp
 
