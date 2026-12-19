@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxufs21lhp6p",
+      "title": "串串的三角形.cpp",
+      "filename": "串串的三角形.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\n\nusing namespace std;\nint main() {\n    long long a,b,c;\n\tcin>>a>>b>>c;\n    if(a+b<=c){\n        cout << \"NULL\";\n    } \n    else {\n        long long lhs=a*a+b*b;\n        long long rhs=c*c;\n        if (lhs>rhs){\n            cout<<\"Acute Triangle\";\n        } \n        else if(lhs==rhs){\n            cout<<\"Right Triangle\";\n        } \n        else{\n            cout<<\"Obtuse Triangle\";\n        }\n    }\n}",
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797685915737,
+      "updated": 1797685915737
+    },
+    {
       "id": "emxufrajg8f2p",
       "title": "閏年問題.cpp",
       "filename": "閏年問題.cpp",
