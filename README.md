@@ -62,7 +62,7 @@
 
 **心得**
 
-python的len(a)在cpp鐘用
+python的len(a)在cpp中用size
 
 ### 糟糕，我發燒了！.cpp
 
