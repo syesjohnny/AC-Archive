@@ -26,6 +26,7 @@
 | [我也愛偶數.cpp](https://judge.tcirc.tw/problem/a036) | TCIRC | a036 | 已完成 | [tcirc/a036.cpp](tcirc/a036.cpp) |
 | [我也愛偶數 (swap 版).cpp](https://judge.tcirc.tw/problem/a037) | TCIRC | a037 | 已完成 | [tcirc/a037.cpp](tcirc/a037.cpp) |
 | [我不說髒話.cpp](https://judge.tcirc.tw/problem/a038) | TCIRC | a038 | 已完成 | [tcirc/a038.cpp](tcirc/a038.cpp) |
+| [小明的作業.cpp](https://judge.tcirc.tw/problem/a039) | TCIRC | a039 | 已完成 | [tcirc/a039.cpp](tcirc/a039.cpp) |
 | [文文的求婚 (三).cpp](https://judge.tcirc.tw/problem/a040) | TCIRC | a040 | 已完成 | [tcirc/a040.cpp](tcirc/a040.cpp) |
 | [買鉛筆.cpp](https://judge.tcirc.tw/problem/a042) | TCIRC | a042 | 已完成 | [tcirc/a042.cpp](tcirc/a042.cpp) |
 | [電電的強迫症.cpp](https://judge.tcirc.tw/problem/b001) | TCIRC | b001 | 已完成 | [tcirc/b001.cpp](tcirc/b001.cpp) |
@@ -53,7 +54,6 @@
 | 三人行必有我師.cpp | — | — | 已完成 | [unsorted/三人行必有我師.cpp](unsorted/%E4%B8%89%E4%BA%BA%E8%A1%8C%E5%BF%85%E6%9C%89%E6%88%91%E5%B8%AB.cpp) |
 | 上學去吧！.cpp | — | — | 已完成 | [unsorted/上學去吧！.cpp](unsorted/%E4%B8%8A%E5%AD%B8%E5%8E%BB%E5%90%A7%EF%BC%81.cpp) |
 | 奇怪的老闆.cpp | — | — | 未完成 | [unsorted/奇怪的老闆.cpp](unsorted/%E5%A5%87%E6%80%AA%E7%9A%84%E8%80%81%E9%97%86.cpp) |
-| 小明的作業.cpp | — | — | 已完成 | [unsorted/小明的作業.cpp](unsorted/%E5%B0%8F%E6%98%8E%E7%9A%84%E4%BD%9C%E6%A5%AD.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 
 ## 問題與心得
