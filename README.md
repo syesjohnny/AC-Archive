@@ -58,6 +58,12 @@
 
 ## 問題與心得
 
+### 0 與 1.cpp
+
+**心得**
+
+可以將 bool 和 int 運算 true=1 false=0
+
 ### a737.10041 - Vito's family.cpp
 
 **心得**

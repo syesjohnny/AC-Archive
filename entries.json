@@ -730,9 +730,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a019",
-      "notes": "",
+      "notes": "可以將 bool 和 int 運算 true=1 false=0",
       "created": 1797681968361,
-      "updated": 1797684979552
+      "updated": 1797685029912
     }
   ]
 }
