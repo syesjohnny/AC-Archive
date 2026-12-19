@@ -680,7 +680,7 @@
     },
     {
       "id": "emxudfg8e8lw2",
-      "title": "b043Queue 模板題.cpp",
+      "title": "Queue 模板題.cpp",
       "filename": "b043Queue 模板題.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tios_base::sync_with_stdio(false);\n    cin.tie(0);\n\tint n;\n\tcin>>n;\n\tstring code;\n\tvector<string> q;\n\tq.reserve(n);\n\tint h=0;\n\tfor(int i=0;i<n;i++){\n\t\tcin>>code;\n\t\tif(code==\"POP\"){\n\t\t\tcout<<q[h++]<<'\\n';\n\t\t}else{\n\t\t\tcin>>code;\n\t\t\tq.push_back(code);\n\t\t}\n\t}\n}\n",
@@ -690,7 +690,7 @@
       "source": "https://judge.tcirc.tw/problem/b043",
       "notes": "",
       "created": 1797681968366,
-      "updated": 1797684861038
+      "updated": 1797684876534
     },
     {
       "id": "emxudfg8chb2s",

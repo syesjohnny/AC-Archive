@@ -44,7 +44,7 @@
 | [電電的三角形.cpp](https://judge.tcirc.tw/problem/b005) | TCIRC | b005 | 已完成 | [tcirc/b005.cpp](tcirc/b005.cpp) |
 | [電電的梯形.cpp](https://judge.tcirc.tw/problem/b006) | TCIRC | b006 | 已完成 | [tcirc/b006.cpp](tcirc/b006.cpp) |
 | [邊緣的串串.cpp](https://judge.tcirc.tw/problem/b007) | TCIRC | b007 | 已完成 | [tcirc/b007.cpp](tcirc/b007.cpp) |
-| [b043Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
+| [Queue 模板題.cpp](https://judge.tcirc.tw/problem/b043) | TCIRC | b043 | 已完成 | [tcirc/b043.cpp](tcirc/b043.cpp) |
 | [例題 P-1-1. 合成函數(1).cpp](https://judge.tcirc.tw/problem/d001) | TCIRC | d001 | 已完成 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://judge.tcirc.tw/problem/d026) | TCIRC | d026 | 已完成 | [tcirc/d026.cpp](tcirc/d026.cpp) |
