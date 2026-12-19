@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuk3kbsf517",
+      "title": "APCS-2016-1029-2最大和.cpp",
+      "filename": "APCS-2016-1029-2最大和.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n,m;\n    cin>>n>>m;\n    vector<int>t(n);\n    int s=0;\n    for(int i=0;i<n;i++){\n        int mx=0,x;\n        for(int j=0;j<m;j++){cin>>x;if(x>mx)mx=x;}\n        t[i]=mx;\n        s+=mx;\n    }\n    cout<<s<<'\\n';\n    bool f=0;\n    for(int x:t)if(s%x==0){cout<<(f?\" \":\"\")<<x;f=1;}\n    cout<<(f?\"\":\"-1\");\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c295",
+      "notes": "",
+      "created": 1797693171112,
+      "updated": 1797693171112
+    },
+    {
       "id": "emxuk0nx5gnzq",
       "title": "APCS 2017-0304-1秘密差.cpp",
       "filename": "APCS 2017-0304-1秘密差.cpp",
