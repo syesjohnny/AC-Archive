@@ -224,14 +224,14 @@
       "title": "妳那裡現在幾點了.cpp",
       "filename": "妳那裡現在幾點了.cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    a-=15;\n    a+=24*(a<0);\n    cout<<a;\n    \n}\n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    a-=15;\n    a+=24*(a<0);\n    cout<<a;\n}\n",
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a015",
       "notes": "",
       "created": 1797681968401,
-      "updated": 1797683693708
+      "updated": 1797683699764
     },
     {
       "id": "emxudfg9cm1y3",
