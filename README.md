@@ -84,10 +84,10 @@
 | [二進位制轉換.cpp](https://zerojudge.tw/ShowProblem?problemid=a034) | ZeroJudge | a034 | 已完成 | [zerojudge/a034.cpp](zerojudge/a034.cpp) |
 | [數字翻轉.cpp](https://zerojudge.tw/ShowProblem?problemid=a038) | ZeroJudge | a038 | 已完成 | [zerojudge/a038.cpp](zerojudge/a038.cpp) |
 | [阿姆斯壯數.cpp](https://zerojudge.tw/ShowProblem?problemid=a040) | ZeroJudge | a040 | 已完成 | [zerojudge/a040.cpp](zerojudge/a040.cpp) |
+| [平面圓形切割.cpp](https://zerojudge.tw/ShowProblem?problemid=a042) | ZeroJudge | a042 | 已完成 | [zerojudge/a042.cpp](zerojudge/a042.cpp) |
 | [a737.10041 - Vito's family.cpp](https://zerojudge.tw/ShowProblem?problemid=a737) | ZeroJudge | a737 | 已完成 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [c123.00514 - Rails.cpp](https://zerojudge.tw/ShowProblem?problemid=c123) | ZeroJudge | c123 | 已完成 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [f105.鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
-| 平面圓形切割.cpp | — | — | 已完成 | [unsorted/平面圓形切割.cpp](unsorted/%E5%B9%B3%E9%9D%A2%E5%9C%93%E5%BD%A2%E5%88%87%E5%89%B2.cpp) |
 | 最大子陣列總和.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
