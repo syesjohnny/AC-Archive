@@ -173,9 +173,9 @@
       ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/d002",
-      "notes": "stoi 等價 python int()\n",
+      "notes": "",
       "created": 1797681968406,
-      "updated": 1797683519415
+      "updated": 1797683849128
     },
     {
       "id": "emxudfg9hs3u3",
