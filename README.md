@@ -13,6 +13,7 @@
 | [該減肥了！.cpp](https://judge.tcirc.tw/problem/a024) | TCIRC | a024 | 已完成 | [tcirc/a024.cpp](tcirc/a024.cpp) |
 | [文文的求婚--續集 (n 行版).cpp](https://judge.tcirc.tw/problem/a025) | TCIRC | a025 | 已完成 | [tcirc/a025.cpp](tcirc/a025.cpp) |
 | [文文的求婚--續集 (EOF 版).cpp](https://judge.tcirc.tw/problem/a027) | TCIRC | a027 | 已完成 | [tcirc/a027.cpp](tcirc/a027.cpp) |
+| [文文的求婚--續集 (Case 版).cpp](https://judge.tcirc.tw/problem/a028) | TCIRC | a028 | 已完成 | [tcirc/a028.cpp](tcirc/a028.cpp) |
 | [電腦教室.cpp](https://judge.tcirc.tw/problem/a030) | TCIRC | a030 | 已完成 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [班際籃球賽.cpp](https://judge.tcirc.tw/problem/a032) | TCIRC | a032 | 已完成 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [我愛偶數.cpp](https://judge.tcirc.tw/problem/a034) | TCIRC | a034 | 已完成 | [tcirc/a034.cpp](tcirc/a034.cpp) |
@@ -53,7 +54,6 @@
 | 文文的求婚 (三).cpp | — | — | 已完成 | [unsorted/文文的求婚 (三).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A%20%28%E4%B8%89%29.cpp) |
 | 文文的求婚--續集 (0 尾版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (0 尾版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%280%20%E5%B0%BE%E7%89%88%29.cpp) |
 | 文文的求婚--續集 (1 行版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (1 行版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%281%20%E8%A1%8C%E7%89%88%29.cpp) |
-| 文文的求婚--續集 (Case 版).cpp | — | — | 已完成 | [unsorted/文文的求婚--續集 (Case 版).cpp](unsorted/%E6%96%87%E6%96%87%E7%9A%84%E6%B1%82%E5%A9%9A--%E7%BA%8C%E9%9B%86%20%28Case%20%E7%89%88%29.cpp) |
 | 棄保效應.cpp | — | — | 已完成 | [unsorted/棄保效應.cpp](unsorted/%E6%A3%84%E4%BF%9D%E6%95%88%E6%87%89.cpp) |
 
 ## 問題與心得
