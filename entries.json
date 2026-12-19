@@ -55,9 +55,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b002",
-      "notes": "python的len(a)在cpp中用a.size()",
+      "notes": "python 的 len(a) 在 cpp 中用 a.size() 替代",
       "created": 1797681968416,
-      "updated": 1797682513616
+      "updated": 1797682534971
     },
     {
       "id": "emxudfg9rusp4",

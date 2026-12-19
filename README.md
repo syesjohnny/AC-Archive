@@ -62,7 +62,7 @@
 
 **心得**
 
-python的len(a)在cpp中用a.size()
+python 的 len(a) 在 cpp 中用 a.size() 替代
 
 ### 糟糕，我發燒了！.cpp
 
