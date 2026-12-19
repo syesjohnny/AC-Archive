@@ -39,11 +39,11 @@
       "tags": [
         "tip"
       ],
-      "issues": "原來用float過不了，但是改了double就過了\n原因是再",
+      "issues": "原來用float過不了，但是改了double就過了\n原因是在",
       "source": "",
       "notes": "1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度\n2. c++使用double更精準\n",
       "created": 1797681968417,
-      "updated": 1797682370835
+      "updated": 1797682379366
     },
     {
       "id": "emxudfg9s5wty",
