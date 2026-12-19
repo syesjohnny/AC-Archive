@@ -7,13 +7,13 @@
       "filename": "邊緣的串串.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    cin>>a>>b;\n    cout<<a%b;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968420,
-      "updated": 1797681968420
+      "updated": 1797681975369
     },
     {
       "id": "emxudfg9uq13u",
@@ -21,13 +21,13 @@
       "filename": "還要等多久啊.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint x;\n\tcin>>x;\n\tcout<<(85-x)%60;\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968418,
-      "updated": 1797681968418
+      "updated": 1797681977800
     },
     {
       "id": "emxudfg9tzhym",
@@ -35,13 +35,13 @@
       "filename": "糟糕，我發燒了！.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tdouble x;\n\tcin>>x;\n\tx=(x-32)*5/9;\n    cout<<fixed<<setprecision(3)<<x;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968417,
-      "updated": 1797681968417
+      "updated": 1797681979353
     },
     {
       "id": "emxudfg9s5wty",
@@ -49,13 +49,13 @@
       "filename": "誰比較長 (一).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a,b;\n\tcin>>a>>b;\n\tif(a.size()>b.size()){\n\t\tcout<<\"chuang\";\n\t}\n\telse{\n\t\tcout<<\"diang\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968416,
-      "updated": 1797681968416
+      "updated": 1797681981136
     },
     {
       "id": "emxudfg9rusp4",
@@ -63,13 +63,13 @@
       "filename": "電電的梯形.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n    cin>>a>>b>>c;\n    cout<<(a+b)*c/2;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968415,
-      "updated": 1797681968415
+      "updated": 1797681983186
     },
     {
       "id": "emxudfg9q2hzg",
@@ -77,13 +77,13 @@
       "filename": "電電的強迫症.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n\twhile(cin>>a>>b){\n\t\tcout<<__gcd(a,b);\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968414,
-      "updated": 1797681968414
+      "updated": 1797681984664
     },
     {
       "id": "emxudfg9pmx8e",
@@ -91,13 +91,13 @@
       "filename": "電電的三角形.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    cin>>a>>b;\n    cout<<a*b/2;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968413,
-      "updated": 1797681968413
+      "updated": 1797681986713
     },
     {
       "id": "emxudfg9oz4y3",
@@ -105,13 +105,13 @@
       "filename": "電話客服中心.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int code[26] = {\n        10, 11, 12, 13, 14, 15, 16, 17, 34,\n        18, 19, 20, 21, 22, 35, 23, 24, 25,\n        26, 27, 28, 29, 32, 30, 31, 33\n    };\n    string in;\n    while (cin >> in) {\n        int base_sum = 0;\n        for (int i = 0; i < 8; i++) {\n            int digit = in[i] - '0';\n            int weight = 8 - i;\n            base_sum += digit * weight;\n        }\n        base_sum += (in[8] - '0');\n        for (int i = 0; i < 26; i++) {\n            int d1 = code[i] / 10;\n            int d2 = code[i] % 10;\n            int total = d1 * 1 + d2 * 9 + base_sum;\n            if (total % 10 == 0) {\n                cout << char('A' + i);\n            }\n        }\n        cout << \"\\n\";\n    }\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968412,
-      "updated": 1797681968412
+      "updated": 1797681989248
     },
     {
       "id": "emxudfg9lcuii",
@@ -119,13 +119,13 @@
       "filename": "電腦教室.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint n;\n\tcin>>n;\n\tvector<int> a(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>a[i];\n\t}\n\tcout<<*max_element(a.begin(),a.end());\n\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968409,
-      "updated": 1797681968409
+      "updated": 1797681990561
     },
     {
       "id": "emxudfg9kbe2e",
@@ -133,13 +133,13 @@
       "filename": "該減肥了！.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint w;\n\tcin>>w;\n\tcout<<w-1*(w>50);\n\t\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968408,
-      "updated": 1797681968408
+      "updated": 1797681991785
     },
     {
       "id": "emxudfg9j0y2y",
@@ -147,13 +147,13 @@
       "filename": "買鉛筆.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<a/12*50+5*(a%12);\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968407,
-      "updated": 1797681968407
+      "updated": 1797681993073
     },
     {
       "id": "emxudfg9ib5ub",
@@ -161,13 +161,13 @@
       "filename": "習題 Q-1-2. 合成函數(2) (APCS201902).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint eval(){\n\tstring a;\n\tint x,y,z;\n\tcin>>a;\n\tif(a==\"f\"){\n\t\tx=eval();\n\t\treturn 2*x-3;\n\t}else if(a==\"g\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\treturn 2*x+y-7;\n\t}else if(a==\"h\"){\n\t\tx=eval();\n\t\ty=eval();\n\t\tz=eval();\n\t\treturn 3*x-2*y+z;\n\t}else{\n\t\treturn stoi(a);\n\t}\n}\nint main(){\n\tcout<<eval();\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968406,
-      "updated": 1797681968406
+      "updated": 1797681994881
     },
     {
       "id": "emxudfg9hs3u3",
@@ -175,13 +175,13 @@
       "filename": "棄保效應.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\twhile(cin>>a>>b>>c){\n\t\tpair<long long,char> p[3]={{a,'A'},{b,'B'},{c,'C'}};\n\t\tsort(p,p+3);\n\t\tif(p[2].first>p[0].first+p[1].first){\n\t\t\tcout<<p[2].second<<\"\\n\";\n\t\t}\n\t\telse{\n\t\t\tcout<<p[1].second<<\"\\n\";\n\t\t}\n\t\t\n\t}\n\t\n\t\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968405,
-      "updated": 1797681968405
+      "updated": 1797681997577
     },
     {
       "id": "emxudfg9g8a2m",
@@ -189,13 +189,13 @@
       "filename": "班際籃球賽.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<a-1;\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968404,
-      "updated": 1797681968404
+      "updated": 1797681999361
     },
     {
       "id": "emxudfg9fkm6o",
@@ -203,13 +203,13 @@
       "filename": "哈囉.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string k;\n    while(cin>>k){\n    \tcout<<\"hello, \"<<k<<\"\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968403,
-      "updated": 1797681968403
+      "updated": 1797682001296
     },
     {
       "id": "emxudfg9d2wrt",
@@ -217,13 +217,13 @@
       "filename": "妳那裡現在幾點了.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    cin>>a;\n    a-=15;\n    a+=24*(a<0);\n    cout<<a;\n    \n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968401,
-      "updated": 1797681968401
+      "updated": 1797682003233
     },
     {
       "id": "emxudfg9cm1y3",
@@ -231,13 +231,13 @@
       "filename": "奇怪的老闆.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(false);\n    cin.tie(0);\n\tint n,q;\n\tcin>>n>>q;\n\tvector<int> v(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>v[i];\n\t}\n\tint a,b;\n\tfor(int i=0;i<q;i++){\n\t\tcin>>a>>b;\n\t\tcout<<*max_element(v.begin()+a-1,v.begin()+b)-*min_element(v.begin()+a-1,v.begin()+b)<<\"\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968400,
-      "updated": 1797681968400
+      "updated": 1797682004904
     },
     {
       "id": "emxudfg9bf7oa",
@@ -245,13 +245,13 @@
       "filename": "例題 P-3-2. 括弧配對.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nbool check(string key){\n\tstack<char> s;\n\tfor(auto t:key){\n\t\tif(t=='('||t=='{'||t=='['){\n\t\t\ts.push(t);\n\t\t}else if(((s.top()=='(')&&t==')')||\n\t\t\t\t ((s.top()=='{')&&t=='}')||\n\t\t\t\t ((s.top()=='[')&&t==']')){\n\t\t\tif (s.empty()) return false;\n\t\t\ts.pop();\n\t\t}else{\n\t\t\treturn false;\n\t\t}\n\t}\n\treturn s.empty();\n}\nint main() {\n    int n;\n    string line;\n    while (cin>>line){\n    \tif(check(line)){\n    \t\tcout<<\"yes\\n\";\n\t\t}else{\n\t\t\tcout<<\"no\\n\";\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968399,
-      "updated": 1797681968399
+      "updated": 1797682006841
     },
     {
       "id": "emxudfg9bg432",
