@@ -8,6 +8,7 @@
 | [電話客服中心.cpp](https://judge.tcirc.tw/problem/a002) | TCIRC | a002 | 已完成 | [tcirc/a002.cpp](tcirc/a002.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://judge.tcirc.tw/problem/a007) | TCIRC | a007 | 已完成 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [加減乘除.cpp](https://judge.tcirc.tw/problem/a011) | TCIRC | a011 | 已完成 | [tcirc/a011.cpp](tcirc/a011.cpp) |
+| [Johnny B. Goode.cpp](https://judge.tcirc.tw/problem/a012) | TCIRC | a012 | 已完成 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://judge.tcirc.tw/problem/a013) | TCIRC | a013 | 已完成 | [tcirc/a013.cpp](tcirc/a013.cpp) |
 | [中華民國萬歲.cpp](https://judge.tcirc.tw/problem/a014) | TCIRC | a014 | 已完成 | [tcirc/a014.cpp](tcirc/a014.cpp) |
 | [妳那裡現在幾點了.cpp](https://judge.tcirc.tw/problem/a015) | TCIRC | a015 | 已完成 | [tcirc/a015.cpp](tcirc/a015.cpp) |
@@ -47,7 +48,6 @@
 | 1.cpp | — | — | 已完成 | [unsorted/1.cpp](unsorted/1.cpp) |
 | BASIC 的 SGN 函數.cpp | — | — | 已完成 | [unsorted/BASIC 的 SGN 函數.cpp](unsorted/BASIC%20%E7%9A%84%20SGN%20%E5%87%BD%E6%95%B8.cpp) |
 | Hello,TCFSH!.cpp | — | — | 已完成 | [unsorted/Hello,TCFSH!.cpp](unsorted/Hello%2CTCFSH%21.cpp) |
-| Johnny B. Goode.cpp | — | — | 已完成 | [unsorted/Johnny B. Goode.cpp](unsorted/Johnny%20B.%20Goode.cpp) |
 | a737.10041 - Vito's family.cpp | — | — | 已完成 | [unsorted/a737.10041 - Vito's family.cpp](unsorted/a737.10041%20-%20Vito%27s%20family.cpp) |
 | b043Queue 模板題.cpp | — | — | 已完成 | [unsorted/b043Queue 模板題.cpp](unsorted/b043Queue%20%E6%A8%A1%E6%9D%BF%E9%A1%8C.cpp) |
 | c123.00514 - Rails.cpp | — | — | 已完成 | [unsorted/c123.00514 - Rails.cpp](unsorted/c123.00514%20-%20Rails.cpp) |
