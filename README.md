@@ -106,6 +106,7 @@
 | [APCS 2017-0304-1秘密差.cpp](https://zerojudge.tw/ShowProblem?problemid=c290) | ZeroJudge | c290 | 已完成 | [zerojudge/c290.cpp](zerojudge/c290.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://zerojudge.tw/ShowProblem?problemid=c295) | ZeroJudge | c295 | 已完成 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://zerojudge.tw/ShowProblem?problemid=c461) | ZeroJudge | c461 | 已完成 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
+| [apcs 交錯字串 (Alternating Strings).cpp](https://zerojudge.tw/ShowProblem?problemid=c462) | ZeroJudge | c462 | 未完成 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
 | [十二生肖 (延伸)](https://zerojudge.tw/ShowProblem?problemid=c636) | ZeroJudge | c636 | 已完成 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [3的倍数.cpp](https://zerojudge.tw/ShowProblem?problemid=d124) | ZeroJudge | d124 | 已完成 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [鐵路.cpp](https://zerojudge.tw/ShowProblem?problemid=f105) | ZeroJudge | f105 | 已完成 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
