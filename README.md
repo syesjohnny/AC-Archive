@@ -62,7 +62,7 @@
 
 **心得**
 
-python
+python的len(a)在cpp鐘用
 
 ### 糟糕，我發燒了！.cpp
 

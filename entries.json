@@ -55,9 +55,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b002",
-      "notes": "python ",
+      "notes": "python的len(a)在cpp鐘用",
       "created": 1797681968416,
-      "updated": 1797682489806
+      "updated": 1797682501467
     },
     {
       "id": "emxudfg9rusp4",
