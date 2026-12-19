@@ -255,11 +255,11 @@
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nbool check(string key){\n\tstack<char> s;\n\tfor(auto t:key){\n\t\tif(t=='('||t=='{'||t=='['){\n\t\t\ts.push(t);\n\t\t}else if(((s.top()=='(')&&t==')')||\n\t\t\t\t ((s.top()=='{')&&t=='}')||\n\t\t\t\t ((s.top()=='[')&&t==']')){\n\t\t\tif (s.empty()) return false;\n\t\t\ts.pop();\n\t\t}else{\n\t\t\treturn false;\n\t\t}\n\t}\n\treturn s.empty();\n}\nint main() {\n    int n;\n    string line;\n    while (cin>>line){\n    \tif(check(line)){\n    \t\tcout<<\"yes\\n\";\n\t\t}else{\n\t\t\tcout<<\"no\\n\";\n\t\t}\n\t}\n}\n",
       "status": "done",
       "tags": [],
-      "issues": "",
+      "issues": "花了點時間思考，",
       "source": "https://judge.tcirc.tw/problem/d026",
       "notes": "",
       "created": 1797681968399,
-      "updated": 1797683722014
+      "updated": 1797683760744
     },
     {
       "id": "emxudfg9bg432",
