@@ -60,6 +60,10 @@
 
 ### 電腦教室.cpp
 
+**問題**
+
+錯誤使用max_element，
+
 **心得**
 
 max_element前要加*取值

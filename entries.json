@@ -123,11 +123,11 @@
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint n;\n\tcin>>n;\n\tvector<int> a(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>a[i];\n\t}\n\tcout<<*max_element(a.begin(),a.end());\n\n} \n",
       "status": "done",
       "tags": [],
-      "issues": "",
+      "issues": "錯誤使用max_element，",
       "source": "https://judge.tcirc.tw/problem/a030",
       "notes": "max_element前要加*取值",
       "created": 1797681968409,
-      "updated": 1797683225293
+      "updated": 1797683265249
     },
     {
       "id": "emxudfg9kbe2e",
