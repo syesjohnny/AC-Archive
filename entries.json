@@ -567,14 +567,12 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tgetline(cin,a);\n\tcout<<a<<\" \"<<a;\n}\n",
       "status": "done",
-      "tags": [
-        "tip"
-      ],
+      "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a013",
-      "notes": "getline可取得整行 不像直接cin會用空格分開",
+      "notes": "",
       "created": 1797681968380,
-      "updated": 1797684581795
+      "updated": 1797684599977
     },
     {
       "id": "emxudfg8r3tbz",
@@ -586,9 +584,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a007",
-      "notes": "",
+      "notes": "getline可取得整行 不像直接cin會用空格分開",
       "created": 1797681968379,
-      "updated": 1797684590859
+      "updated": 1797684598712
     },
     {
       "id": "emxudfg8qtisu",
