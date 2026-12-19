@@ -2,6 +2,20 @@
   "version": 2,
   "entries": [
     {
+      "id": "emxuiddkddjke",
+      "title": "3的倍数.cpp",
+      "filename": "3的倍数.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string s;\n    while(cin>>s){\n        int m=0;\n        for(char c:s)m=(m+c-'0')%3;\n        cout<<(m==0?\"yes\\n\":\"no\\n\");\n    }\n}",
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d124",
+      "notes": "",
+      "created": 1797690269677,
+      "updated": 1797690269677
+    },
+    {
       "id": "emxui9cjila25",
       "title": "十二生肖 (延伸)",
       "filename": "十二生肖 (延伸)",
