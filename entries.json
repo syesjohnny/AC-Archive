@@ -441,13 +441,13 @@
       "filename": "文文的求婚 (三).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint f(int x) {return x/4-x/100+x/400;}\nint main() {\n    int a,b;\n    cin>>a>>b;\n    cout<<f(b)-f(a-1);\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968387,
-      "updated": 1797681968387
+      "updated": 1797682037649
     },
     {
       "id": "emxudfg8yeg2l",
@@ -455,13 +455,13 @@
       "filename": "分組報告.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<(a-1)/3+1;\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968386,
-      "updated": 1797681968386
+      "updated": 1797682039704
     },
     {
       "id": "emxudfg8xua2e",
@@ -469,13 +469,13 @@
       "filename": "中華民國萬歲.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    cout<<n-1911;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968385,
-      "updated": 1797681968385
+      "updated": 1797682041305
     },
     {
       "id": "emxudfg8wrfay",
@@ -483,13 +483,13 @@
       "filename": "山六九之旅.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint a;\n\tcin>>a;\n\tcout<<(a>=6)*590+(a>=12)*200+(a>=18)*100-(a>=60)*491;\n\t\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968384,
-      "updated": 1797681968384
+      "updated": 1797682044057
     },
     {
       "id": "emxudfg8voupj",
@@ -497,13 +497,13 @@
       "filename": "小明的作業.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b,c;\n    int s=0;\n    for(int i=0;i<5;i++){\n    \tcin>>a>>b>>c;\n    \tif(a+b+c>2*max({a,b,c})){\n    \t\ts+=1;\n\t\t}\n\t}\n\tcout<<s;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968383,
-      "updated": 1797681968383
+      "updated": 1797682045633
     },
     {
       "id": "emxudfg8u2589",
@@ -511,13 +511,13 @@
       "filename": "上學去吧！.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nbool school(int k,int l){\n\tif(k<7){\n\t\treturn false;\n\t}\n\tif(k>17){\n\t\treturn false;\n\t}\n\tif(k==7&&l<30){\n\t\treturn false;\n\t}\n\tif(k==17&&l>=0){\n\t\treturn false;\n\t}\n\treturn true;\n}\nint main() {\n\tint a,b;\n\tcin>>a>>b;\n\tif (school(a,b)==true){\n\t\tcout<<\"At School\";\n\t}\n\telse{\n\t\tcout<<\"Off School\";\n\t}\n\t\n} \n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968382,
-      "updated": 1797681968382
+      "updated": 1797682047321
     },
     {
       "id": "emxudfg8uzxgc",
@@ -525,13 +525,13 @@
       "filename": "三人行必有我師.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\tcin>>a>>b>>c;\n\tcout<<max({a, b, c});\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968382,
-      "updated": 1797681968382
+      "updated": 1797682049297
     },
     {
       "id": "emxudfg8t8fnx",
@@ -539,13 +539,13 @@
       "filename": "ㄑㄧˊ 數.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    if(a%2==0){\n    \tcout<<\"Even\"; \n\t}else{\n\t\tcout<<\"Odd\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968381,
-      "updated": 1797681968381
+      "updated": 1797682050632
     },
     {
       "id": "emxudfg8s63ts",
@@ -553,13 +553,13 @@
       "filename": "You can say that again!.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tgetline(cin,a);\n\tcout<<a<<\" \"<<a;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968380,
-      "updated": 1797681968380
+      "updated": 1797682052242
     },
     {
       "id": "emxudfg8r3tbz",
@@ -567,13 +567,13 @@
       "filename": "K-I-S-S-I-N-G.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string a,b;\n    while(1){\n    \tgetline(cin,a);\n    \tif(a==\"\"){\n    \t\tbreak;\n\t\t}\n    \tgetline(cin,b);\n    \tcout<<a<<\" and \"<<b<<\" sitting in the tree\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968379,
-      "updated": 1797681968379
+      "updated": 1797682053857
     },
     {
       "id": "emxudfg8qtisu",
@@ -581,13 +581,13 @@
       "filename": "Johnny B. Goode.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string n;\n    getline(cin,n);\n    cout<<\"Go, \"<<n<<\", go go\";\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968378,
-      "updated": 1797681968378
+      "updated": 1797682055793
     },
     {
       "id": "emxudfg8ptxkx",
@@ -595,13 +595,13 @@
       "filename": "Hello,TCFSH!.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    cout<<\"Hello,TCFSH!\";\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968377,
-      "updated": 1797681968377
+      "updated": 1797682057697
     },
     {
       "id": "emxudfg8o10to",
@@ -609,13 +609,13 @@
       "filename": "hello, world.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    cout<<\"hello, world\";\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968376,
-      "updated": 1797681968376
+      "updated": 1797682059377
     },
     {
       "id": "emxudfg8nd5w1",
@@ -623,13 +623,13 @@
       "filename": "f105.鐵路.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    stack<int> st,check;\n    int in;\n    for(int i=0;i<n;i++){\n    \tst.push(n-i);\n\t}\n\t\n\tfor(int i=0;i<n;i++){\n    \tcin>>in;\n    \twhile(!st.empty() && (check.empty() || check.top() != in)){\n    \t\tcheck.push(st.top());\n    \t\tst.pop();\n\t\t}\n\t\tif(!check.empty()&&check.top()==in){\n\t\t\tcheck.pop();\n\t\t}else{\n\t\t\tcout<<\"No\";\n\t\t\treturn 0;\n\t\t}\n    \t\n\t}\n\tcout<<\"Yes\";\n\treturn 0;\n\t\n\t\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968375,
-      "updated": 1797681968375
+      "updated": 1797682061257
     },
     {
       "id": "emxudfg8kg5br",
@@ -637,13 +637,13 @@
       "filename": "c123.00514 - Rails.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int n;\n    while (cin>>n&&n!=0){\n        int in;\n        while (cin>>in&&in!=0){\n            stack<int> st,check;\n            for (int i=0;i<n;i++){\n                st.push(n-i);\n            }\n            bool ok=true;\n            for (int i=0;i<n;i++){\n                if (i>0) cin>>in;\n                if (!ok) continue;\n                while (!st.empty()&&(check.empty()||check.top()!=in)){\n                    check.push(st.top());\n                    st.pop();\n                }\n                if (!check.empty()&&check.top()==in){\n                    check.pop();\n                } else {\n                    ok=false;\n                }\n            }\n            if(ok){\n                cout<<\"Yes\\n\";\n            }else{\n                cout<<\"No\\n\";\n            }\n        }\n        cout <<\"\\n\";\n    }\n    return 0;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968372,
-      "updated": 1797681968372
+      "updated": 1797682062649
     },
     {
       "id": "emxudfg8gipja",
@@ -651,13 +651,13 @@
       "filename": "BASIC 的 SGN 函數.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint x;\n\tcin>>x;\n    cout<<(x>0)-(x<0);\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968368,
-      "updated": 1797681968368
+      "updated": 1797682064617
     },
     {
       "id": "emxudfg8e8lw2",
@@ -665,13 +665,13 @@
       "filename": "b043Queue 模板題.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tios_base::sync_with_stdio(false);\n    cin.tie(0);\n\tint n;\n\tcin>>n;\n\tstring code;\n\tvector<string> q;\n\tq.reserve(n);\n\tint h=0;\n\tfor(int i=0;i<n;i++){\n\t\tcin>>code;\n\t\tif(code==\"POP\"){\n\t\t\tcout<<q[h++]<<'\\n';\n\t\t}else{\n\t\t\tcin>>code;\n\t\t\tq.push_back(code);\n\t\t}\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968366,
-      "updated": 1797681968366
+      "updated": 1797682066057
     },
     {
       "id": "emxudfg8chb2s",
@@ -679,13 +679,13 @@
       "filename": "a737.10041 - Vito's family.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    for(int i=0;i<n;i++){\n    \tint k,p;\n    \tcin>>k;\n    \tvector<int> vc(k);\n    \tfor(int j=0;j<k;j++){\n    \t\tcin>>vc[j];\n\t\t}\n\t\tsort(vc.begin(),vc.end());\n        int mid=vc[k/2];\n        int ans=0;\n        for (int j=0;j<k;j++) {\n            ans+=abs(vc[j]-mid);\n        }\n        cout<<ans<<\"\\n\";\n\t}\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968364,
-      "updated": 1797681968364
+      "updated": 1797682067441
     },
     {
       "id": "emxudfg8ax6mw",
@@ -693,13 +693,13 @@
       "filename": "1.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    vector<long long> x(n);\n    for (int i=0;i<n;i++){\n        cin>>x[i];\n    }\n    long long current_sum=x[0];\n    long long max_sum=x[0];\n    for (int i=1;i<n;i++) {\n        current_sum=max(x[i],current_sum+x[i]);\n        max_sum=max(max_sum,current_sum);\n    }\n    cout<<max_sum<<\"\\n\";\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968362,
-      "updated": 1797681968362
+      "updated": 1797682069969
     },
     {
       "id": "emxudfg89sc7u",
@@ -707,13 +707,13 @@
       "filename": "0 與 1.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    cout<<(n==0)+0;\n}\n",
-      "status": "todo",
+      "status": "done",
       "tags": [],
       "issues": "",
       "source": "",
       "notes": "",
       "created": 1797681968361,
-      "updated": 1797681968361
+      "updated": 1797682072625
     }
   ]
 }
