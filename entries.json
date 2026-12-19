@@ -141,9 +141,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a024",
-      "notes": "可以將 bool和int運算 true=1 false=0",
+      "notes": "",
       "created": 1797681968408,
-      "updated": 1797683388660
+      "updated": 1797685023822
     },
     {
       "id": "emxudfg9j0y2y",
