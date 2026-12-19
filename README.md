@@ -62,7 +62,7 @@
 
 **心得**
 
-可以將bool和int運算
+可以將bool和int運算 true=1 false=0
 
 ### 電腦教室.cpp
 
