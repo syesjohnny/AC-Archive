@@ -570,9 +570,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a013",
-      "notes": "getlineㄑ",
+      "notes": "getline取得整行 防止",
       "created": 1797681968380,
-      "updated": 1797684531341
+      "updated": 1797684540353
     },
     {
       "id": "emxudfg8r3tbz",
