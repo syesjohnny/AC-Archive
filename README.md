@@ -21,7 +21,7 @@
 | [BASIC 的 SGN 函數.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8gipja) | [TCIRC a017](https://judge.tcirc.tw/problem/a017) | 已完成 | 原始解法 | [tcirc/a017.cpp](tcirc/a017.cpp) |
 | [還要等多久啊.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9uq13u) | [TCIRC a018](https://judge.tcirc.tw/problem/a018) | 已完成 | 原始解法 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [0 與 1.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | 原始解法 | [tcirc/a019.cpp](tcirc/a019.cpp) |
-| [0 與 1.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | python | [tcirc/a019 (2).cpp](tcirc/a019%20%282%29.cpp) |
+| [0 與 1.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | python | [tcirc/a019 (2).py](tcirc/a019%20%282%29.py) |
 | [ㄑㄧˊ 數.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8t8fnx) | [TCIRC a020](https://judge.tcirc.tw/problem/a020)<br>[ZeroJudge d064](https://zerojudge.tw/ShowProblem?problemid=d064) | 已完成 | 原始解法 | [tcirc/a020.cpp](tcirc/a020.cpp) |
 | [三人行必有我師.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8uzxgc) | [TCIRC a021](https://judge.tcirc.tw/problem/a021) | 已完成 | 原始解法 | [tcirc/a021.cpp](tcirc/a021.cpp) |
 | [上學去吧！.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8u2589) | [TCIRC a022](https://judge.tcirc.tw/problem/a022) | 已完成 | 原始解法 | [tcirc/a022.cpp](tcirc/a022.cpp) |
