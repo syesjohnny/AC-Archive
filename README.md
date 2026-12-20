@@ -1,8 +1,8 @@
 # Code Vault
 
-解題程式碼與題目索引，內容由「程式碼檢視簿」整理。線上檢視：[GitHub Pages](https://syesjohnny.github.io/Code-Vault/)
+線上檢視：[GitHub Pages](https://syesjohnny.github.io/Code-Vault/)
 
-| 題目 | 評測站與題號 | 狀態 | 檔案 |
+| 題目 | Judge | 狀態 | 檔案 |
 |---|---|---|---|
 | 哈囉.cpp | [TCIRC a001](https://judge.tcirc.tw/problem/a001) | 已完成 | [tcirc/a001.cpp](tcirc/a001.cpp) |
 | 電話客服中心.cpp | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | [tcirc/a002.cpp](tcirc/a002.cpp) |
