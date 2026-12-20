@@ -11,13 +11,13 @@
 | [獨角蟲進化計算器.cpp](https://syesjohnny.github.io/Code-Vault/#emxufh3rukwqt) | [TCIRC a005](https://judge.tcirc.tw/problem/a005) | 已完成 | 原始解法 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8r3tbz) | [TCIRC a007](https://judge.tcirc.tw/problem/a007) | 已完成 | 原始解法 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [盈虧互補.cpp](https://syesjohnny.github.io/Code-Vault/#emxufj0g6oxhk) | [TCIRC a008](https://judge.tcirc.tw/problem/a008) | 已完成 | 原始解法 | [tcirc/a008.cpp](tcirc/a008.cpp) |
-| [沒有手機的下課時間.cpp](https://syesjohnny.github.io/Code-Vault/#emxufkgi0mrya) | [TCIRC a009](https://judge.tcirc.tw/problem/a009) | 已完成 | 原始解法 | [tcirc/a009.cpp](tcirc/a009.cpp) |
+| [沒有手機的下課時間.cpp](https://syesjohnny.github.io/Code-Vault/#emxufkgi0mrya) | [TCIRC a009](https://judge.tcirc.tw/problem/a009) | 已完成（需要複習） | 原始解法 | [tcirc/a009.cpp](tcirc/a009.cpp) |
 | [加減乘除.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg95bmcd) | [TCIRC a011](https://judge.tcirc.tw/problem/a011) | 已完成 | 原始解法 | [tcirc/a011.cpp](tcirc/a011.cpp) |
-| [Johnny B. Goode.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8qtisu) | [TCIRC a012](https://judge.tcirc.tw/problem/a012) | 已完成 | 原始解法 | [tcirc/a012.cpp](tcirc/a012.cpp) |
+| [Johnny B. Goode.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8qtisu) | [TCIRC a012](https://judge.tcirc.tw/problem/a012) | 已完成（需要複習） | 原始解法 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8s63ts) | [TCIRC a013](https://judge.tcirc.tw/problem/a013) | 已完成 | 原始解法 | [tcirc/a013.cpp](tcirc/a013.cpp) |
 | [中華民國萬歲.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8xua2e) | [TCIRC a014](https://judge.tcirc.tw/problem/a014)<br>[ZeroJudge d049](https://zerojudge.tw/ShowProblem?problemid=d049) | 已完成 | 原始解法 | [tcirc/a014.cpp](tcirc/a014.cpp) |
 | [妳那裡現在幾點了.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9d2wrt) | [TCIRC a015](https://judge.tcirc.tw/problem/a015) | 已完成 | 原始解法 | [tcirc/a015.cpp](tcirc/a015.cpp) |
-| [糟糕，我發燒了！.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9tzhym) | [TCIRC a016](https://judge.tcirc.tw/problem/a016) | 已完成 | 原始解法 | [tcirc/a016.cpp](tcirc/a016.cpp) |
+| [糟糕，我發燒了！.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9tzhym) | [TCIRC a016](https://judge.tcirc.tw/problem/a016) | 已完成（需要複習） | 原始解法 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [BASIC 的 SGN 函數.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8gipja) | [TCIRC a017](https://judge.tcirc.tw/problem/a017) | 已完成 | 原始解法 | [tcirc/a017.cpp](tcirc/a017.cpp) |
 | [還要等多久啊.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9uq13u) | [TCIRC a018](https://judge.tcirc.tw/problem/a018) | 已完成 | 原始解法 | [tcirc/a018.cpp](tcirc/a018.cpp) |
 | [0 與 1.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | 原始解法 | [tcirc/a019.cpp](tcirc/a019.cpp) |
@@ -32,7 +32,7 @@
 | [文文的求婚--續集 (EOF 版).cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg93woy4) | [TCIRC a027](https://judge.tcirc.tw/problem/a027) | 已完成 | 原始解法 | [tcirc/a027.cpp](tcirc/a027.cpp) |
 | [文文的求婚--續集 (Case 版).cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg927vht) | [TCIRC a028](https://judge.tcirc.tw/problem/a028) | 已完成 | 原始解法 | [tcirc/a028.cpp](tcirc/a028.cpp) |
 | [分組報告.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8yeg2l) | [TCIRC a029](https://judge.tcirc.tw/problem/a029) | 已完成 | 原始解法 | [tcirc/a029.cpp](tcirc/a029.cpp) |
-| [電腦教室.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9lcuii) | [TCIRC a030](https://judge.tcirc.tw/problem/a030) | 已完成 | 原始解法 | [tcirc/a030.cpp](tcirc/a030.cpp) |
+| [電腦教室.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9lcuii) | [TCIRC a030](https://judge.tcirc.tw/problem/a030) | 已完成（需要複習） | 原始解法 | [tcirc/a030.cpp](tcirc/a030.cpp) |
 | [山六九之旅.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8wrfay) | [TCIRC a031](https://judge.tcirc.tw/problem/a031)<br>[ZeroJudge d460](https://zerojudge.tw/ShowProblem?problemid=d460) | 已完成 | 原始解法 | [tcirc/a031.cpp](tcirc/a031.cpp) |
 | [班際籃球賽.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9g8a2m) | [TCIRC a032](https://judge.tcirc.tw/problem/a032) | 已完成 | 原始解法 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [hello, world.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8o10to) | [TCIRC a033](https://judge.tcirc.tw/problem/a033) | 已完成 | 原始解法 | [tcirc/a033.cpp](tcirc/a033.cpp) |
@@ -108,15 +108,15 @@
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/Code-Vault/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | 原始解法 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/Code-Vault/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | 原始解法 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/Code-Vault/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | 原始解法 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
-| [十二生肖 (延伸)](https://syesjohnny.github.io/Code-Vault/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成 | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
+| [十二生肖 (延伸)](https://syesjohnny.github.io/Code-Vault/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [3的倍数.cpp](https://syesjohnny.github.io/Code-Vault/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | 原始解法 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/Code-Vault/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [鐵路.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [1. 人力分配.cpp](https://syesjohnny.github.io/Code-Vault/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/Code-Vault/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/Code-Vault/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
-| [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/Code-Vault/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成 | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
-| [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/Code-Vault/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成 | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
+| [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/Code-Vault/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
+| [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/Code-Vault/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得

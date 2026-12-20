@@ -164,7 +164,7 @@
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    cin>>n;\n    long long x,mx=LLONG_MIN,mn=LLONG_MAX;\n    int pi=1,ni=1;\n    for(int i=1;i<=n;i++){\n        cin>>x;\n        if(x>mx)mx=x,pi=i;\n        if(x<mn)mn=x,ni=i;\n    }\n    cout<<mx<<' '<<pi<<'\\n'<<mn<<' '<<ni<<'\\n';\n}",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -173,7 +173,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=s207",
       "notes": "LLONG_MIN LLONG_MAX 快速調取正負上限",
       "created": 1797692707386,
-      "updated": 1797692707386
+      "updated": 1797774833380
     },
     {
       "id": "emxujq5us9311",
@@ -183,7 +183,7 @@
       "code": "暫無",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "todo",
       "tags": [
         "tip"
@@ -192,7 +192,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=q082",
       "notes": "python 這裡寫起來方便多了",
       "created": 1797692545828,
-      "updated": 1797692545829
+      "updated": 1797774833380
     },
     {
       "id": "emxuiddkddjke",
@@ -219,7 +219,7 @@
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long k;\n    vector<string>z={\"鼠\",\"牛\",\"虎\",\"兔\",\"龍\",\"蛇\",\"馬\",\"羊\",\"猴\",\"雞\",\"狗\",\"豬\"};\n    while(cin>>k){\n        k=k>0?(k-1)%12:((k%12)+12)%12;\n        cout<<z[k]<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -228,7 +228,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c636",
       "notes": "套一個+12取負數餘",
       "created": 1797690081745,
-      "updated": 1797690081746
+      "updated": 1797774833380
     },
     {
       "id": "emxui562p6640",
@@ -986,7 +986,7 @@
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a,b,k;\n\tstring ans,in;\n\tcin>>ans;\n\tcin>>k;\n\tfor(int i=0;i<k;i++){\n\t\tcin>>in;\n\t\ta=0,b=0;\n\t    for(int j=0;j<4;j++){\n\t        if(in[j]==ans[j]){\n\t            a++;\n\t        }else if(ans.find(in[j])!=string::npos) {\n\t            b++;\n\t        }\n\t    }\n\t    cout<<a<<\"A\"<<b<<\"B\\n\";\n\t} \n}",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -995,7 +995,7 @@
       "source": "https://judge.tcirc.tw/problem/a009",
       "notes": "ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面",
       "created": 1797685561224,
-      "updated": 1797685605502
+      "updated": 1797774833380
     },
     {
       "id": "emxufj0g6oxhk",
@@ -1107,7 +1107,7 @@
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tdouble x;\n\tcin>>x;\n\tx=(x-32)*5/9;\n    cout<<fixed<<setprecision(3)<<x;\n}\n",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -1116,7 +1116,7 @@
       "source": "https://judge.tcirc.tw/problem/a016",
       "notes": "1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度\n2. c++使用double更精準\n",
       "created": 1797681968417,
-      "updated": 1797682551378
+      "updated": 1797774833380
     },
     {
       "id": "emxudfg9s5wty",
@@ -1211,7 +1211,7 @@
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n\tint n;\n\tcin>>n;\n\tvector<int> a(n);\n\tfor(int i=0;i<n;i++){\n\t\tcin>>a[i];\n\t}\n\tcout<<*max_element(a.begin(),a.end());\n\n} \n",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -1220,7 +1220,7 @@
       "source": "https://judge.tcirc.tw/problem/a030",
       "notes": "1. 等價 python 中的 max()\n2. max_element 前要加*取值",
       "created": 1797681968409,
-      "updated": 1797683486894
+      "updated": 1797774833380
     },
     {
       "id": "emxudfg9kbe2e",
@@ -1783,7 +1783,7 @@
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string n;\n    getline(cin,n);\n    cout<<\"Go, \"<<n<<\", go go\";\n}\n",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [
         "tip"
@@ -1792,7 +1792,7 @@
       "source": "https://judge.tcirc.tw/problem/a012",
       "notes": "getline 可取得整行 不像直接cin會用空格分開",
       "created": 1797681968378,
-      "updated": 1797684665964
+      "updated": 1797774833380
     },
     {
       "id": "emxudfg8ptxkx",
