@@ -9,7 +9,7 @@
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%233e4347' d='m41.2 3.4l-26.1 7.5l-4.1 1.2c-3 .9-3.2 2.6-2.4 5.6l11.3 41.1c.8 3 1.6 3.5 4.7 2.6l4.1-1.2l26.1-7.5c3-.9 4.8-4 4-7.1L48.2 7.4c-.8-3.1-4-4.8-7-4'/%3E%3Cpath fill='%23d0d0d0' d='m39 2.8l-25.8 8.5l-4.1 1.3c-3 1-3.1 2.7-2.2 5.7l13 40.6c1 3 1.8 3.4 4.8 2.4l4.1-1.3l25.8-8.5c3-1 4.7-4.2 3.7-7.2L46.2 6.5c-1-3-4.2-4.6-7.2-3.7'/%3E%3Cpath fill='%2342ade2' d='m37.1 2.4l-25.5 9.4L28.8 60l25.5-9.4c3-1.1 4.5-4.4 3.4-7.4L44.4 5.7c-1-2.9-4.3-4.4-7.3-3.3'/%3E%3Cpath fill='%233e4347' d='M7.6 13.3c-3 1.1-3 2.8-2 5.8L20 59.2c1.1 3 1.9 3.4 4.9 2.3l4-1.5l-17.3-48.2z'/%3E%3Cpath fill='%23fff' d='m41.5 21.4l-15.8 5.9l-2.2-6.3l15.8-5.8z'/%3E%3C/svg%3E">
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Playfair+Display:ital,wght@1,600&display=swap">
   <style>
     :root {
       --bg:#f5f8fc;
@@ -921,11 +921,33 @@
 
     /* 版面：左側索引欄 + 右側頁面；程式碼在左，問題與心得放在右側當旁註 */
     body { padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px) }
-    .app { grid-template-columns: 304px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 0; max-width: none }
+    .app { grid-template-columns: 304px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 0; max-width: none; height: calc(100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) }
     .side { background: var(--rail); border-right: 1px solid var(--line); padding: 16px 14px 12px; gap: 10px }
-    .brand { font-size: 17px; font-weight: 700; letter-spacing: 0; padding: 2px 2px 4px }
+    .rail-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0 }
+    .rail-head .brand { min-width: 0; flex: 1 }
+    #sidebarOpen { display: none }
+    .sidebar-toggle { flex-shrink: 0 }
+    .brand {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -.025em;
+      padding: 2px 2px 4px;
+    }
+    .brand a, .brand a:visited, .brand a:hover, .brand a:active {
+      color: inherit;
+      text-decoration: none;
+    }
     .stage { display: flex; flex-direction: column; min-width: 0; min-height: 0 }
-    .account { justify-content: flex-end; padding: 8px 28px; min-height: 49px; border-bottom: 1px solid var(--line) }
+    .stage-head { display: flex; align-items: center; gap: 12px; padding: 8px 28px; min-height: 49px; border-bottom: 1px solid var(--line); flex-shrink: 0 }
+    .stage-head .account { flex: 1; margin-left: auto; justify-content: flex-end; padding: 0; min-height: 32px; min-width: 0 }
+    @media (min-width:821px) {
+      .app.sidebar-collapsed { grid-template-columns: minmax(0, 1fr) }
+      .app.sidebar-collapsed .side { display: none }
+      .app.sidebar-collapsed #sidebarOpen { display: inline-flex }
+    }
     .main { flex: 1; padding: 22px 28px 32px }
     #actions .btn { flex: 1; width: auto }
     kbd { font: 11.5px var(--mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 2px; padding: 0 4px; background: var(--bg) }
@@ -983,7 +1005,8 @@
     @media (max-width:820px) {
       .app { display: flex; flex-direction: column }
       .stage { display: contents }
-      .account { order: -1; padding: 8px 14px }
+      .stage-head { order: -1; padding: 8px 14px }
+      .app.show-detail #sidebarOpen { display: inline-flex }
       .side { flex: 1; min-height: 0; border-right: 0 }
       .main { order: 1; padding: 14px 14px 24px }
     }
@@ -993,8 +1016,15 @@
 <body>
 
   <div class="app" id="app">
-    <aside class="side">
-      <h1 class="brand">程式碼檢視簿</h1>
+    <aside class="side" id="sidePanel">
+      <div class="rail-head">
+        <h1 class="brand"><a href="https://github.com/syesjohnny/Code-Vault" target="_blank" rel="noopener noreferrer">Code Vault</a></h1>
+        <button class="btn sm icon-btn sidebar-toggle" id="sidebarClose" type="button" aria-label="關閉側欄" aria-controls="sidePanel" aria-expanded="true" title="關閉側欄">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16m7-12-4 4 4 4"/>
+          </svg>
+        </button>
+      </div>
       <div class="row" id="actions" hidden>
         <button class="btn primary" id="btnUpload" type="button">上傳檔案</button>
         <button class="btn" id="btnPaste" type="button">貼上程式碼</button>
@@ -1010,7 +1040,14 @@
       <div class="foot" id="foot"></div>
     </aside>
     <div class="stage">
-      <div class="account" id="account" aria-label="GitHub 帳號與同步"></div>
+      <header class="stage-head">
+        <button class="btn sm icon-btn sidebar-toggle" id="sidebarOpen" type="button" aria-label="開啟側欄" aria-controls="sidePanel" aria-expanded="false" title="開啟側欄">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16m4-12 4 4-4 4"/>
+          </svg>
+        </button>
+        <div class="account" id="account" aria-label="GitHub 帳號與同步"></div>
+      </header>
       <main class="main" id="detail"></main>
     </div>
   </div>
@@ -1041,7 +1078,12 @@
     <form class="card" id="versionForm">
       <strong>新增解法版本</strong>
       <input id="vName" type="text" placeholder="版本名稱（例如：暴力解、優化解）" aria-label="版本名稱" maxlength="120" required>
-      <div class="row"><button id="vReadFile" class="btn sm" type="button">讀取程式碼檔案</button><input id="vFile" type="file" hidden></div>
+      <div class="row">
+        <label for="vLang" class="small">程式語言</label>
+        <select id="vLang" aria-label="新解法程式語言" style="flex:1;min-width:132px"></select>
+        <button id="vReadFile" class="btn sm" type="button">讀取程式碼檔案</button>
+        <input id="vFile" type="file" hidden>
+      </div>
       <textarea id="vCode" class="code-ed" rows="10" placeholder="貼上程式碼" aria-label="版本程式碼" spellcheck="false" required></textarea>
       <div class="row" style="justify-content:flex-end">
         <button class="btn" type="button" id="vCancel">取消</button>
@@ -1104,6 +1146,7 @@
       const RUN_TIMEOUT = 45000; // 只防網路卡死，不是效能上限
       const TOKEN_KEY = 'code-notebook-gh-token';
       const SORT_KEY = 'code-notebook-sort';
+      const SIDEBAR_KEY = 'code-notebook-sidebar-collapsed';
       const MAX_BYTES = 200 * 1024;
       const STATUS = { todo: '未完成', done: '已完成' };
 
@@ -1305,7 +1348,7 @@
         version: 0, editMd: new Set(), checked: new Set(), batchMode: false
       };
       let pendingSave = null, saveTimer = null, toastTimer = null, ghTimer = null, ghBusy = false, ghDirty = false;
-      let versionFileLang = '';
+      let versionFileLang = '', versionDefaultLang = '', versionLanguageManual = false;
       let runner = null, runnerRequest = null;
       const runnerCompilers = new Map();
       const runnerCompilerPreference = new Map();
@@ -1389,6 +1432,17 @@
         if (url.href !== location.href) history.replaceState(null, '', url.href);
       }
       function hashId() { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } }
+      function setSidebarOpen(open, moveFocus = false) {
+        const app = $('app');
+        if (window.matchMedia('(max-width:820px)').matches) {
+          if (open) flushSave();
+          app.classList.toggle('show-detail', !open);
+        } else {
+          app.classList.toggle('sidebar-collapsed', !open);
+          try { localStorage.setItem(SIDEBAR_KEY, open ? '0' : '1'); } catch { }
+        }
+        if (moveFocus) $(open ? 'sidebarClose' : 'sidebarOpen').focus({preventScroll:true});
+      }
       function select(id, updateHash = true) {
         flushSave();
         S.sel = id; S.confirmDel = false; S.editCode = false; S.version = 0; S.editMd.clear();
@@ -1774,7 +1828,7 @@
           return;
         }
         const ro = !S.canEdit, v = activeVersion(e), nLines = v.code.replace(/\n$/, '').split('\n').length;
-        box.append(h('button', { class: 'btn sm back', type: 'button', onclick: () => { flushSave(); $('app').classList.remove('show-detail'); } }, '← 返回清單'));
+        box.append(h('button', { class: 'btn sm back', type: 'button', onclick: () => setSidebarOpen(true,true) }, '← 返回清單'));
 
         let title;
         if (ro) title = h('h2', {id:'title', class:'title', title:e.title, text:e.title});
@@ -1831,7 +1885,7 @@
           ? h('textarea', { class: 'code-ed', spellcheck: 'false', 'aria-label': '編輯程式碼', value: v.code })
           : codeView(v);
         if (!ro && S.editCode) bindField(codeBox, e.id, 'code', null, S.version);
-        const tabs = h('div',{class:'version-tabs','aria-label':'解法版本'},...versions(e).map((sol, i) => h('button',{class:'btn sm',type:'button','aria-pressed':String(i===S.version),title:sol.solutionName,onclick:()=>{ flushSave(); S.version=i; S.editCode=false; renderDetail(); }}, sol.solutionName)), !ro && h('button',{class:'btn sm primary',type:'button',onclick:()=>{ flushSave(); $('versionForm').reset(); versionFileLang=''; $('versionModal').hidden=false; $('vName').focus(); }}, '+ 新增解法'));
+        const tabs = h('div',{class:'version-tabs','aria-label':'解法版本'},...versions(e).map((sol, i) => h('button',{class:'btn sm',type:'button','aria-pressed':String(i===S.version),title:sol.solutionName,onclick:()=>{ flushSave(); S.version=i; S.editCode=false; renderDetail(); }}, sol.solutionName)), !ro && h('button',{class:'btn sm primary',type:'button',onclick:()=>{ flushSave(); $('versionForm').reset(); versionFileLang=''; versionLanguageManual=false; versionDefaultLang=langKey(v.lang)||langKey(e.lang); $('vLang').value=versionDefaultLang; $('versionModal').hidden=false; $('vName').focus(); }}, '+ 新增解法'));
         const versionTools = h('div',{class:'version-tools'},
           h('div',{class:'version-controls'},lang,
             !ro && h('button',{class:'btn sm quiet',type:'button',onclick:()=>{ const name=window.prompt('解法名稱',v.solutionName); if(name?.trim()) mutate(x=>activeVersion(x).solutionName=name.trim().slice(0,120)); }}, '重新命名'),
@@ -2144,7 +2198,7 @@
         }
         S.ready = true;
         $('actions').hidden = !S.canEdit;
-        if (S.canEdit) ghSet('idle', '已連線，編輯後將自動同步');
+        if (S.canEdit) ghSet('idle', '已連線');
         const wanted = hashId();
         if (wanted && S.entries.some(e => e.id === wanted)) select(wanted, false);
         else {
@@ -2157,6 +2211,9 @@
       }
 
       // 事件綁定與啟動
+      try { $('app').classList.toggle('sidebar-collapsed', localStorage.getItem(SIDEBAR_KEY)==='1'); } catch { }
+      $('sidebarClose').onclick = () => setSidebarOpen(false,true);
+      $('sidebarOpen').onclick = () => setSidebarOpen(true,true);
       $('btnUpload').onclick = () => $('fileIn').click();
       $('fileIn').onchange = ev => { if (ev.target.files?.length) addFiles(ev.target.files); ev.target.value = ''; };
       $('q').oninput = () => { S.q = $('q').value.trim().toLowerCase(); renderList(); };
@@ -2186,19 +2243,28 @@
       $('runStop').onclick = () => runnerRequest?.controller.abort();
       $('runCopy').onclick = () => { if (runner?.output) copyText(runner.output); };
       $('runnerForm').onsubmit = ev => { ev.preventDefault(); executeRunner(); };
+      $('vLang').replaceChildren(h('option',{value:'',text:'自動辨識'}),...LANGS.map(([key,label])=>h('option',{value:key,text:label})));
+      $('vLang').onchange = () => { versionLanguageManual=true; };
+      $('vCode').addEventListener('input',ev=>{
+        if (!versionLanguageManual && ev.inputType==='insertFromPaste') {
+          const detected=langKey(guessLang('',$('vCode').value));
+          if (detected) $('vLang').value=detected;
+        }
+      });
       $('vReadFile').onclick = () => $('vFile').click();
       $('vFile').onchange = async ev => {
         const f = ev.target.files[0]; if (!f) return;
         if (f.size > MAX_BYTES) { ev.target.value=''; return toast('檔案超過 200 KB'); }
-        try { const text = await f.text(); if (text.includes('\u0000') || !text.trim()) return toast('請選擇非空白的文字檔'); if ($('versionModal').hidden || ev.target.files[0]!==f) return; versionFileLang=guessLang(f.name,text); $('vCode').value=text; toast('已讀取程式碼'); } catch { toast('無法讀取檔案'); }
+        try { const text = await f.text(); if (text.includes('\u0000') || !text.trim()) return toast('請選擇非空白的文字檔'); if ($('versionModal').hidden || ev.target.files[0]!==f) return; versionFileLang=langKey(guessLang(f.name,text)); if (!versionLanguageManual && versionFileLang) $('vLang').value=versionFileLang; $('vCode').value=text; toast('已讀取程式碼'); } catch { toast('無法讀取檔案'); }
       };
       $('versionForm').onsubmit = ev => {
         ev.preventDefault(); if (!S.canEdit || !cur()) return;
         const code = $('vCode').value, name = $('vName').value.trim();
+        const lang = langKey($('vLang').value) || versionFileLang || langKey(guessLang('',code)) || versionDefaultLang;
         if (!name || !code.trim()) return toast('請填寫版本名稱與程式碼');
         if (new Blob([code]).size > MAX_BYTES) return toast('內容超過 200 KB');
         $('versionModal').hidden = true;
-        mutate(e => { e.solutions.push({solutionName:name,lang:versionFileLang || guessLang('',code) || e.lang,code:code.replace(/\r\n?/g,'\n')}); S.version=e.solutions.length; S.editCode=false; });
+        mutate(e => { e.solutions.push({solutionName:name,lang,code:code.replace(/\r\n?/g,'\n')}); S.version=e.solutions.length; S.editCode=false; });
         $('versionForm').reset(); toast('已新增解法版本');
       };
       window.addEventListener('hashchange', () => {
@@ -2214,7 +2280,7 @@
         if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.isComposing || modals.some(id=>!$(id).hidden)) return;
         const t = ev.target, editable = t.matches?.('input, textarea, select, [contenteditable]:not([contenteditable=false])') || t.isContentEditable;
         if (ev.key === '/' && !editable) {
-          ev.preventDefault(); $('app').classList.remove('show-detail'); $('q').focus(); $('q').select(); return;
+          ev.preventDefault(); setSidebarOpen(true); $('q').focus(); $('q').select(); return;
         }
         if (!['ArrowUp','ArrowDown'].includes(ev.key) || (editable && t !== $('q'))) return;
         const list=visible(); if (!list.length || !S.ready) return;
