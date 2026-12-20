@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>程式碼檢視簿</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root {
+  --bg:#f5f7f6; --surface:#fff; --line:#dfe4e1; --fg:#1b2220; --muted:#66716c;
+  --accent:#2c6d5b; --accent-fg:#fff; --accent-soft:#e6f1ed;
+  --warn:#a8691b; --ok:#2c6d5b; --danger:#b3392f; --code-bg:#fafbfa;
+  --tk-kw:#7c4dab; --tk-str:#1f7a4d; --tk-num:#a8691b; --tk-com:#8a948f; --tk-fn:#2a62a8; --tk-ty:#0f7a8a;
+  --font:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+  --bg:#101413; --surface:#171c1a; --line:#28302d; --fg:#e3e9e6; --muted:#8a9591;
+  --accent:#5db79d; --accent-fg:#0d1512; --accent-soft:#1a2b26;
+  --warn:#d99a4a; --ok:#5db79d; --danger:#ef7b70; --code-bg:#131817;
+  --tk-kw:#c39be8; --tk-str:#7fcf9f; --tk-num:#e0a95a; --tk-com:#77827d; --tk-fn:#7db1ea; --tk-ty:#5cc4d2;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"] {
+  --bg:#101413; --surface:#171c1a; --line:#28302d; --fg:#e3e9e6; --muted:#8a9591;
+  --accent:#5db79d; --accent-fg:#0d1512; --accent-soft:#1a2b26;
+  --warn:#d99a4a; --ok:#5db79d; --danger:#ef7b70; --code-bg:#131817;
+  --tk-kw:#c39be8; --tk-str:#7fcf9f; --tk-num:#e0a95a; --tk-com:#77827d; --tk-fn:#7db1ea; --tk-ty:#5cc4d2;
+  color-scheme:dark;
+}
+* { box-sizing:border-box }
+html { background:var(--bg); scroll-padding-top:env(safe-area-inset-top,0px) }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 var(--font); padding:calc(20px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px)) }
+[hidden]:not([hidden=until-found i]) { display:none!important }
+button,input,select,textarea { font:inherit; color:inherit }
+button { cursor:pointer }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+h1,h2,p,ul { margin:0 }
+.muted { color:var(--muted) } .small { font-size:13px } .warn { color:var(--warn) }
+
+.btn { border:1px solid var(--line); background:var(--surface); border-radius:6px; padding:6px 12px; line-height:1.4 }
+.btn:hover { border-color:var(--muted) }
+.btn.primary { background:var(--accent); border-color:var(--accent); color:var(--accent-fg) }
+.btn.sm { padding:3px 10px; font-size:13px }
+.btn.danger { color:var(--danger) }
+input:not([type=checkbox]):not([type=file]),select,textarea { width:100%; border:1px solid var(--line); background:var(--surface); border-radius:6px; padding:7px 10px }
+textarea { resize:vertical; line-height:1.6 }
+select { width:auto }
+
+.app { display:grid; grid-template-columns:272px minmax(0,1fr); gap:32px; max-width:1360px; margin:0 auto }
+.side { display:flex; flex-direction:column; gap:12px; min-width:0; position:sticky; top:0; align-self:start; max-height:calc(100vh - 40px) }
+.brand { font-size:18px; font-weight:600; letter-spacing:.01em }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center }
+.seg { display:flex; flex-wrap:wrap; gap:4px }
+.segb { border:0; background:none; border-radius:6px; padding:3px 9px; font-size:13px; color:var(--muted) }
+.segb:hover { color:var(--fg) }
+.segb.on { background:var(--accent-soft); color:var(--accent); font-weight:500 }
+
+.items { list-style:none; padding:0; overflow:auto; display:flex; flex-direction:column; gap:2px; min-height:0 }
+.item { display:block; width:100%; text-align:left; border:0; background:none; border-radius:6px; padding:8px 10px }
+.item:hover,.item.on { background:var(--accent-soft) }
+.item .t { display:block; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.item.on .t { color:var(--accent) }
+.item .m { display:block; font-size:12.5px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--st); margin-right:6px; vertical-align:1px }
+.st-todo { --st:var(--warn) } .st-done { --st:var(--ok) }
+.listbar { display:flex; justify-content:space-between; align-items:center; gap:8px }
+.listbar select { padding:2px 6px; font-size:13px; max-width:60% }
+.li { display:flex; align-items:center; gap:4px }
+.li .item { flex:1; min-width:0; width:auto }
+.li.ask { padding:6px 10px; gap:8px; flex-wrap:wrap; font-size:13px }
+.li .x { border:0; background:none; color:var(--muted); font-size:17px; line-height:1; padding:4px 8px; border-radius:6px }
+.li .x:hover { color:var(--danger); background:var(--accent-soft) }
+.foot { display:flex; flex-direction:column; gap:8px; padding-top:12px; border-top:1px solid var(--line) }
+
+.main { min-width:0 }
+.back { display:none; margin-bottom:12px }
+.empty { padding:64px 0; text-align:center }
+.empty .lead { font-size:17px; font-weight:500; margin-bottom:6px }
+.dhead { display:flex; gap:10px; align-items:center }
+.title { font-size:21px; font-weight:600; border-color:transparent!important; background:transparent!important; padding:4px 6px!important; margin-left:-6px }
+.title:hover,.title:focus { border-color:var(--line)!important; background:var(--surface)!important }
+.tools { display:flex; flex-wrap:wrap; gap:8px 10px; align-items:center; margin-top:6px }
+.tools select { padding:4px 8px; font-size:13.5px }
+.confirm { display:inline-flex; gap:8px; align-items:center; font-size:13px }
+#saved { margin-left:auto; font-size:13px; color:var(--muted) }
+.meta { font-size:13px; color:var(--muted); margin:8px 0 0 }
+#tags,.srcbox { margin-top:10px }
+.chip { display:inline-flex; align-items:baseline; gap:8px; margin-top:8px; padding:3px 10px; border-radius:6px; background:var(--accent-soft); color:var(--accent); font-size:13.5px; text-decoration:none; max-width:100%; overflow-wrap:anywhere }
+.chip:hover { text-decoration:underline }
+.chip b { font-weight:600 } .chip .pid { font:500 13px var(--mono) } .chip .ext { opacity:.7 }
+.chip.plain { background:none; border:1px solid var(--line); color:var(--muted) }
+
+.cols { display:grid; grid-template-columns:minmax(0,1fr); gap:0 28px }
+.sec { margin-top:22px; min-width:0 }
+.sec h2 { font-size:13px; font-weight:600; letter-spacing:.04em; color:var(--muted); margin-bottom:8px; display:flex; justify-content:space-between; gap:8px }
+.links { display:flex; flex-direction:column; gap:2px; margin-top:8px; font-size:13px; min-width:0 }
+.links a { color:var(--accent); overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.hb { display:flex; gap:6px; align-items:center; letter-spacing:0; font-weight:400 }
+.hb .btn { color:var(--fg) }
+
+.code { border:1px solid var(--line); background:var(--code-bg); border-radius:6px; max-height:620px; overflow:auto; font:12.5px/1.65 var(--mono) }
+.code-in { min-width:max-content }
+.code-ed { font:12.5px/1.65 var(--mono)!important; background:var(--code-bg)!important; min-height:420px; max-height:620px; white-space:pre; tab-size:4 }
+.ln { display:flex }
+.ln .num { flex:none; width:3.6em; text-align:right; padding-right:.9em; background:var(--code-bg); color:var(--muted); position:sticky; left:0; user-select:none }
+.ln code { font:inherit; white-space:pre; tab-size:4; padding-right:1em }
+.hljs-keyword,.hljs-literal,.hljs-selector-tag,.hljs-doctag,.hljs-operator { color:var(--tk-kw) }
+.hljs-string,.hljs-regexp,.hljs-symbol,.hljs-addition,.hljs-bullet { color:var(--tk-str) }
+.hljs-number,.hljs-attr,.hljs-attribute,.hljs-variable,.hljs-template-variable,.hljs-selector-attr,.hljs-selector-class,.hljs-selector-id,.hljs-property { color:var(--tk-num) }
+.hljs-comment,.hljs-quote,.hljs-meta { color:var(--tk-com) } .hljs-comment,.hljs-quote { font-style:italic }
+.hljs-title,.hljs-section,.hljs-name { color:var(--tk-fn) } .hljs-built_in,.hljs-type,.hljs-tag { color:var(--tk-ty) }
+.hljs-deletion { color:var(--danger) } .hljs-emphasis { font-style:italic } .hljs-strong { font-weight:600 }
+
+.modal { position:fixed; inset:0; background:rgba(0,0,0,.4); display:grid; place-items:center; padding:16px; z-index:20 }
+.modal .card { background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:18px; width:min(580px,100%); max-height:90vh; overflow:auto; display:flex; flex-direction:column; gap:10px }
+#pCode { font:12.5px/1.6 var(--mono); min-height:160px; white-space:pre }
+.drop { position:fixed; inset:0; display:grid; place-items:center; background:var(--accent-soft); color:var(--accent); font-size:18px; border:2px dashed var(--accent); z-index:30; pointer-events:none }
+#toast { position:fixed; left:50%; transform:translateX(-50%); bottom:calc(16px + env(safe-area-inset-bottom,0px)); background:var(--fg); color:var(--bg); border-radius:6px; padding:8px 14px; font-size:13.5px; z-index:40; max-width:calc(100% - 32px) }
+@media (min-width:1180px) { .cols { grid-template-columns:minmax(0,5fr) minmax(0,6fr) } .colA { grid-column:1 } .colB { grid-column:2 } }
+@media (max-width:820px) { .app { grid-template-columns:minmax(0,1fr) } .side { position:static; max-height:none } .app.show-detail .side { display:none } .app:not(.show-detail) .main { display:none } .back { display:inline-block } }
+@media (prefers-reduced-motion:reduce) { * { transition:none!important; animation:none!important } }
+</style>
+</head>
+<body>
+
+<div class="app" id="app">
+  <aside class="side">
+    <h1 class="brand">程式碼檢視簿</h1>
+    <div class="row" id="actions" hidden>
+      <button class="btn primary" id="btnUpload" type="button">上傳檔案</button>
+      <button class="btn" id="btnPaste" type="button">貼上程式碼</button>
+      <input type="file" id="fileIn" multiple hidden>
+      <input type="file" id="impIn" accept=".json,application/json" hidden>
+    </div>
+    <input type="search" id="q" placeholder="搜尋標題、問題、心得" aria-label="搜尋">
+    <div class="seg" id="seg"></div>
+    <div class="listbar"><span class="muted small" id="count"></span><select id="sort" aria-label="排序"></select></div>
+    <ul class="items" id="items"></ul>
+    <div class="foot" id="foot"></div>
+  </aside>
+  <main class="main" id="detail"></main>
+</div>
+
+<div class="modal" id="paste" hidden>
+  <form class="card" id="pForm">
+    <strong>貼上程式碼</strong>
+    <div class="row">
+      <input type="text" id="pName" style="flex:1;min-width:180px" placeholder="檔名，例如 main.py（選填，用來判斷語言）" aria-label="檔名">
+      <select id="pStatus" aria-label="狀態"><option value="todo">未完成</option><option value="done">已完成</option></select>
+    </div>
+    <input type="text" id="pSource" inputmode="url" placeholder="原題網址，多個可用逗號分隔（選填）" aria-label="原題網址" maxlength="2000">
+    <input type="text" id="pTags" placeholder="標籤，用頓號或逗號分隔（選填）" aria-label="標籤">
+    <textarea id="pCode" placeholder="把程式碼貼在這裡" aria-label="程式碼" spellcheck="false" required></textarea>
+    <textarea id="pIssues" rows="3" placeholder="問題（選填，可直接貼上參考網址）" aria-label="問題" maxlength="20000"></textarea>
+    <textarea id="pNotes" rows="3" placeholder="心得（選填）" aria-label="心得" maxlength="20000"></textarea>
+    <div class="row" style="justify-content:flex-end">
+      <button class="btn" type="button" id="pCancel">取消</button>
+      <button class="btn primary" type="submit">加入</button>
+    </div>
+  </form>
+</div>
+
+<div class="modal" id="ghModal" hidden>
+  <form class="card" id="ghForm" style="width:min(440px,100%)">
+    <strong>登入 GitHub</strong>
+    <p class="small muted">請輸入 GitHub Personal Access Token。僅 <b>syesjohnny</b> 擁有編輯與同步權限，其他帳號登入後僅有檢視權。</p>
+    <input type="password" id="ghTokenIn" placeholder="ghp_... 或 github_pat_..." aria-label="GitHub Token" autocomplete="off" required>
+    <p class="small muted"><a href="https://github.com/settings/tokens/new?scopes=repo&description=Code-Vault" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">前往 GitHub 建立 Token ↗</a></p>
+    <div class="row" style="justify-content:flex-end">
+      <button class="btn" type="button" id="ghCancel">取消</button>
+      <button class="btn primary" type="submit" id="ghSubmit">驗證並登入</button>
+    </div>
+  </form>
+</div>
+
+<div class="drop" id="drop" hidden>放開滑鼠，新增這些檔案</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>
+(() => {
+'use strict';
+
+// ---------- 設定與語言對照 ----------
+const GH = { owner: 'syesjohnny', repo: 'Code-Vault', branch: 'main', dataPath: 'entries.json' };
+const TOKEN_KEY = 'code-notebook-gh-token';
+const SORT_KEY = 'code-notebook-sort';
+const MAX_BYTES = 200 * 1024;
+const STATUS = { todo: '未完成', done: '已完成' };
+
+// [highlight.js key, 顯示名稱, 預設副檔名, ...其他副檔名]
+const LANGS = [
+  ['javascript','JavaScript','js','mjs','cjs','jsx'], ['typescript','TypeScript','ts','tsx'],
+  ['python','Python','py'], ['java','Java','java'], ['c','C','c','h'], ['cpp','C++','cpp','cc','hpp'],
+  ['csharp','C#','cs'], ['go','Go','go'], ['rust','Rust','rs'], ['ruby','Ruby','rb'],
+  ['php','PHP','php'], ['swift','Swift','swift'], ['kotlin','Kotlin','kt'],
+  ['xml','HTML / XML','html','htm','xml','vue'], ['css','CSS','css'], ['scss','SCSS','scss'],
+  ['json','JSON','json'], ['sql','SQL','sql'], ['bash','Shell','sh','bash','zsh'],
+  ['lua','Lua','lua'], ['r','R','r'], ['yaml','YAML','yml','yaml'],
+  ['markdown','Markdown','md'], ['plaintext','純文字','txt']
+];
+const LABEL = {}, EXT = {}, EXT_OF = {};
+LANGS.forEach(([k, label, ...exts]) => {
+  LABEL[k] = label;
+  EXT_OF[k] = exts[0];
+  exts.forEach(x => EXT[x] = k);
+});
+const AUTO_SET = ['javascript','typescript','python','java','cpp','csharp','go','rust','ruby','php','xml','css','json','sql','bash','yaml','markdown'];
+
+const SORTS = {
+  new: ['最新新增', (a, b) => b.created - a.created],
+  old: ['最早新增', (a, b) => a.created - b.created],
+  name: ['名稱 A到Z', (a, b) => a.title.localeCompare(b.title, 'zh-TW')],
+  judge: ['評測站與題號', (a, b) => {
+    const x = srcLabel(srcInfo(a.source)), y = srcLabel(srcInfo(b.source));
+    return (!x !== !y) ? (x ? -1 : 1) : (x.localeCompare(y, 'en', { numeric: true }) || b.created - a.created);
+  }],
+  todo: ['未完成優先', (a, b) => (a.status === 'done') - (b.status === 'done') || b.created - a.created]
+};
+
+// ---------- 基礎工具 ----------
+const $ = id => document.getElementById(id);
+const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+function h(tag, props = {}, ...children) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'text') el.textContent = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (['value','checked','disabled','hidden','readOnly'].includes(k)) el[k] = v;
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  const add = c => Array.isArray(c) ? c.forEach(add) : (c != null && c !== false && el.append(c.nodeType ? c : String(c)));
+  children.forEach(add);
+  return el;
+}
+
+function safeUrl(s) {
+  if (!s) return null;
+  try {
+    const u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : `https://${s}`);
+    return /^https?:$/.test(u.protocol) ? u : null;
+  } catch { return null; }
+}
+
+// ---------- 評測站與題號辨識 ----------
+const qget = (u, keys) => keys.map(k => u.searchParams.get(k)).find(Boolean) || '';
+const JUDGES = [
+  [/(^|\.)zerojudge\.tw$/, 'ZeroJudge', u => qget(u, ['problemid'])],
+  [/(^|\.)tioj\.(ck\.tp\.edu\.tw|infor\.org)$/, 'TIOJ', u => u.pathname.match(/\/problems\/(\d+)/)?.[1]],
+  [/(^|\.)tcirc\.tw$/, 'TCIRC', u => qget(u, ['problemid']) || u.pathname.match(/\/problems?\/([A-Za-z0-9_-]+)/i)?.[1]],
+  [/(^|\.)tcgs\.tc\.edu\.tw$/, 'Green Judge', u => qget(u, ['problemid'])],
+  [/(^|\.)codeforces\.(com|net|ml|es)$/, 'Codeforces', u => {
+    let m = u.pathname.match(/\/problemset\/problem\/(\d+)\/([A-Za-z][A-Za-z0-9]*)/);
+    if (m) return m[1] + m[2].toUpperCase();
+    m = u.pathname.match(/\/(contest|gym)\/(\d+)\/problem\/([A-Za-z][A-Za-z0-9]*)/);
+    return m ? { name: m[1] === 'gym' ? 'Codeforces Gym' : 'Codeforces', pid: m[2] + m[3].toUpperCase() } : '';
+  }],
+  [/(^|\.)atcoder\.jp$/, 'AtCoder', u => u.pathname.match(/\/contests\/[^/]+\/tasks\/([^/?#]+)/)?.[1]],
+  [/(^|\.)leetcode\.(com|cn)$/, 'LeetCode', u => u.pathname.match(/\/problems\/([^/?#]+)/)?.[1]],
+  [/(^|\.)luogu\.(com\.cn|com)$/, 'Luogu', u => u.pathname.match(/\/problem\/([A-Za-z0-9_]+)/)?.[1]],
+  [/(^|\.)cses\.fi$/, 'CSES', u => u.pathname.match(/\/problemset\/(?:task|view)\/(\d+)/)?.[1]],
+  [/(^|\.)kattis\.com$/, 'Kattis', u => u.pathname.match(/\/problems\/([^/?#]+)/)?.[1]],
+  [/(^|\.)poj\.org$/, 'POJ', u => /\/problem/.test(u.pathname) ? qget(u, ['id']) : ''],
+  [/(^|\.)onlinejudge\.org$/, 'UVa', u => u.pathname.match(/\/external\/\d+\/(\d+)\.pdf/)?.[1]]
+];
+
+function detectJudge(raw) {
+  let t = String(raw).trim();
+  if (/\s/.test(t) || t[0] === '[') t = t.match(/https?:\/\/[^\s)\]>]+/)?.[0] || t;
+  const u = safeUrl(t);
+  if (!u || !u.hostname.includes('.')) return null;
+  const host = u.hostname.toLowerCase().replace(/^www\./, '');
+  for (const [re, defName, fn] of JUDGES) {
+    if (!re.test(host)) continue;
+    const r = fn(u);
+    const name = typeof r === 'object' && r ? r.name : defName;
+    const pid = typeof r === 'object' && r ? r.pid : (r || '');
+    return { name, pid: String(pid).slice(0, 60), href: u.href, known: true };
+  }
+  const g = qget(u, ['problemid','problem_id','pid','problem','id','task']) || u.pathname.match(/\/(?:problems?|tasks?)\/([^/?#]+)/i)?.[1] || '';
+  return { name: host, pid: g.slice(0, 60), href: u.href, known: false };
+}
+
+function srcList(raw) {
+  const seen = new Set(), out = [];
+  for (const t of String(raw || '').split(/[,，、]+/).map(s => s.trim()).filter(Boolean)) {
+    const d = detectJudge(t);
+    if (!d) out.push({ bad: true });
+    else if (!seen.has(d.href)) { seen.add(d.href); out.push(d); }
+  }
+  return out;
+}
+const srcInfo = raw => srcList(raw).find(d => !d.bad) || null;
+const srcLabel = d => (d && !d.bad) ? `${d.name}${d.pid ? ' ' + d.pid : ''}` : '';
+const srcLabels = raw => srcList(raw).map(srcLabel).filter(Boolean).join(' · ');
+
+const extOf = name => name?.match(/\.([a-z][a-z0-9]{0,9})$/i)?.[1].toLowerCase() || '';
+function langKey(v) {
+  if (!v) return '';
+  if (LABEL[v]) return v;
+  const low = String(v).toLowerCase();
+  return LANGS.find(p => p[1].toLowerCase() === low)?.[0] || EXT[low] || '';
+}
+function guessLang(filename, code) {
+  const k = EXT[extOf(filename)];
+  if (k) return k;
+  try {
+    const r = window.hljs && hljs.highlightAuto(code.slice(0, 4000), AUTO_SET);
+    if (r?.language && r.relevance >= 5) return r.language;
+  } catch {}
+  return '';
+}
+
+function normalize(r) {
+  const str = v => typeof v === 'string' ? v : '';
+  const created = Number(r.created) || Date.now();
+  return {
+    id: str(r.id),
+    title: str(r.title) || str(r.filename) || '未命名',
+    filename: str(r.filename),
+    lang: langKey(str(r.lang)),
+    code: str(r.code).replace(/\r\n?/g, '\n'),
+    status: r.status === 'done' ? 'done' : 'todo',
+    tags: Array.isArray(r.tags) ? r.tags.map(str).filter(Boolean) : [],
+    issues: str(r.issues),
+    source: (Array.isArray(r.source) ? r.source.map(str).join(',') : str(r.source)).slice(0, 2000),
+    notes: str(r.notes),
+    created,
+    updated: Number(r.updated) || created
+  };
+}
+
+// ---------- 應用程式狀態 ----------
+const S = {
+  entries: [], sel: null, q: '', filter: 'all', sort: 'new', delId: null,
+  ready: false, canEdit: false, editCode: false, user: null, token: '',
+  note: '', confirmDel: false, sync: { state: 'off', msg: '' }
+};
+let pendingSave = null, saveTimer = null, toastTimer = null, ghTimer = null, ghBusy = false, ghDirty = false;
+
+function toast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.hidden = true, 3200);
+}
+const sortEntries = () => S.entries.sort((a, b) => b.created - a.created);
+const cur = () => S.entries.find(e => e.id === S.sel) || null;
+const persist = (e, opts) => { if (!S.canEdit) return; if (opts?.touch !== false) e.updated = Date.now(); ghSoon(); };
+const mutate = (fn, render = true) => { const e = cur(); if (!e || !S.canEdit) return; fn(e); persist(e); renderList(); if (render) renderDetail(); };
+
+function visible() {
+  return S.entries.filter(e => {
+    if (S.filter !== 'all' && e.status !== S.filter) return false;
+    if (!S.q) return true;
+    const hay = [e.title, e.filename, LABEL[e.lang] || '', e.tags.join(' '), srcLabels(e.source), e.source, e.issues, e.notes, e.code].join('\n').toLowerCase();
+    return hay.includes(S.q);
+  }).sort(SORTS[S.sort][1]);
+}
+
+function urlsIn(text) {
+  const out = [], seen = new Set();
+  for (const raw of text.match(/https?:\/\/[^\s<>"'`]+/g) || []) {
+    const u = safeUrl(raw.replace(/[)\]）】。，、；：,.;:!?]+$/, ''));
+    if (u && !seen.has(u.href)) { seen.add(u.href); out.push(u); }
+  }
+  return out;
+}
+
+// ---------- 左側清單與頁尾 ----------
+function renderSeg() {
+  $('seg').replaceChildren(...[['all','全部'],['todo','未完成'],['done','已完成']].map(([k, label]) =>
+    h('button', {
+      type: 'button', class: `segb${S.filter === k ? ' on' : ''}`, 'aria-pressed': String(S.filter === k),
+      onclick: () => { S.filter = k; renderSeg(); renderList(); }
+    }, label)
+  ));
+}
+
+function renderList() {
+  const list = visible(), ul = $('items');
+  ul.replaceChildren();
+  if (!S.ready) { ul.append(h('li', { class: 'muted small', text: '載入中…' })); $('count').textContent = ''; return; }
+  $('count').textContent = `${list.length} 個檔案`;
+  if (!list.length) {
+    const msg = (S.q || S.filter !== 'all') ? '沒有符合的項目' : (S.canEdit ? '還沒有檔案，先上傳或貼上一份程式碼。' : '還沒有公開的檔案。');
+    ul.append(h('li', { class: 'muted small', style: 'padding:8px 10px', text: msg }));
+    return;
+  }
+  for (const e of list) {
+    if (S.delId === e.id) {
+      ul.append(h('li', { class: 'li ask' },
+        h('span', { text: `刪除「${e.title}」？` }),
+        h('button', { class: 'btn sm danger', type: 'button', onclick: () => { S.delId = null; removeEntry(e.id); } }, '刪除'),
+        h('button', { class: 'btn sm', type: 'button', onclick: () => { S.delId = null; renderList(); } }, '取消')
+      ));
+      continue;
+    }
+    const meta = [LABEL[e.lang] || '未指定', srcLabels(e.source)].filter(Boolean).join(' · ');
+    ul.append(h('li', { class: 'li' },
+      h('button', { type: 'button', class: `item${e.id === S.sel ? ' on' : ''}`, onclick: () => select(e.id) },
+        h('span', { class: 't' }, h('span', { class: `dot st-${e.status}`, title: STATUS[e.status] }), e.title),
+        h('span', { class: 'm', text: meta })),
+      S.canEdit ? h('button', { class: 'x', type: 'button', 'aria-label': `刪除 ${e.title}`, title: '刪除', onclick: () => { S.delId = e.id; renderList(); } }, '×') : null
+    ));
+  }
+}
+
+function select(id) {
+  flushSave();
+  S.sel = id; S.confirmDel = false; S.editCode = false;
+  $('app').classList.add('show-detail');
+  renderList(); renderDetail(); window.scrollTo(0, 0);
+}
+
+function renderFoot() {
+  const kids = [
+    S.note && h('p', { class: 'small warn', text: S.note }),
+    h('div', { class: 'row' },
+      h('span', { class: 'muted small', text: '匯出目前清單' }),
+      h('button', { class: 'btn sm', type: 'button', onclick: batchMd }, 'Markdown'),
+      h('button', { class: 'btn sm', type: 'button', onclick: batchCode }, '程式碼 .zip')
+    ),
+    S.canEdit && S.sync.state !== 'off' && h('div', { class: 'row' },
+      h('span', { class: `small ${S.sync.state === 'err' ? 'warn' : 'muted'}`, text: S.sync.msg }),
+      h('button', { class: 'btn sm', type: 'button', disabled: S.sync.state === 'busy', onclick: () => ghSoon(0) }, '立即同步')
+    ),
+    S.canEdit && h('div', { class: 'row' },
+      h('button', { class: 'btn sm', type: 'button', onclick: backup }, '備份 JSON'),
+      h('button', { class: 'btn sm', type: 'button', onclick: () => $('impIn').click() }, '匯入備份')
+    ),
+    h('div', { class: 'row' }, ...(S.user
+      ? [h('span', { class: 'muted small', text: `@${S.user}${S.canEdit ? '（可編輯）' : '（僅供檢視）'}` }),
+         h('button', { class: 'btn sm', type: 'button', onclick: ghLogout }, '登出')]
+      : [h('button', { class: 'btn sm', type: 'button', onclick: () => { $('ghModal').hidden = false; $('ghTokenIn').focus(); } }, '登入 GitHub')]))
+  ].filter(Boolean);
+  $('foot').replaceChildren(...kids);
+}
+
+// ---------- 程式碼語法高亮與行號 ----------
+const dec = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&amp;/g, '&');
+
+function codeView(e) {
+  const code = e.code.replace(/\n$/, '');
+  let html = null;
+  if (e.lang && e.lang !== 'plaintext' && window.hljs && hljs.getLanguage(e.lang)) {
+    try { html = hljs.highlight(code, { language: e.lang, ignoreIllegals: true }).value; } catch {}
+  }
+  let lines;
+  if (html == null) {
+    lines = code.split('\n').map(t => [document.createTextNode(t || '\u00a0')]);
+  } else {
+    lines = [[]];
+    const stack = [], re = /<span class="([^"]*)">|<\/span>|\n|[^<\n]+/g;
+    for (let m; (m = re.exec(html));) {
+      const tk = m[0];
+      if (tk === '</span>') stack.pop();
+      else if (tk === '\n') lines.push([]);
+      else if (m[1] !== undefined) stack.push(m[1]);
+      else {
+        let node = document.createTextNode(dec(tk));
+        for (let i = stack.length - 1; i >= 0; i--) { const sp = document.createElement('span'); sp.className = stack[i]; sp.append(node); node = sp; }
+        lines[lines.length - 1].push(node);
+      }
+    }
+    lines = lines.map(l => l.length ? l : [document.createTextNode('\u00a0')]);
+  }
+  const inner = h('div', { class: 'code-in' }, ...lines.map((nodes, k) =>
+    h('div', { class: 'ln' }, h('span', { class: 'num', text: String(k + 1) }), h('code', {}, ...nodes))
+  ));
+  return h('div', { class: 'code', tabindex: '0', role: 'region', 'aria-label': '程式碼' }, inner);
+}
+
+// ---------- 右側詳細內容 ----------
+const setSaved = t => { const s = $('saved'); if (s) s.textContent = t; };
+const flushSave = () => { if (pendingSave) { clearTimeout(saveTimer); const f = pendingSave; pendingSave = null; f(); } };
+
+function bindField(el, id, field, after) {
+  el.addEventListener('input', () => {
+    const t = S.entries.find(x => x.id === id);
+    if (!t || !S.canEdit) return;
+    t[field] = field === 'code' ? el.value.replace(/\r\n?/g, '\n') : el.value;
+    setSaved('待同步…');
+    after?.(el.value);
+    clearTimeout(saveTimer);
+    pendingSave = () => {
+      const t2 = S.entries.find(x => x.id === id);
+      if (t2) { persist(t2); setSaved('準備同步'); }
+      renderList();
+    };
+    saveTimer = setTimeout(() => { const f = pendingSave; pendingSave = null; f?.(); }, 600);
+  });
+}
+
+function renderLinks(text) {
+  const box = $('links'); if (!box) return;
+  const us = urlsIn(text);
+  box.replaceChildren(...(us.length ? [h('span', { class: 'muted', text: '文字中的網址' }), ...us.map(u =>
+    h('a', { href: u.href, target: '_blank', rel: 'noopener noreferrer', text: `${u.hostname.replace(/^www\./, '')}${u.pathname.replace(/\/$/, '')} ↗` })
+  )] : []));
+}
+
+function renderSrc(raw) {
+  const box = $('srcchip'); if (!box) return;
+  const list = srcList(raw);
+  box.replaceChildren();
+  if (!list.length) return;
+  const chips = list.filter(d => !d.bad).map(d =>
+    h('a', { class: `chip${d.known ? '' : ' plain'}`, href: d.href, target: '_blank', rel: 'noopener noreferrer' },
+      h('b', { text: d.name }), d.pid && h('span', { class: 'pid', text: d.pid }), h('span', { class: 'ext', text: '↗' }))
+  );
+  if (chips.length) box.append(h('div', { class: 'row', style: 'gap:6px' }, ...chips));
+  if (list.some(d => d.bad)) box.append(h('span', { class: 'small warn', text: '部分網址無效，請貼上完整的題目網址' }));
+}
+
+function renderDetail() {
+  const e = cur(), box = $('detail');
+  box.replaceChildren();
+  if (!e) {
+    box.append(h('div', { class: 'empty' },
+      h('p', { class: 'lead', text: '選擇一個檔案' }),
+      h('p', { class: 'muted', text: S.canEdit ? '從左側清單選擇，或上傳、貼上新的程式碼。' : '從左側清單選擇要看的檔案。' })));
+    return;
+  }
+  const ro = !S.canEdit, nLines = e.code.replace(/\n$/, '').split('\n').length;
+  box.append(h('button', { class: 'btn sm back', type: 'button', onclick: () => { flushSave(); $('app').classList.remove('show-detail'); } }, '← 返回清單'));
+
+  const title = h('input', { id: 'title', class: 'title', type: 'text', value: e.title, 'aria-label': '標題', disabled: ro, maxlength: '120',
+    onchange: () => mutate(x => x.title = title.value.trim() || x.filename || '未命名', false) });
+  box.append(h('div', { class: 'dhead' }, title));
+
+  const st = h('select', { id: 'status', 'aria-label': '狀態', disabled: ro, value: e.status, onchange: () => mutate(x => x.status = st.value) },
+    ...Object.entries(STATUS).map(([k, v]) => h('option', { value: k, text: v })));
+  st.value = e.status;
+
+  const lang = h('select', { id: 'lang', 'aria-label': '語言', disabled: ro, onchange: () => mutate(x => x.lang = lang.value) },
+    h('option', { value: '', text: '語言：未指定' }), ...LANGS.map(([k, label]) => h('option', { value: k, text: label })));
+  lang.value = e.lang;
+
+  const del = S.confirmDel
+    ? h('span', { class: 'confirm' }, '確定刪除這筆紀錄？',
+        h('button', { class: 'btn sm danger', type: 'button', onclick: () => removeEntry(e.id) }, '刪除'),
+        h('button', { class: 'btn sm', type: 'button', onclick: () => { S.confirmDel = false; renderDetail(); } }, '取消'))
+    : h('button', { class: 'btn sm', type: 'button', onclick: () => { S.confirmDel = true; renderDetail(); } }, '刪除');
+
+  box.append(h('div', { class: 'tools' }, st, lang, h('button', { class: 'btn sm', type: 'button', onclick: () => exportMd(e) }, '匯出 Markdown'), ro ? null : del, h('span', { id: 'saved' })));
+  box.append(h('p', { class: 'meta', text: `${e.filename || '未命名檔案'} · ${nLines} 行` }));
+
+  if (!ro || e.source) {
+    const src = !ro && h('input', { id: 'source', type: 'text', inputmode: 'url', value: e.source, placeholder: '原題網址，多個可用逗號分隔，例如 https://zerojudge.tw/ShowProblem?problemid=a001', 'aria-label': '原題網址', maxlength: '2000' });
+    if (src) bindField(src, e.id, 'source', renderSrc);
+    box.append(h('div', { class: 'srcbox' }, src, h('div', { id: 'srcchip' })));
+  }
+  if (!ro || e.tags.length) {
+    const tags = h('input', { id: 'tags', type: 'text', value: e.tags.join('、'), placeholder: '標籤，用頓號或逗號分隔', 'aria-label': '標籤', disabled: ro,
+      onchange: () => mutate(x => x.tags = tags.value.split(/[,，、]/).map(t => t.trim()).filter(Boolean), false) });
+    box.append(tags);
+  }
+
+  const issues = h('textarea', { id: 'issues', rows: '8', placeholder: ro ? '（沒有內容）' : '遇到什麼問題？可以直接貼上參考網址', 'aria-label': '問題', value: e.issues, readOnly: ro, maxlength: '20000' });
+  const notes = h('textarea', { id: 'notes', rows: '8', placeholder: ro ? '（沒有內容）' : '這份程式碼學到什麼、之後要注意什麼', 'aria-label': '心得', value: e.notes, readOnly: ro, maxlength: '20000' });
+  bindField(issues, e.id, 'issues', renderLinks);
+  bindField(notes, e.id, 'notes');
+
+  const codeBox = (!ro && S.editCode)
+    ? h('textarea', { class: 'code-ed', spellcheck: 'false', 'aria-label': '編輯程式碼', value: e.code })
+    : codeView(e);
+  if (!ro && S.editCode) bindField(codeBox, e.id, 'code');
+
+  box.append(h('div', { class: 'cols' },
+    h('div', { class: 'colA' },
+      h('div', { class: 'sec' }, h('h2', {}, '問題'), issues, h('div', { id: 'links', class: 'links' })),
+      h('div', { class: 'sec' }, h('h2', {}, '心得'), notes)),
+    h('div', { class: 'colB' },
+      h('div', { class: 'sec' },
+        h('h2', {}, `程式碼 · ${nLines} 行`, h('div', { class: 'hb' },
+          !ro && h('button', { class: 'btn sm', type: 'button', onclick: () => { flushSave(); S.editCode = !S.editCode; renderDetail(); } }, S.editCode ? '完成' : '編輯'),
+          h('button', { class: 'btn sm', type: 'button', onclick: () => copyText(e.code) }, '複製'))),
+        codeBox))
+  ));
+  renderLinks(e.issues);
+  renderSrc(e.source);
+}
+
+// ---------- 新增與刪除 ----------
+function addEntry(filename, code, extra = {}) {
+  const e = normalize({ id: uid('e'), title: filename || '貼上的程式碼', filename, lang: guessLang(filename, code), code, created: Date.now(), ...extra });
+  S.entries.unshift(e);
+  sortEntries();
+  persist(e);
+  return e;
+}
+
+function removeEntry(id) {
+  if (!S.canEdit) return;
+  flushSave();
+  S.entries = S.entries.filter(e => e.id !== id);
+  const wasSel = S.sel === id;
+  if (wasSel) { S.sel = null; $('app').classList.remove('show-detail'); }
+  S.confirmDel = false; ghSoon(); renderList();
+  if (wasSel) renderDetail();
+}
+
+async function addFiles(files) {
+  if (!S.canEdit) return;
+  if (!S.ready) return toast('還在載入，請稍候');
+  let last = null, n = 0;
+  for (const f of files) {
+    if (f.size > MAX_BYTES) { toast(`${f.name} 超過 200 KB，沒有加入`); continue; }
+    let t; try { t = await f.text(); } catch { toast(`無法讀取 ${f.name}`); continue; }
+    if (t.includes('\u0000')) { toast(`${f.name} 不是文字檔`); continue; }
+    if (!t.trim()) { toast(`${f.name} 是空的`); continue; }
+    last = addEntry(f.name, t); n++;
+  }
+  if (last) { select(last.id); toast(`已新增 ${n} 個檔案`); }
+}
+
+// ---------- 複製與匯出 ----------
+function copyText(text) {
+  const ok = () => toast('已複製');
+  const fb = () => {
+    try {
+      const ta = h('textarea', { readOnly: true, style: 'position:fixed;left:-9999px;top:0', value: text });
+      document.body.append(ta); ta.select();
+      const copied = document.execCommand('copy'); ta.remove();
+      toast(copied ? '已複製' : '無法自動複製，請手動選取');
+    } catch { toast('無法自動複製，請手動選取'); }
+  };
+  navigator.clipboard?.writeText ? navigator.clipboard.writeText(text).then(ok, fb) : fb();
+}
+
+const CRC_T = Array.from({ length: 256 }, (_, n) => {
+  let c = n;
+  for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+  return c >>> 0;
+});
+const crc32 = u8 => {
+  let c = 0xFFFFFFFF;
+  for (const b of u8) c = CRC_T[(c ^ b) & 255] ^ (c >>> 8);
+  return (c ^ 0xFFFFFFFF) >>> 0;
+};
+
+function makeZip(files) {
+  const enc = new TextEncoder(), parts = [], central = [];
+  let offset = 0;
+  for (const f of files) {
+    const name = enc.encode(f.name), crc = crc32(f.data);
+    const lh = new DataView(new ArrayBuffer(30)), ch = new DataView(new ArrayBuffer(46));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(12, 33, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, f.data.length, true); lh.setUint32(22, f.data.length, true); lh.setUint16(26, name.length, true);
+    parts.push(new Uint8Array(lh.buffer), name, f.data);
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(14, 33, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, f.data.length, true); ch.setUint32(24, f.data.length, true); ch.setUint16(28, name.length, true); ch.setUint32(42, offset, true);
+    central.push(new Uint8Array(ch.buffer), name);
+    offset += 30 + name.length + f.data.length;
+  }
+  const csize = central.reduce((a, p) => a + p.length, 0), end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+  end.setUint32(12, csize, true); end.setUint32(16, offset, true);
+  return new Blob([...parts, ...central, new Uint8Array(end.buffer)], { type: 'application/zip' });
+}
+
+const safeName = s => String(s).replace(/[\\\/:*?"<>|\u0000-\u001f]/g, '_').trim() || 'untitled';
+function download(name, data) {
+  const b = data instanceof Blob ? data : new Blob([data], { type: 'text/plain;charset=utf-8' });
+  const u = URL.createObjectURL(b), a = h('a', { href: u, download: name });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 1000);
+}
+
+function toMarkdown(e) {
+  let fence = '```'; while (e.code.includes(fence)) fence += '`';
+  const fl = (e.lang && e.lang !== 'plaintext') ? (e.lang === 'xml' ? 'html' : e.lang) : '';
+  const ds = srcList(e.source).filter(d => !d.bad);
+  const L = [
+    `# ${e.title}`, '',
+    `- 檔案：${e.filename || '—'}${e.lang ? `（${LABEL[e.lang]}）` : ''}`,
+    `- 狀態：${STATUS[e.status]}`
+  ];
+  if (ds.length) L.push(`- 原題：${ds.map(d => `${srcLabel(d)} <${d.href}>`).join('、')}`);
+  if (e.tags.length) L.push(`- 標籤：${e.tags.join('、')}`);
+  L.push('', '## 問題', '', e.issues.trim() || '（尚無）', '', '## 心得', '', e.notes.trim() || '（尚無）', '', '## 程式碼', '', fence + fl, e.code.replace(/\n$/, ''), fence, '');
+  return L.join('\n');
+}
+
+const exportMd = e => download(`${safeName(e.title || 'notes').slice(0, 80)}.md`, toMarkdown(e));
+const batchMd = () => { const l = visible(); l.length ? download('程式碼檢視簿.md', l.map(toMarkdown).join('\n---\n\n')) : toast('目前清單沒有可匯出的檔案'); };
+const backup = () => download('code-notebook-backup.json', JSON.stringify({ version: 2, entries: S.entries }, null, 2));
+
+function batchCode() {
+  const list = visible();
+  if (!list.length) return toast('目前清單沒有可匯出的檔案');
+  const enc = new TextEncoder(), used = new Set();
+  download('程式碼.zip', makeZip(list.map(e => {
+    const d = srcInfo(e.source), ext = extOf(e.filename) || EXT_OF[e.lang] || 'txt';
+    let path = (d?.known && d.pid)
+      ? `${safeName(d.name.toLowerCase().replace(/\s+/g, '-'))}/${safeName(d.pid)}.${ext}`
+      : safeName(e.filename || e.title) + (/\.[A-Za-z0-9]+$/.test(e.filename || e.title) ? '' : `.${ext}`);
+    const [, base, x] = path.match(/^(.*?)(\.[A-Za-z0-9]+)$/);
+    let cand = path, n = 2;
+    while (used.has(cand.toLowerCase())) cand = `${base} (${n++})${x}`;
+    used.add(cand.toLowerCase());
+    return { name: cand, data: enc.encode(e.code) };
+  })));
+}
+
+// ---------- GitHub 登入與同步 ----------
+function ghSet(state, msg = '') {
+  if (S.sync.state === state && S.sync.msg === msg) return;
+  S.sync = { state, msg }; renderFoot();
+}
+
+async function ghApi(path, opts = {}) {
+  const headers = { Accept: 'application/vnd.github+json', ...opts.headers };
+  if (S.token) headers.Authorization = `Bearer ${S.token}`;
+  const res = await fetch(`https://api.github.com${path}`, {
+    method: opts.method || 'GET', headers, cache: 'no-store',
+    body: opts.body ? JSON.stringify(opts.body) : undefined
+  });
+  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+  return res.status === 204 ? null : res.json();
+}
+
+function vaultFiles() {
+  const rows = S.entries.filter(e => e.code?.trim()).sort((a, b) =>
+    ((a.notes || a.issues) ? 0 : 1) - ((b.notes || b.issues) ? 0 : 1) ||
+    ((a.status === 'done' ? 0 : 1) - (b.status === 'done' ? 0 : 1)) ||
+    (a.created - b.created) || (a.id < b.id ? -1 : 1)
+  );
+  const files = {}, used = {}, order = [], index = [];
+  for (const e of rows) {
+    const info = srcInfo(e.source), ext = extOf(e.filename) || EXT_OF[e.lang] || 'txt';
+    let path = (info?.known && info.pid)
+      ? `${safeName(info.name.toLowerCase().replace(/\s+/g, '-'))}/${safeName(info.pid)}.${ext}`
+      : `unsorted/${safeName(e.filename || e.title)}${/\.[A-Za-z0-9]+$/.test(e.filename || e.title) ? '' : '.' + ext}`;
+    const code = e.code.replace(/\r\n?/g, '\n'), lc = path.toLowerCase();
+    if (used[lc] && files[used[lc]] === code) continue;
+    const [, base, x] = path.match(/^(.*?)(\.[A-Za-z0-9]+)$/);
+    let cand = path, n = 2;
+    while (used[cand.toLowerCase()]) cand = `${base} (${n++})${x}`;
+    used[cand.toLowerCase()] = cand; files[cand] = code; order.push(cand);
+    index.push({ title: e.title, info, all: srcList(e.source).filter(d => !d.bad), status: e.status, path: cand, notes: e.notes.trim(), issues: e.issues.trim() });
+  }
+  const esc = t => String(t).replace(/\|/g, '\\|');
+  const enc = p => p.split('/').map(x => encodeURIComponent(x).replace(/[()!'*]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase())).join('/');
+  const L = ['# Code Vault', '', `解題程式碼與題目索引，內容由「程式碼檢視簿」整理。線上檢視：[GitHub Pages](https://${GH.owner}.github.io/${GH.repo}/)`, '', '| 題目 | 評測站與題號 | 狀態 | 檔案 |', '|---|---|---|---|'];
+  index.sort((a, b) => (!a.info !== !b.info ? (a.info ? -1 : 1) : (a.info?.name || '').localeCompare(b.info?.name || '') || (a.info?.pid || '').localeCompare(b.info?.pid || '') || a.title.localeCompare(b.title)))
+    .forEach(r => {
+      // 評測站與題號寫在一起（如 TCIRC a002）；多個來源各佔一行，並連到原題
+      const judges = r.all.map(d => `[${esc(srcLabel(d))}](${d.href})`).join('<br>') || '—';
+      L.push(`| ${esc(r.title)} | ${judges} | ${r.status === 'done' ? '已完成' : '未完成'} | [${esc(r.path)}](${enc(r.path)}) |`);
+    });
+  const extra = index.filter(r => r.notes || r.issues);
+  if (extra.length) {
+    L.push('', '## 問題與心得', '');
+    extra.forEach(r => { L.push(`### ${r.title}`); if (r.issues) L.push('', '**問題**', '', r.issues); if (r.notes) L.push('', '**心得**', '', r.notes); L.push(''); });
+  }
+  files['README.md'] = L.join('\n').replace(/\s+$/, '') + '\n'; order.push('README.md');
+  files[GH.dataPath] = JSON.stringify({ version: 2, entries: S.entries }, null, 2); order.push(GH.dataPath);
+  return order.map(path => ({ path, content: files[path] }));
+}
+
+function ghSoon(ms = 3000) {
+  if (!S.canEdit || !S.ready || !S.token) return;
+  clearTimeout(ghTimer);
+  if (!ghBusy) ghSet('wait', '等待同步…');
+  ghTimer = setTimeout(ghSync, ms);
+}
+
+async function ghSync() {
+  if (!S.canEdit || !S.ready || !S.token) return;
+  if (ghBusy) { ghDirty = true; return; }
+  ghBusy = true; ghDirty = false; ghSet('busy', '同步中…');
+  const base = `/repos/${GH.owner}/${GH.repo}`;
+  try {
+    const files = vaultFiles(), keep = new Set(files.map(f => f.path));
+    const ref = await ghApi(`${base}/git/ref/heads/${GH.branch}`), headSha = ref.object.sha;
+    const commit = await ghApi(`${base}/git/commits/${headSha}`);
+    const oldTree = await ghApi(`${base}/git/trees/${commit.tree.sha}?recursive=1`);
+    const tree = files.map(f => ({ path: f.path, mode: '100644', type: 'blob', content: f.content }));
+    for (const item of oldTree.tree || []) {
+      if (item.type === 'blob' && !keep.has(item.path) && item.path[0] !== '.' && !/^(LICENSE|index\.html)$/i.test(item.path)) {
+        tree.push({ path: item.path, mode: item.mode, type: 'blob', sha: null });
+      }
+    }
+    const newTree = await ghApi(`${base}/git/trees`, { method: 'POST', body: { base_tree: commit.tree.sha, tree } });
+    if (newTree.sha !== commit.tree.sha) {
+      const nc = await ghApi(`${base}/git/commits`, { method: 'POST', body: { message: '同步程式碼檢視簿', tree: newTree.sha, parents: [headSha] } });
+      await ghApi(`${base}/git/refs/heads/${GH.branch}`, { method: 'PATCH', body: { sha: nc.sha } });
+    }
+    ghSet('ok', '已同步到 GitHub'); setSaved('已同步');
+  } catch (er) {
+    ghSet('err', (er?.status === 401 || er?.status === 403) ? 'Token 權限不足或已過期' : er?.status === 404 ? `找不到 ${GH.owner}/${GH.repo}` : '同步失敗');
+  } finally {
+    ghBusy = false;
+    if (ghDirty) ghSoon(2000);
+  }
+}
+
+async function verifyToken(tok) {
+  const prev = S.token; S.token = tok;
+  try {
+    const u = await ghApi('/user');
+    S.user = u.login;
+    S.canEdit = u.login.toLowerCase() === GH.owner.toLowerCase();
+    try { localStorage.setItem(TOKEN_KEY, tok); } catch {}
+    return true;
+  } catch { S.token = prev; return false; }
+}
+
+function ghLogout() {
+  clearTimeout(ghTimer);
+  Object.assign(S, { token: '', user: null, canEdit: false, editCode: false });
+  try { localStorage.removeItem(TOKEN_KEY); } catch {}
+  ghSet('off'); $('actions').hidden = true;
+  renderList(); renderDetail(); renderFoot();
+  toast('已登出 GitHub');
+}
+
+async function loadVault() {
+  S.note = '';
+  try {
+    const res = S.token
+      ? await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.dataPath}?ref=${GH.branch}`, {
+          headers: { Authorization: `Bearer ${S.token}`, Accept: 'application/vnd.github.raw+json' }, cache: 'no-store'
+        })
+      : await fetch(`https://raw.githubusercontent.com/${GH.owner}/${GH.repo}/${GH.branch}/${GH.dataPath}?t=${Date.now()}`);
+    if (!res.ok && res.status !== 404) throw new Error(`HTTP ${res.status}`);
+    const data = res.status === 404 ? { entries: [] } : await res.json();
+    const arr = Array.isArray(data) ? data : (data?.entries || []);
+    S.entries = arr.filter(x => typeof x?.code === 'string').map(normalize);
+    sortEntries();
+  } catch { S.note = `無法讀取 GitHub 資料（${GH.owner}/${GH.repo}）。`; }
+  S.ready = true;
+  $('actions').hidden = !S.canEdit;
+  if (S.canEdit) ghSet('idle', '已連線，編輯後將自動同步');
+  if (!S.sel && window.matchMedia('(min-width:821px)').matches) S.sel = S.entries[0]?.id || null;
+  renderFoot(); renderList(); renderDetail();
+}
+
+// ---------- 事件綁定與啟動 ----------
+$('btnUpload').onclick = () => $('fileIn').click();
+$('fileIn').onchange = ev => { if (ev.target.files?.length) addFiles(ev.target.files); ev.target.value = ''; };
+$('q').oninput = () => { S.q = $('q').value.trim().toLowerCase(); renderList(); };
+
+(() => {
+  const sel = $('sort');
+  Object.entries(SORTS).forEach(([k, [label]]) => sel.append(h('option', { value: k, text: label })));
+  try { const sv = localStorage.getItem(SORT_KEY); if (sv && SORTS[sv]) S.sort = sv; } catch {}
+  sel.value = S.sort;
+  sel.onchange = () => { S.sort = sel.value; try { localStorage.setItem(SORT_KEY, S.sort); } catch {} renderList(); };
+})();
+
+$('btnPaste').onclick = () => { $('paste').hidden = false; $('pCode').focus(); };
+$('pCancel').onclick = () => $('paste').hidden = true;
+$('paste').onclick = ev => { if (ev.target === $('paste')) $('paste').hidden = true; };
+$('ghCancel').onclick = () => $('ghModal').hidden = true;
+$('ghModal').onclick = ev => { if (ev.target === $('ghModal')) $('ghModal').hidden = true; };
+document.onkeydown = ev => { if (ev.key === 'Escape') { $('paste').hidden = true; $('ghModal').hidden = true; } };
+
+$('pForm').onsubmit = ev => {
+  ev.preventDefault();
+  if (!S.canEdit || !S.ready) return;
+  const code = $('pCode').value, name = $('pName').value.trim();
+  if (!code.trim()) return;
+  if (new Blob([code]).size > MAX_BYTES) return toast('內容超過 200 KB');
+  const e = addEntry(name, code, {
+    status: $('pStatus').value,
+    source: $('pSource').value.trim(),
+    tags: $('pTags').value.split(/[,，、]/).map(t => t.trim()).filter(Boolean),
+    issues: $('pIssues').value,
+    notes: $('pNotes').value
+  });
+  $('pForm').reset(); $('paste').hidden = true; select(e.id);
+};
+
+$('ghForm').onsubmit = async ev => {
+  ev.preventDefault();
+  const tok = $('ghTokenIn').value.trim(), btn = $('ghSubmit');
+  if (!tok) return;
+  btn.disabled = true; btn.textContent = '驗證中…';
+  const ok = await verifyToken(tok);
+  btn.disabled = false; btn.textContent = '驗證並登入';
+  if (!ok) return toast('GitHub Token 無效或網路錯誤');
+  $('ghTokenIn').value = ''; $('ghModal').hidden = true;
+  toast(`已登入為 ${S.user}${S.canEdit ? '（可編輯）' : '（僅供檢視）'}`);
+  loadVault();
+};
+
+$('impIn').onchange = async ev => {
+  const f = ev.target.files[0]; ev.target.value = '';
+  if (!f || !S.canEdit) return;
+  try {
+    const j = JSON.parse(await f.text()), arr = Array.isArray(j) ? j : j.entries;
+    if (!Array.isArray(arr)) throw 0;
+    let n = 0;
+    for (const raw of arr) {
+      if (typeof raw?.code !== 'string') continue;
+      const e = normalize(raw);
+      if (!/^[A-Za-z0-9_-]+$/.test(e.id)) e.id = uid('e');
+      const k = S.entries.findIndex(x => x.id === e.id);
+      k >= 0 ? (S.entries[k] = e) : S.entries.push(e);
+      persist(e, { touch: false }); n++;
+    }
+    sortEntries(); renderList(); renderDetail(); toast(`已匯入 ${n} 筆紀錄`);
+  } catch { toast('無法讀取這個備份檔'); }
+};
+
+let dragN = 0;
+const hasFiles = ev => ev.dataTransfer && Array.from(ev.dataTransfer.types || []).includes('Files');
+window.ondragenter = ev => { if (hasFiles(ev)) { ev.preventDefault(); if (S.canEdit) { dragN++; $('drop').hidden = false; } } };
+window.ondragover = ev => { if (hasFiles(ev)) ev.preventDefault(); };
+window.ondragleave = ev => { if (hasFiles(ev)) { dragN = Math.max(0, dragN - 1); if (!dragN) $('drop').hidden = true; } };
+window.ondrop = ev => { if (hasFiles(ev)) { ev.preventDefault(); dragN = 0; $('drop').hidden = true; if (S.canEdit) addFiles(ev.dataTransfer.files); } };
+
+(async () => {
+  renderSeg(); renderFoot(); renderList(); renderDetail();
+  let tok = ''; try { tok = localStorage.getItem(TOKEN_KEY) || ''; } catch {}
+  if (tok && !(await verifyToken(tok))) try { localStorage.removeItem(TOKEN_KEY); } catch {}
+  await loadVault();
+})();
+})();
+</script>
+</body>
+</html>
