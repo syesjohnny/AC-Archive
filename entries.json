@@ -11,7 +11,7 @@
       "solutions": [
         {
           "solutionName": "python",
-          "lang": "cpp",
+          "lang": "python",
           "code": "print(\"hello,\",input())"
         }
       ],
@@ -22,7 +22,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=p913",
       "notes": "",
       "created": 1797694053062,
-      "updated": 1797772925550
+      "updated": 1797772933708
     },
     {
       "id": "emxukjj7yo5e1",
