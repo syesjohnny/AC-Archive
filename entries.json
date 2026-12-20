@@ -9,14 +9,14 @@
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    cin>>a>>b;\n    long long c=a;\n    while(a<=b){\n        cout<<a<<'\\n';\n        a*=c;\n    }\n}",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": true,
+      "review": false,
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=p913",
       "notes": "",
       "created": 1797694053062,
-      "updated": 1797754771786
+      "updated": 1797754803211
     },
     {
       "id": "emxukjj7yo5e1",
@@ -26,14 +26,14 @@
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);cin.tie(0);\n    long long a1,b1,c1,a2,b2,c2,n;\n    cin>>a1>>b1>>c1>>a2>>b2>>c2>>n;\n    long long mx=-6767;\n    for(long long i=0;i<=n;i++){\n        long long j=n-i;\n        long long y1=a1*i*i+b1*i+c1;\n        long long y2=a2*j*j+b2*j+c2;\n        mx=max(mx,y1+y2);\n    }\n    cout<<mx<<'\\n';\n}",
       "solutionName": "原始解法",
       "solutions": [],
-      "review": true,
+      "review": false,
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=f312",
       "notes": "",
       "created": 1797693916174,
-      "updated": 1797754771786
+      "updated": 1797754803211
     },
     {
       "id": "emxukhrl2e30d",
