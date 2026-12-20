@@ -792,7 +792,13 @@
       "lang": "cpp",
       "code": "#include <iostream>\nusing namespace std;\nstring a;\nint main() {\n\tcin>>a;\n\tcout << \"hello, \" << a;\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "print(\"hello,\",input())"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -800,7 +806,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a001",
       "notes": "",
       "created": 1797686636196,
-      "updated": 1797686949359
+      "updated": 1797776011893
     },
     {
       "id": "emxufy47h3opc",

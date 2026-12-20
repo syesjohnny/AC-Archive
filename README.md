@@ -68,6 +68,7 @@
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9ib5ub) | [TCIRC d002](https://judge.tcirc.tw/problem/d002) | 已完成 | 原始解法 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg9bf7oa) | [TCIRC d026](https://judge.tcirc.tw/problem/d026) | 已完成 | 原始解法 | [tcirc/d026.cpp](tcirc/d026.cpp) |
 | [哈囉.cpp](https://syesjohnny.github.io/Code-Vault/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | 原始解法 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
+| [哈囉.cpp](https://syesjohnny.github.io/Code-Vault/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | python | [zerojudge/a001 (2).py](zerojudge/a001%20%282%29.py) |
 | [簡易加法.cpp](https://syesjohnny.github.io/Code-Vault/#emxug8tjw2rob) | [ZeroJudge a002](https://zerojudge.tw/ShowProblem?problemid=a002) | 已完成 | 原始解法 | [zerojudge/a002.cpp](zerojudge/a002.cpp) |
 | [兩光法師占卜術.cpp](https://syesjohnny.github.io/Code-Vault/#emxuga7563dlm) | [ZeroJudge a003](https://zerojudge.tw/ShowProblem?problemid=a003) | 已完成 | 原始解法 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
 | [文文的求婚.cpp](https://syesjohnny.github.io/Code-Vault/#emxugazz4uy9c) | [ZeroJudge a004](https://zerojudge.tw/ShowProblem?problemid=a004) | 已完成 | 原始解法 | [zerojudge/a004.cpp](zerojudge/a004.cpp) |
