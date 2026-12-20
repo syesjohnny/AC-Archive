@@ -115,7 +115,6 @@
 | [1. 人力分配.cpp](https://syesjohnny.github.io/Code-Vault/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/Code-Vault/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/Code-Vault/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
-| [冪 (Power).cpp](https://syesjohnny.github.io/Code-Vault/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | python | [zerojudge/p913 (2).py](zerojudge/p913%20%282%29.py) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/Code-Vault/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成 | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/Code-Vault/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成 | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/Code-Vault/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
