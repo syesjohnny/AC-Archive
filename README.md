@@ -1,6 +1,6 @@
 # Code Vault
 
-解題程式碼與題目索引，內容由「程式碼檢視簿」整理。
+解題程式碼與題目索引，內容由「程式碼檢視簿」整理。線上檢視：[GitHub Pages](https://syesjohnny.github.io/Code-Vault/)
 
 | 題目 | 評測站 | 題號 | 狀態 | 檔案 |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://judge.tcirc.tw/problem/d002) | TCIRC | d002 | 已完成 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://judge.tcirc.tw/problem/d026) | TCIRC | d026 | 已完成 | [tcirc/d026.cpp](tcirc/d026.cpp) |
 | [哈囉.cpp](https://zerojudge.tw/ShowProblem?problemid=a001) | ZeroJudge | a001 | 已完成 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
-| [簡易加法.cpp](https://zerojudge.tw/ShowProblem?problemid=a002) | ZeroJudge | a002 | 已完成 | [zerojudge/a002. 簡易加法](zerojudge/a002.%20%E7%B0%A1%E6%98%93%E5%8A%A0%E6%B3%95) |
+| [簡易加法.cpp](https://zerojudge.tw/ShowProblem?problemid=a002) | ZeroJudge | a002 | 已完成 | [zerojudge/a002.cpp](zerojudge/a002.cpp) |
 | [兩光法師占卜術.cpp](https://zerojudge.tw/ShowProblem?problemid=a003) | ZeroJudge | a003 | 已完成 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
 | [文文的求婚.cpp](https://zerojudge.tw/ShowProblem?problemid=a004) | ZeroJudge | a004 | 已完成 | [zerojudge/a004.cpp](zerojudge/a004.cpp) |
 | [Eva 的回家作業.cpp](https://zerojudge.tw/ShowProblem?problemid=a005) | ZeroJudge | a005 | 已完成 | [zerojudge/a005.cpp](zerojudge/a005.cpp) |
@@ -120,144 +120,12 @@
 
 ## 問題與心得
 
-### 0 與 1.cpp
-
-**心得**
-
-可以將 bool 和 int 運算 true=1 false=0
-
-### 最大子陣列總和.cpp
-
-**心得**
-
-第一次學 DP
-
-### 10041 - Vito's family.cpp
-
-**心得**
-
-很直覺的直接求和對於中位數的距離
-
-### BASIC 的 SGN 函數.cpp
-
-**心得**
-
-國小寫 scratch 常遇到過
-
-### Johnny B. Goode.cpp
-
-**問題**
-
-原資測沒過 因為有些人名有空格
-
-**心得**
-
-getline 可取得整行 不像直接cin會用空格分開
-
-### 三人行必有我師.cpp
-
-**心得**
-
-max裡要套大括號
-
-### 山六九之旅.cpp
-
-**心得**
-
-無使用if else
-
-### 伏林的三角地.cpp
-
-**問題**
-
-原來資測一直過不了，套個ll就行了
-原本直接用了海龍公式，不過題目要的是平方，所以根本不用跟號防止浮點誤差
-
-**心得**
-
-套long long可防止運算過程溢位
-
-### 串串的強迫症.cpp
-
-**心得**
-
-經典跳脫字元
-
-### 我也愛偶數 (swap 版).cpp
-
-**心得**
-
-很直白的 就a比b大swap一次
-
-### 我也愛偶數.cpp
-
-**心得**
-
-等差級數
-
-### 例題 P-3-2. 括弧配對.cpp
-
-**心得**
-
-花了點時間思考，不過其實很簡單，就是run過一次，沒用完就是非法配對
-
-### 例題 P-1-1. 合成函數(1).cpp
-
-**心得**
-
-stoi 等價 python int()
-
-### 班際籃球賽.cpp
-
-**心得**
-
-經典單淘汰制 n-1 秒殺
-
-### 棄保效應.cpp
-
-**問題**
-
-理解題目花了點時間
-
-**心得**
-
-運用 pair 快速解題
-
-### 電腦教室.cpp
-
-**問題**
-
-錯誤使用max_element，嘗試輸出指標而編譯錯誤
-
-**心得**
-
-1. 等價 python 中的 max()
-2. max_element 前要加*取值
-
 ### 電話客服中心.cpp
 
 **心得**
 
 1. 大量初始化資料分行寫比較不會亂掉😩
 2. 文字可以藉由+-用 ascii 得到 int
-
-### 誰比較長 (一).cpp
-
-**心得**
-
-python 的 len(a) 在 cpp 中用 a.size() 替代
-
-### 糟糕，我發燒了！.cpp
-
-**問題**
-
-原來用float過不了，但是改了double就過了
-原因是在double比float大了多了32個位元 如int跟long long差異一樣
-
-**心得**
-
-1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
-2. c++使用double更精準
 
 ### 提款卡密碼.cpp
 
@@ -271,11 +139,131 @@ to_string 等價 python str()
 
 ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
 
+### Johnny B. Goode.cpp
+
+**問題**
+
+原資測沒過 因為有些人名有空格
+
+**心得**
+
+getline 可取得整行 不像直接cin會用空格分開
+
+### 糟糕，我發燒了！.cpp
+
+**問題**
+
+原來用float過不了，但是改了double就過了
+原因是在double比float大了多了32個位元 如int跟long long差異一樣
+
+**心得**
+
+1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
+2. c++使用double更精準
+
+### BASIC 的 SGN 函數.cpp
+
+**心得**
+
+國小寫 scratch 常遇到過
+
+### 0 與 1.cpp
+
+**心得**
+
+可以將 bool 和 int 運算 true=1 false=0
+
+### 三人行必有我師.cpp
+
+**心得**
+
+max裡要套大括號
+
+### 電腦教室.cpp
+
+**問題**
+
+錯誤使用max_element，嘗試輸出指標而編譯錯誤
+
+**心得**
+
+1. 等價 python 中的 max()
+2. max_element 前要加*取值
+
+### 山六九之旅.cpp
+
+**心得**
+
+無使用if else
+
+### 班際籃球賽.cpp
+
+**心得**
+
+經典單淘汰制 n-1 秒殺
+
+### 伏林的三角地.cpp
+
+**問題**
+
+原來資測一直過不了，套個ll就行了
+原本直接用了海龍公式，不過題目要的是平方，所以根本不用跟號防止浮點誤差
+
+**心得**
+
+套long long可防止運算過程溢位
+
+### 我也愛偶數.cpp
+
+**心得**
+
+等差級數
+
+### 我也愛偶數 (swap 版).cpp
+
+**心得**
+
+很直白的 就a比b大swap一次
+
+### 棄保效應.cpp
+
+**問題**
+
+理解題目花了點時間
+
+**心得**
+
+運用 pair 快速解題
+
+### 誰比較長 (一).cpp
+
+**心得**
+
+python 的 len(a) 在 cpp 中用 a.size() 替代
+
+### 串串的強迫症.cpp
+
+**心得**
+
+經典跳脫字元
+
 ### 可樂成癮患者.cpp
 
 **心得**
 
 有點小複雜，用紙筆先演算一次比較不會錯
+
+### 例題 P-1-1. 合成函數(1).cpp
+
+**心得**
+
+stoi 等價 python int()
+
+### 例題 P-3-2. 括弧配對.cpp
+
+**心得**
+
+花了點時間思考，不過其實很簡單，就是run過一次，沒用完就是非法配對
 
 ### Eva 的回家作業.cpp
 
@@ -307,11 +295,23 @@ ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面
 
 do while可以保證跑一次
 
+### 10041 - Vito's family.cpp
+
+**心得**
+
+很直覺的直接求和對於中位數的距離
+
 ### 十二生肖 (延伸)
 
 **心得**
 
 套一個+12取負數餘
+
+### 小明的次方和(簡單版).cpp
+
+**心得**
+
+python 這裡寫起來方便多了
 
 ### 找最大值、最小值與其出現的位置.cpp
 
@@ -319,8 +319,8 @@ do while可以保證跑一次
 
 LLONG_MIN LLONG_MAX 快速調取正負上限
 
-### 小明的次方和(簡單版).cpp
+### 最大子陣列總和.cpp
 
 **心得**
 
-python 這裡寫起來方便多了
+第一次學 DP
