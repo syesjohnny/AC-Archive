@@ -2,6 +2,27 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxx9n84qtboe",
+      "title": "femboy.cpp",
+      "filename": "femboy.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std; \nint main(){\n    ios::sync_with_stdio(false);\n    cin.tie(0);\n    \n    int n,d;\n\tint t[501],w[501],a[501],b[501];\n\tint dp[501];\n\tbool ran[501];\n\t\n    cin>>n>>d;\n    for(int i=1;i<=n;i++)\n        cin>>t[i]>>w[i]>>a[i]>>b[i];\n        \n    int ans=0;\n    for(int s=1;s<=n;s++){\n        fill(dp,dp+d+1,0);\n        fill(ran,ran+n+1,false);\n        int u=s,budget=d;\n        while(budget>0&&!ran[u]){\n            ran[u]=true;\n            for(int j=budget;j>=a[u];j--)\n                dp[j]=max(dp[j],dp[j-a[u]]+b[u]);\n            ans=max(ans,dp[budget]);\n            budget-=w[u];\n            u=t[u];\n        }\n    }\n    cout<<ans;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [
+        "dp",
+        "圖論",
+        "枚舉"
+      ],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797857011178,
+      "updated": 1797857011178
+    },
+    {
       "id": "emxukmgue856o",
       "title": "冪 (Power).cpp",
       "filename": "冪 (Power).cpp",
