@@ -218,7 +218,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string s;\n    while(cin>>s){\n        int m=0;\n        for(char c:s)m=(m+c-'0')%3;\n        cout<<(m==0?\"yes\\n\":\"no\\n\");\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "import sys\nsys.set_int_max_str_digits(0)\n\nwhile(1):\n    try:\n        if int(input())%3==0:print(\"yes\")\n        else:print(\"no\")\n    except EOFError:break"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -226,7 +232,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=d124",
       "notes": "",
       "created": 1797690269677,
-      "updated": 1797690269677
+      "updated": 1797921915730
     },
     {
       "id": "emxui9cjila25",
