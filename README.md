@@ -406,6 +406,13 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 用set不重複特性
 
+### 街燈管理員.cpp
+
+**心得**
+
+找規律
+注意
+
 ### 小明的次方和(簡單版).cpp
 
 **心得**
