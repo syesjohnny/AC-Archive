@@ -145,6 +145,7 @@
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | 原始解法 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | python | [zerojudge/a799 (2).py](zerojudge/a799%20%282%29.py) |
+| [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 未完成 | 原始解法 | [zerojudge/b558.cpp](zerojudge/b558.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | 原始解法 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | python | [zerojudge/b964 (2).py](zerojudge/b964%20%282%29.py) |
 | [00514 - Rails.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8kg5br) | [ZeroJudge c123](https://zerojudge.tw/ShowProblem?problemid=c123) | 已完成 | 原始解法 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
@@ -172,7 +173,6 @@
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | python | [zerojudge/q082 (2).py](zerojudge/q082%20%282%29.py) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
-| [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | — | 未完成 | 原始解法 | [unsorted/求數列第 n 項.cpp](unsorted/%E6%B1%82%E6%95%B8%E5%88%97%E7%AC%AC%20n%20%E9%A0%85.cpp) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 
