@@ -1,6 +1,6 @@
 n=int(input())
 a=[]
-for i in ra
+for i in range(n):
     a+=mapint(input())
 x=y=z=0
 for t in a:
