@@ -592,7 +592,7 @@
         {
           "solutionName": "python",
           "lang": "python",
-          "code": "n=int(input())\na=[]\nfor i in range(n):\n    a+=mapint(input())\nx=y=z=0\nfor t in a:\n    if t%3==0:\n        x+=1\n    elif t%3==1:\n        y+=1\n    else:\n        z+=1\n\nprint(x,y,z)"
+          "code": "n=int(input())\na=[]\nfor i in range(n):\n    a+=int(input())\nx=y=z=0\nfor t in a:\n    if t%3==0:\n        x+=1\n    elif t%3==1:\n        y+=1\n    else:\n        z+=1\n\nprint(x,y,z)"
         }
       ],
       "review": false,
@@ -602,7 +602,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a058",
       "notes": "",
       "created": 1797688689001,
-      "updated": 1797935374554
+      "updated": 1797935400235
     },
     {
       "id": "emxuhc4f0bwdc",

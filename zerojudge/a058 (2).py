@@ -1,7 +1,7 @@
 n=int(input())
 a=[]
 for i in range(n):
-    a+=mapint(input())
+    a+=int(input())
 x=y=z=0
 for t in a:
     if t%3==0:
