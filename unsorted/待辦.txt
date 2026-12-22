@@ -2,4 +2,4 @@
 2.latex
 3.auto upload api
 4.調整左側大小
-5.
+5.floating 
