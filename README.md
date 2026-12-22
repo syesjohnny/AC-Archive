@@ -133,6 +133,7 @@
 | [明明愛數數.cpp](https://syesjohnny.github.io/AC-Archive/#emxui0lw3zi15) | [ZeroJudge a215](https://zerojudge.tw/ShowProblem?problemid=a215) | 已完成 | 原始解法 | [zerojudge/a215.cpp](zerojudge/a215.cpp) |
 | [明明愛數數.cpp](https://syesjohnny.github.io/AC-Archive/#emxui0lw3zi15) | [ZeroJudge a215](https://zerojudge.tw/ShowProblem?problemid=a215) | 已完成 | python | [zerojudge/a215 (2).py](zerojudge/a215%20%282%29.py) |
 | [數數愛明明.cpp](https://syesjohnny.github.io/AC-Archive/#emxui1jmq4m3z) | [ZeroJudge a216](https://zerojudge.tw/ShowProblem?problemid=a216) | 已完成 | 原始解法 | [zerojudge/a216.cpp](zerojudge/a216.cpp) |
+| [數數愛明明.cpp](https://syesjohnny.github.io/AC-Archive/#emxui1jmq4m3z) | [ZeroJudge a216](https://zerojudge.tw/ShowProblem?problemid=a216) | 已完成 | python | [zerojudge/a216 (2).py](zerojudge/a216%20%282%29.py) |
 | [明明愛明明](https://syesjohnny.github.io/AC-Archive/#emxui26oaryd4) | [ZeroJudge a224](https://zerojudge.tw/ShowProblem?problemid=a224) | 未完成 | 原始解法 | [zerojudge/a224.txt](zerojudge/a224.txt) |
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | 原始解法 | [zerojudge/a244.cpp](zerojudge/a244.cpp) |
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
