@@ -592,7 +592,13 @@
       "lang": "cpp",
       "code": "#include <iostream>\n#include <string>\n\nusing namespace std;\nstring a,b;\nint main() {\n\tcin>>a;\n\tfor(int i=a.length()-1;i>=0;i--){\n\t\tb+=a[i];\n\t}\n\n\tif(a==b){\n\t\tcout<<\"yes\";\n\t}else{\n\t\tcout<<\"no\";\n\t}\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=input()\ns=1\nfor i in range(int(len(a)/2)):\n   if a[i]!=a[len(a)-i-1] and s==1:\n       s=0\nif s==1:\n    print(\"yes\")\nelse:\n    print(\"no\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -600,7 +606,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a022",
       "notes": "",
       "created": 1797687778884,
-      "updated": 1797687778884
+      "updated": 1797921424706
     },
     {
       "id": "emxugvdpyxpvm",
