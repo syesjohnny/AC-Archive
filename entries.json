@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxykpwg2m8dg",
+      "title": "求數列第 n 項.cpp",
+      "filename": "求數列第 n 項.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std; \nint main(){\n\tios_base::sync_with_stdio(0);\n\tcin.tie(0);\n\tlong long a;\n\twhile(cin>>a){\n\t\tcout<<a*a/2-a/2+1<<\"\\n\";\n\t}\n} \n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797936077954,
+      "updated": 1797936077954
+    },
+    {
       "id": "emxx9n84qtboe",
       "title": "unnamed1.cpp",
       "filename": "femboy.cpp",
