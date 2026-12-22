@@ -1884,7 +1884,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    if(a%2==0){\n    \tcout<<\"Even\"; \n\t}else{\n\t\tcout<<\"Odd\";\n\t}\n}\n",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "if int(input())%2==0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -1892,7 +1898,7 @@
       "source": "https://judge.tcirc.tw/problem/a020,https://zerojudge.tw/ShowProblem?problemid=d064",
       "notes": "",
       "created": 1797681968381,
-      "updated": 1797690202038
+      "updated": 1797921866386
     },
     {
       "id": "emxudfg8s63ts",

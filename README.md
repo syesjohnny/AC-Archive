@@ -43,6 +43,7 @@
 | [0 與 1.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | python | [tcirc/a019 (2).py](tcirc/a019%20%282%29.py) |
 | [0 與 1.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg89sc7u) | [TCIRC a019](https://judge.tcirc.tw/problem/a019)<br>[ZeroJudge d063](https://zerojudge.tw/ShowProblem?problemid=d063) | 已完成 | python 解2 | [tcirc/a019 (3).py](tcirc/a019%20%283%29.py) |
 | [ㄑㄧˊ 數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8t8fnx) | [TCIRC a020](https://judge.tcirc.tw/problem/a020)<br>[ZeroJudge d064](https://zerojudge.tw/ShowProblem?problemid=d064) | 已完成 | 原始解法 | [tcirc/a020.cpp](tcirc/a020.cpp) |
+| [ㄑㄧˊ 數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8t8fnx) | [TCIRC a020](https://judge.tcirc.tw/problem/a020)<br>[ZeroJudge d064](https://zerojudge.tw/ShowProblem?problemid=d064) | 已完成 | python | [tcirc/a020 (2).py](tcirc/a020%20%282%29.py) |
 | [三人行必有我師.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8uzxgc) | [TCIRC a021](https://judge.tcirc.tw/problem/a021) | 已完成 | 原始解法 | [tcirc/a021.cpp](tcirc/a021.cpp) |
 | [上學去吧！.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8u2589) | [TCIRC a022](https://judge.tcirc.tw/problem/a022) | 已完成 | 原始解法 | [tcirc/a022.cpp](tcirc/a022.cpp) |
 | [文文的求婚--續集 (1 行版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg91y2r4) | [TCIRC a023](https://judge.tcirc.tw/problem/a023) | 已完成 | 原始解法 | [tcirc/a023.cpp](tcirc/a023.cpp) |
