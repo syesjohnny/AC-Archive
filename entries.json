@@ -114,7 +114,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n,m;\n    cin>>n>>m;\n    vector<int>t(n);\n    int s=0;\n    for(int i=0;i<n;i++){\n        int mx=0,x;\n        for(int j=0;j<m;j++){cin>>x;if(x>mx)mx=x;}\n        t[i]=mx;\n        s+=mx;\n    }\n    cout<<s<<'\\n';\n    bool f=0;\n    for(int x:t)if(s%x==0){cout<<(f?\" \":\"\")<<x;f=1;}\n    cout<<(f?\"\":\"-1\");\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=list(map(int,input().split()))\nb=[]\nfor i in range(a[0]):\n    b.append(list(map(int,input().split())))\nsumb=0\nt=[]\nfor i in range(a[0]):\n    t.append(max(b[i]))\n    sumb+=max(b[i])\nprint(sumb)\ng=0\nfor i in range(a[0]):\n    \n    if sumb%t[i]==0:\n        g+=1\n\n    \nk=0\nfor i in range(a[0]):\n    \n    if sumb%t[i]==0:\n        k+=1\n        if k==g:\n            print(t[i])\n        else:\n            print(t[i],end=\" \")\n\nif g==0:\n    print(\"-1\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -122,7 +128,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c295",
       "notes": "",
       "created": 1797693171112,
-      "updated": 1797693171112
+      "updated": 1797923108370
     },
     {
       "id": "emxuk0nx5gnzq",
