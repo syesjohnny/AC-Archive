@@ -14,9 +14,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=k145",
-      "notes": "找規律\n注意到只有完全平方數會亮\n所以只要求$$\\sqrt{x}$$",
+      "notes": "找規律\n注意到只有完全平方數會亮\n所以只要求$\\lfloor \\sqrt{x} \\rfloor$",
       "created": 1797943334563,
-      "updated": 1797943686009
+      "updated": 1797943737387
     },
     {
       "id": "emxyocjdw4oex",
