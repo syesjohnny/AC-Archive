@@ -222,7 +222,7 @@ getline 可取得整行 不像直接cin會用空格分開
 
 **心得**
 
-1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度
+1. `cout<<fixed<<setprecision(n)<<x;` 可設定顯示經度
 2. c++使用double更精準
 
 ### BASIC 的 SGN 函數.cpp

@@ -1426,9 +1426,9 @@
       "tags": [],
       "issues": "原來用float過不了，但是改了double就過了\n原因是在double比float大了多了32個位元 如int跟long long差異一樣",
       "source": "https://judge.tcirc.tw/problem/a016",
-      "notes": "1. cout<<fixed<<setprecision(n)<<x; 可設定顯示經度\n2. c++使用double更精準\n",
+      "notes": "1. `cout<<fixed<<setprecision(n)<<x;` 可設定顯示經度\n2. c++使用double更精準\n",
       "created": 1797681968417,
-      "updated": 1797774848485
+      "updated": 1797938918094
     },
     {
       "id": "emxudfg9s5wty",
