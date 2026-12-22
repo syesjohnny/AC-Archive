@@ -6,7 +6,7 @@
       "title": "聽說只有5%的人能通過這題.js",
       "filename": "聽說只有5%的人能通過這題.js",
       "lang": "javascript",
-      "code": "d=new Date();\nyear.value=d.getFullYear();month.value=d.getMonth()+1;day.value=d.getDate();\ncnt_seed();\nseed.value=seeds.textContent;\nfor(i=0;i<1e6;i++){\n  guess.value=Math.random().toString(36).slice(2,8);\n  cnt();\n  if(score.textContent==='100.00'){\n    console.log(seed.value,guess.value);\n    break;\n  }\n}",
+      "code": "d=new Date();\nyear.value=d.getFullYear();\nmonth.value=d.getMonth()+1;\nday.value=d.getDate();\ncnt_seed();\nseed.value=seeds.textContent;\nfor(i=0;i<1e6;i++){\n  guess.value=Math.random().toString(36).slice(2,8);\n  cnt();\n  if(score.textContent==='100.00'){\n    console.log(seed.value,guess.value);\n    break;\n  }\n}",
       "solutionName": "原始解法",
       "solutions": [],
       "review": false,
@@ -16,7 +16,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=g751",
       "notes": "",
       "created": 1797938126120,
-      "updated": 1797938330373
+      "updated": 1797938336864
     },
     {
       "id": "emxylotqj0m4n",

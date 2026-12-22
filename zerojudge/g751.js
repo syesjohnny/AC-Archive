@@ -1,5 +1,7 @@
 d=new Date();
-year.value=d.getFullYear();month.value=d.getMonth()+1;day.value=d.getDate();
+year.value=d.getFullYear();
+month.value=d.getMonth()+1;
+day.value=d.getDate();
 cnt_seed();
 seed.value=seeds.textContent;
 for(i=0;i<1e6;i++){
