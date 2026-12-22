@@ -2,23 +2,6 @@
   "version": 3,
   "entries": [
     {
-      "id": "emxyd9y3amm79",
-      "title": "新文件1.cpp",
-      "filename": "新文件1.cpp",
-      "lang": "cpp",
-      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b,j;\n    cin>>j;\n    while(j--){\n    \tcin>>a;\n    \tb=1;\n    \twhile(a--){\n    \t\tb*=5;\n\t\t}\n\t\tcout<<b*3;\n\t}\n}\n",
-      "solutionName": "原始解法",
-      "solutions": [],
-      "review": false,
-      "status": "todo",
-      "tags": [],
-      "issues": "",
-      "source": "https://zerojudge.tw/ShowProblem?problemid=c643",
-      "notes": "",
-      "created": 1797923576278,
-      "updated": 1797923584524
-    },
-    {
       "id": "emxx9n84qtboe",
       "title": "unnamed1.cpp",
       "filename": "femboy.cpp",
