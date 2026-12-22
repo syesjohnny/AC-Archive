@@ -1301,9 +1301,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a009",
-      "notes": "ans.find(in[j])!=string::npos 可以尋找字串有沒有在裡面",
+      "notes": "`ans.find(in[j])!=string::npos` 可以尋找字串有沒有在裡面",
       "created": 1797685561224,
-      "updated": 1797774847069
+      "updated": 1797938929361
     },
     {
       "id": "emxufj0g6oxhk",
