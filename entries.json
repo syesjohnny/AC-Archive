@@ -588,7 +588,13 @@
       "lang": "cpp",
       "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint k,t,x,y,z;\nint main(){\n\tcin>>k;\n\tfor(int i=0;i<k;i++){\n\t\tcin>>t;\n\t\tif(t%3==0){\n\t\t\tx+=1;\n\t\t}else if(t%3==1){\n\t\t\ty+=1;\n\t\t}else{\n\t\t\tz+=1;\n\t\t}\n\t}\n\tcout<<x<<\" \"<<y<<\" \"<<z;\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "n=int(input())\na=[]\nwhile len(a)<n:\n    a+=map(int,input().split())\nx=y=z=0\nfor t in a[:n]:\n    if t%3==0:\n        x+=1\n    elif t%3==1:\n        y+=1\n    else:\n        z+=1\n\nprint(x,y,z)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -596,7 +602,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a058",
       "notes": "",
       "created": 1797688689001,
-      "updated": 1797688689001
+      "updated": 1797935270603
     },
     {
       "id": "emxuhc4f0bwdc",
