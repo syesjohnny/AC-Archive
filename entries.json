@@ -405,7 +405,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    while(cin>>n){\n        vector<int>b(n);\n        for(int i=0;i<n;i++)cin>>b[i];\n        sort(b.begin(),b.end());\n        for(int i=0;i<n;i++){\n            if(i)cout<<' ';\n            cout<<b[i];\n        }\n        cout<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while(1):\n    try:\n        a=int(input())\n        b=list(map(int,input().split()))\n        b.sort()\n        c=\"\"\n        for i in range(len(b)):\n            c+=str(b[i])\n            if i!=len(c):\n                c+=\" \"\n        print(c)\n    except:\n        break"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -413,7 +419,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a104",
       "notes": "",
       "created": 1797689250642,
-      "updated": 1797689250642
+      "updated": 1797921635097
     },
     {
       "id": "emxuhpo7624cs",
