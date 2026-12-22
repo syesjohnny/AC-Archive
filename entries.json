@@ -1134,7 +1134,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tstring a;\n\twhile(cin>>a){\n\t\tstring b=\"\";\n\t\tfor(int i=0,len=a.size();i<len-1;i++){\n\t\t\tb+=to_string(abs(a[i]-a[i+1]));\n\t\t}\n\t\tcout<<b<<\"\\n\";\n\t}\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=input()\nr=\"\"\nc=[\"A\",\"B\",\"C\",\"D\",\"E\",\"F\",\"G\",\"H\",\"I\",\"J\",\"K\",\"L\",\"M\",\"N\",\"O\",\"P\",\"Q\",\"R\",\"S\",\"T\",\"U\",\"V\",\"W\",\"X\",\"Y\",\"Z\"]\nfor i in range(1,len(a)):\n    r+=str(abs(c.index(a[i])-c.index(a[i-1])))\nprint(r)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -1142,7 +1148,7 @@
       "source": "https://judge.tcirc.tw/problem/a003,https://zerojudge.tw/ShowProblem?problemid=a065",
       "notes": "to_string 等價 python str()",
       "created": 1797685300767,
-      "updated": 1797689021294
+      "updated": 1797921588825
     },
     {
       "id": "emxudfg9wnws5",
