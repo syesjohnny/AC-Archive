@@ -22,6 +22,7 @@
 |---|---|---|---|---|
 | [哈囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9fkm6o) | [TCIRC a001](https://judge.tcirc.tw/problem/a001) | 已完成 | 原始解法 | [tcirc/a001.cpp](tcirc/a001.cpp) |
 | [電話客服中心.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9oz4y3) | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | 原始解法 | [tcirc/a002.cpp](tcirc/a002.cpp) |
+| [電話客服中心.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9oz4y3) | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | python | [tcirc/a002 (2).py](tcirc/a002%20%282%29.py) |
 | [提款卡密碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxufevj3i8oc) | [TCIRC a003](https://judge.tcirc.tw/problem/a003)<br>[ZeroJudge a065](https://zerojudge.tw/ShowProblem?problemid=a065) | 已完成 | 原始解法 | [tcirc/a003.cpp](tcirc/a003.cpp) |
 | [經濟大恐慌.cpp](https://syesjohnny.github.io/AC-Archive/#emxufg7g2noi2) | [TCIRC a004](https://judge.tcirc.tw/problem/a004) | 已完成 | 原始解法 | [tcirc/a004.cpp](tcirc/a004.cpp) |
 | [獨角蟲進化計算器.cpp](https://syesjohnny.github.io/AC-Archive/#emxufh3rukwqt) | [TCIRC a005](https://judge.tcirc.tw/problem/a005) | 已完成 | 原始解法 | [tcirc/a005.cpp](tcirc/a005.cpp) |
