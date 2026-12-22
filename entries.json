@@ -422,7 +422,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b;\n    while(cin>>a>>b)cout<<b+(a!=b)<<'\\n';\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while(1):\n    try:\n        a,b=map(int,input().split())\n        print(b+(a!=b))\n    except:\n        break"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -430,7 +436,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a095",
       "notes": "經典邏輯問題",
       "created": 1797689163714,
-      "updated": 1797689163714
+      "updated": 1797921616481
     },
     {
       "id": "emxuhidhsagc9",

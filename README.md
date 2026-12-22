@@ -120,6 +120,7 @@
 | [完全平方和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhidhsagc9) | [ZeroJudge a059](https://zerojudge.tw/ShowProblem?problemid=a059) | 已完成 | 原始解法 | [zerojudge/a059.cpp](zerojudge/a059.cpp) |
 | [完全平方和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhidhsagc9) | [ZeroJudge a059](https://zerojudge.tw/ShowProblem?problemid=a059) | 已完成 | python | [zerojudge/a059 (2).py](zerojudge/a059%20%282%29.py) |
 | [麥哲倫的陰謀.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhpo7624cs) | [ZeroJudge a095](https://zerojudge.tw/ShowProblem?problemid=a095) | 已完成 | 原始解法 | [zerojudge/a095.cpp](zerojudge/a095.cpp) |
+| [麥哲倫的陰謀.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhpo7624cs) | [ZeroJudge a095](https://zerojudge.tw/ShowProblem?problemid=a095) | 已完成 | python | [zerojudge/a095 (2).py](zerojudge/a095%20%282%29.py) |
 | [排序.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhrj9uh7sh) | [ZeroJudge a104](https://zerojudge.tw/ShowProblem?problemid=a104) | 已完成 | 原始解法 | [zerojudge/a104.cpp](zerojudge/a104.cpp) |
 | [質數又來囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhsdeonk13) | [ZeroJudge a121](https://zerojudge.tw/ShowProblem?problemid=a121) | 未完成 | 原始解法 | [zerojudge/a121.txt](zerojudge/a121.txt) |
 | [Print it all.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhut03hpvj) | [ZeroJudge a147](https://zerojudge.tw/ShowProblem?problemid=a147) | 已完成 | 原始解法 | [zerojudge/a147.cpp](zerojudge/a147.cpp) |
