@@ -412,7 +412,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 找規律
 注意到只有完全平方數會亮
-所以只要求$$\sqrt{x}
+所以只要求$$\sqrt{x}$$
 
 ### 小明的次方和(簡單版).cpp
 
