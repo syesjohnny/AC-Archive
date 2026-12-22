@@ -8,7 +8,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    set<int> poke;\n    for (int i=0;i<n;i++){\n        int x;\n        cin>>x;\n        poke.insert(x);\n    }\n    cout<<poke.size();\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "input()\nprint(len(set(input().split())))"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [
@@ -18,7 +24,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=j224",
       "notes": "用set不重複特性",
       "created": 1797938759232,
-      "updated": 1797938759232
+      "updated": 1797938786151
     },
     {
       "id": "emxylxstk4c7c",

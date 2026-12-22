@@ -170,6 +170,7 @@
 | [聽說只有5%的人能通過這題.js](https://syesjohnny.github.io/AC-Archive/#emxylxstk4c7c) | [ZeroJudge g751](https://zerojudge.tw/ShowProblem?problemid=g751) | 已完成 | 原始解法 | [zerojudge/g751.js](zerojudge/g751.js) |
 | [A.微積分（calculus）.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | [ZeroJudge i861](https://zerojudge.tw/ShowProblem?problemid=i861) | 已完成 | 原始解法 | [zerojudge/i861.cpp](zerojudge/i861.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | 原始解法 | [zerojudge/j224.cpp](zerojudge/j224.cpp) |
+| [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | python | [zerojudge/j224 (2).py](zerojudge/j224%20%282%29.py) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
