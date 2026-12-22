@@ -110,6 +110,7 @@
 | [二進位制轉換.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh1e9jco7h) | [ZeroJudge a034](https://zerojudge.tw/ShowProblem?problemid=a034) | 已完成 | 原始解法 | [zerojudge/a034.cpp](zerojudge/a034.cpp) |
 | [數字翻轉.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh29pi9c25) | [ZeroJudge a038](https://zerojudge.tw/ShowProblem?problemid=a038) | 已完成 | 原始解法 | [zerojudge/a038.cpp](zerojudge/a038.cpp) |
 | [阿姆斯壯數.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh6dvu02ai) | [ZeroJudge a040](https://zerojudge.tw/ShowProblem?problemid=a040) | 已完成 | 原始解法 | [zerojudge/a040.cpp](zerojudge/a040.cpp) |
+| [阿姆斯壯數.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh6dvu02ai) | [ZeroJudge a040](https://zerojudge.tw/ShowProblem?problemid=a040) | 已完成 | python | [zerojudge/a040 (2).py](zerojudge/a040%20%282%29.py) |
 | [平面圓形切割.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh9fdr7fo7) | [ZeroJudge a042](https://zerojudge.tw/ShowProblem?problemid=a042) | 已完成 | 原始解法 | [zerojudge/a042.cpp](zerojudge/a042.cpp) |
 | [空間切割.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhb5gur5d7) | [ZeroJudge a044](https://zerojudge.tw/ShowProblem?problemid=a044) | 已完成 | 原始解法 | [zerojudge/a044.cpp](zerojudge/a044.cpp) |
 | [Sagit's 計分程式.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhc4f0bwdc) | [ZeroJudge a053](https://zerojudge.tw/ShowProblem?problemid=a053) | 已完成 | 原始解法 | [zerojudge/a053.cpp](zerojudge/a053.cpp) |

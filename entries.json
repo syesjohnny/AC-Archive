@@ -524,7 +524,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint a,b,k,d;\n\nint main(){\n\tcin>>a>>b;\n\tfor(int i=a;i<=b;i++){\n\t\tk=0;\n\t\tstring s=to_string(i);\n\t\tint len=s.length();\n\t\tfor(int j=0;j<len;j++){\n\t\t\tint digit=s[j]-'0';\n\t\t\tint p=1;\n\t\t\tfor(int t=0;t<len;t++)p*=digit;\n\t\t\tk+=p;\n\t\t}\n\t\tif(k==i){\n\t\t\tcout<<k<<\" \";\n\t\t\td+=1;\n\t\t}\n\t}\n\tif(d==0){\n\t\tcout<<\"none\";\n\t}\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "n,m=map(int,input().split())\nd=[]\np=\"\"\nfor i in range(n,m):\n    k=0\n    for j in range(len(str(i))):\n        k+=pow(int(str(i)[j]),len(str(i)))\n    if k==i:\n        d.append(str(k))\nif len(d)==0:\n    print(\"none\")\nelse:\n    for i in range(len(d)):\n        p+=d[i]\n        if i!=len(d)-1:\n            p+=\" \"\n    print(p)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -532,7 +538,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a040",
       "notes": "",
       "created": 1797688263882,
-      "updated": 1797688263882
+      "updated": 1797921490082
     },
     {
       "id": "emxuh29pi9c25",
