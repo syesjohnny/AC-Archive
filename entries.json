@@ -320,7 +320,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    while(cin>>a>>b){\n        long long c=a,s=0;\n        do{s+=a++;}while(s<=b);\n        cout<<a-c<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while True:\n    try:\n        a,b=map(int,input().split())\n        c=a\n    except:\n        break\n    sum=0\n    while True:\n        sum+=a\n        a+=1\n        if sum>b:\n            break\n    print(a-c)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -328,7 +334,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a215",
       "notes": "do while可以保證跑一次",
       "created": 1797689673939,
-      "updated": 1797689673939
+      "updated": 1797921712322
     },
     {
       "id": "emxuhz4aktnst",
