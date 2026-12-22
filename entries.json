@@ -228,11 +228,11 @@
       "review": false,
       "status": "done",
       "tags": [],
-      "issues": "",
+      "issues": "解除 Python 預設的整數轉字串長度限制",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d124",
       "notes": "",
       "created": 1797690269677,
-      "updated": 1797921915730
+      "updated": 1797921972246
     },
     {
       "id": "emxui9cjila25",
