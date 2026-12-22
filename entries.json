@@ -269,7 +269,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int t,a;\n    long long b,c;\n    cin>>t;\n    while(t--){\n        cin>>a>>b>>c;\n        cout<<(a==1?b+c:a==2?b-c:a==3?b*c:b/c)<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "for i in range(int(input())):\n    a,b,c=map(int,input().split())\n    if a==1:\n        print(b+c)\n    elif a==2:\n        print(b-c)\n    elif a==3:\n        print(b*c)\n    else:\n        print(b//c)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -277,7 +283,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a244",
       "notes": "",
       "created": 1797689792393,
-      "updated": 1797689792394
+      "updated": 1797921758146
     },
     {
       "id": "emxui26oaryd4",
