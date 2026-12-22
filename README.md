@@ -173,6 +173,7 @@
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | 原始解法 | [zerojudge/j224.cpp](zerojudge/j224.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | python | [zerojudge/j224 (2).py](zerojudge/j224%20%282%29.py) |
 | [中位數.cpp](https://syesjohnny.github.io/AC-Archive/#emxyo8ez8fq9w) | [ZeroJudge k026](https://zerojudge.tw/ShowProblem?problemid=k026) | 已完成 | 原始解法 | [zerojudge/k026.cpp](zerojudge/k026.cpp) |
+| [次方練習.cpp](https://syesjohnny.github.io/AC-Archive/#emxyocjdw4oex) | [ZeroJudge k137](https://zerojudge.tw/ShowProblem?problemid=k137) | 已完成 | 原始解法 | [zerojudge/k137.cpp](zerojudge/k137.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |

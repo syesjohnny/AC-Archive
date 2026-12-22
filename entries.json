@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxyocjdw4oex",
+      "title": "次方練習.cpp",
+      "filename": "次方練習.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long a,b,k;\n    cin>>a>>b;\n    k=1;\n    for(int i;i<b;i++){\n    \tk*=a;\n\t}\n    cout<<a<<\"^\"<<b<<\" = \"<<k;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k137",
+      "notes": "",
+      "created": 1797942172964,
+      "updated": 1797942172964
+    },
+    {
       "id": "emxyo8ez8fq9w",
       "title": "中位數.cpp",
       "filename": "中位數.cpp",
