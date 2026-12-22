@@ -660,7 +660,13 @@
       "lang": "cpp",
       "code": "暫無",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while 1:\n    try:a,b=map(int,input().split())\n    except EOFError:\n        break\n    c=[]\n    for i in range(a):\n        c.append(list(map(int,input().split())))\n    d=[]\n    for i in range(b):\n        e=[]\n        for j in range(a):\n            e.append(c[j][i])\n        d.append(e)\n    for i in range(len(d)):\n        for j in range(a):\n            if j+1==a:\n                print(str(d[i][j]))\n            else:\n                print(str(d[i][j]),end=' ')"
+        }
+      ],
       "review": false,
       "status": "todo",
       "tags": [],
@@ -668,7 +674,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a015",
       "notes": "",
       "created": 1797687233724,
-      "updated": 1797687233724
+      "updated": 1797921364841
     },
     {
       "id": "emxugjp30efb5",
