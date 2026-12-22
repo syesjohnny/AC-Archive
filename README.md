@@ -157,6 +157,7 @@
 | [鐵路.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [1. 人力分配.cpp](https://syesjohnny.github.io/AC-Archive/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
+| [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | python | [zerojudge/q082 (2).py](zerojudge/q082%20%282%29.py) |

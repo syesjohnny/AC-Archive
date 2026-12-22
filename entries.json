@@ -165,7 +165,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    cin>>n;\n    vector<pair<int,int>>p(n);\n    vector<long long>v(n);\n    for(int i=0;i<n;i++){\n        cin>>p[i].first>>p[i].second;\n        v[i]=max({0,p[i].first,p[i].second});\n    }\n    sort(v.rbegin(),v.rend());\n    long long s=0;\n    for(int i=0;i<n;i++){\n        s+=v[i];\n        cout<<s<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "t=[]\nfor i in range(int(input())):\n    a=list(map(int,input().split()))\n    if max(a)<0:\n        t.append(0)\n    else:\n        t.append(max(a))\nt.sort()\nt.reverse()\na=0\nfor i in range(len(t)):\n    a+=t[i]\n    print(a)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [
@@ -175,7 +181,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=n368",
       "notes": "",
       "created": 1797692889321,
-      "updated": 1797739844710
+      "updated": 1797923052946
     },
     {
       "id": "emxujtmiiogbm",
