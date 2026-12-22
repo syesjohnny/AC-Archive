@@ -356,7 +356,8 @@ do while可以保證跑一次
 
 **問題**
 
-python解法需要使用`sys.set_int_max_str_digits(0)`解除 Python 預設的整數轉字串長度限制
+python解法需要使用```python
+sys.set_int_max_str_digits(0)```解除 Python 預設的整數轉字串長度限制
 
 ### 小明的次方和(簡單版).cpp
 

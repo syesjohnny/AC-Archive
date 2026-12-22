@@ -228,11 +228,11 @@
       "review": false,
       "status": "done",
       "tags": [],
-      "issues": "python解法需要使用`sys.set_int_max_str_digits(0)`解除 Python 預設的整數轉字串長度限制",
+      "issues": "python解法需要使用```python\nsys.set_int_max_str_digits(0)```解除 Python 預設的整數轉字串長度限制",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d124",
       "notes": "",
       "created": 1797690269677,
-      "updated": 1797921991446
+      "updated": 1797922242452
     },
     {
       "id": "emxui9cjila25",
