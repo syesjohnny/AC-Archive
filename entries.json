@@ -97,7 +97,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b,c;\n    cin>>a>>b>>c;\n    bool ba=a,bb=b,f=0;\n    if((ba&bb)==c)cout<<\"AND\\n\",f=1;\n    if((ba|bb)==c)cout<<\"OR\\n\",f=1;\n    if((ba^bb)==c)cout<<\"XOR\\n\",f=1;\n    if(!f)cout<<\"IMPOSSIBLE\\n\";\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a,b,c=map(int,input().split())\na=bool(a)\nb=bool(b)\np=[]\nfor d,e in [(a&b,\"AND\"),(a|b,\"OR\"),(a^b,\"XOR\")]:\n    if d==c:p.append(e)\n\nprint(\"\\n\".join(p) if p else \"IMPOSSIBLE\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -105,7 +111,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c461",
       "notes": "",
       "created": 1797693335216,
-      "updated": 1797771953771
+      "updated": 1797923153226
     },
     {
       "id": "emxuk3kbsf517",
