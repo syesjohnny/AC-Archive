@@ -354,7 +354,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    while(cin>>n){\n        int x,s=0;\n        for(int i=0;i<n;i++){cin>>x;s+=x;}\n        cout<<(s<=59*n?\"yes\\n\":\"no\\n\");\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while(1):\n    try:\n        b=list(map(int,input().split()))\n\n        if round((sum(b)-b[0])/(len(b)-1))<60:\n            print(\"yes\")\n        else:\n            print(\"no\")\n    except:\n        break"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -362,7 +368,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a148",
       "notes": "",
       "created": 1797689521937,
-      "updated": 1797689521937
+      "updated": 1797921681314
     },
     {
       "id": "emxuhut03hpvj",
