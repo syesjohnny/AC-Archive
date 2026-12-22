@@ -779,7 +779,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,s;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b;\n    s=(a*2+b)%3;\n    if(s==0){cout<<\"普通\";}\n    else if(s==1){cout<<\"吉\";}\n\telse{cout<<\"大吉\";}\n    return 0;\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "m,d=map(int,input().split())\ns=(m*2+d)%3\nif s==0:\n    print(\"普通\")\nelif s==1:\n    print(\"吉\")\nelse:\n    print(\"大吉\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -787,7 +793,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a003",
       "notes": "",
       "created": 1797686762154,
-      "updated": 1797686940693
+      "updated": 1797921191625
     },
     {
       "id": "emxug8tjw2rob",
