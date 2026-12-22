@@ -167,6 +167,7 @@
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
 | [鐵路.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [1. 人力分配.cpp](https://syesjohnny.github.io/AC-Archive/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
+| [A.微積分（calculus）.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | [ZeroJudge i861](https://zerojudge.tw/ShowProblem?problemid=i861) | 已完成 | 原始解法 | [zerojudge/i861.cpp](zerojudge/i861.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
@@ -176,7 +177,6 @@
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
-| [新文件2.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | — | 已完成 | 原始解法 | [unsorted/新文件2.cpp](unsorted/%E6%96%B0%E6%96%87%E4%BB%B62.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 
 ## 問題與心得

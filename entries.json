@@ -3,7 +3,7 @@
   "entries": [
     {
       "id": "emxylotqj0m4n",
-      "title": "新文件2.cpp",
+      "title": "A.微積分（calculus）.cpp",
       "filename": "新文件2.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std; \nint main(){\n\tint a,b;cin>>a;\n\twhile(a--){\n\t\tcin>>b;\n\t\tcout<<(a+1)*b<<\" \";\n\t}\n} \n",
@@ -13,10 +13,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=i861",
       "notes": "",
       "created": 1797937707403,
-      "updated": 1797937714640
+      "updated": 1797937728468
     },
     {
       "id": "emxykpwg2m8dg",
