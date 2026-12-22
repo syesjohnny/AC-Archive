@@ -896,7 +896,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c,d;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    cin>>a>>b>>c;\n    d=b*b-4*a*c;\n    if(d>0){\n    \tcout<<\"Two different roots x1=\"<<(sqrt(d)-b)/(2*a)<<\" , x2=\"<<(-sqrt(d)-b)/(2*a);\n\t}else if(d==0){\n\t\tcout<<\"Two same roots x=\"<<(sqrt(d)-b)/(2*a);\n\t}else{\n\t\tcout<<\"No real root\";\n\t}\n    return 0;\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a,b,c=map(int,input().split())\nd=b*b-4*a*c\n\nif d>0:\n    x1=(d**0.5-b)/(2*a)\n    x2=(-d**0.5-b)/(2*a)\n    print(f\"Two different roots x1={x1:g} , x2={x2:g}\")\nelif d==0:\n    x=-b/(2*a)\n    print(f\"Two same roots x={x:g}\")\nelse:\n    print(\"No real root\")"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -904,7 +910,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a006",
       "notes": "",
       "created": 1797686929309,
-      "updated": 1797686929309
+      "updated": 1797935154907
     },
     {
       "id": "emxugcbvy7xfy",
