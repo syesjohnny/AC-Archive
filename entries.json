@@ -711,7 +711,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring str;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    getline(cin,str);\n    for(int i=0;i<str.size();i++){\n    \tcout<<char(str[i]-7);\n\t}\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=list(input())\nfor i in a:\n    print(f'{chr(ord(i)-7)}',end='')"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -719,7 +725,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a009",
       "notes": "",
       "created": 1797687036569,
-      "updated": 1797687036569
+      "updated": 1797921321907
     },
     {
       "id": "emxugds4d6w24",
