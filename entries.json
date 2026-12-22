@@ -2099,6 +2099,11 @@
           "solutionName": "python",
           "lang": "python",
           "code": "n=int(input())\nprint(int(n==0))"
+        },
+        {
+          "solutionName": "python 解2",
+          "lang": "python",
+          "code": "print(abs(int(input())-1))"
         }
       ],
       "review": false,
@@ -2108,7 +2113,7 @@
       "source": "https://judge.tcirc.tw/problem/a019,https://zerojudge.tw/ShowProblem?problemid=d063",
       "notes": "可以將 bool 和 int 運算 true=1 false=0",
       "created": 1797681968361,
-      "updated": 1797741854621
+      "updated": 1797921836386
     }
   ]
 }
