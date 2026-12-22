@@ -14,9 +14,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=k145",
-      "notes": "找規律\n注意到只有完全平方數會亮\n所以只要求",
+      "notes": "找規律\n注意到只有完全平方數會亮\n所以只要求$$\\sqrt{x}",
       "created": 1797943334563,
-      "updated": 1797943660973
+      "updated": 1797943679282
     },
     {
       "id": "emxyocjdw4oex",
