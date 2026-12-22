@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxylotqj0m4n",
+      "title": "新文件2.cpp",
+      "filename": "新文件2.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std; \nint main(){\n\tint a,b;cin>>a;\n\twhile(a--){\n\t\tcin>>b;\n\t\tcout<<(a+1)*b<<\" \";\n\t}\n} \n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797937707403,
+      "updated": 1797937707403
+    },
+    {
       "id": "emxykpwg2m8dg",
       "title": "求數列第 n 項.cpp",
       "filename": "求數列第 n 項.cpp",
