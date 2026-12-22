@@ -29,7 +29,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    cin>>a>>b;\n    long long c=a;\n    while(a<=b){\n        cout<<a<<'\\n';\n        a*=c;\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a,b=map(int,input().split())\nc=a\nwhile a<=b:\n    print(a)\n    a*=c"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -37,7 +43,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=p913",
       "notes": "",
       "created": 1797694053062,
-      "updated": 1797774787916
+      "updated": 1797923201650
     },
     {
       "id": "emxukjj7yo5e1",
