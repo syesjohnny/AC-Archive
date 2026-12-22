@@ -1,7 +1,7 @@
 n=int(input())
 a=[]
-while len(a)<n:
-    a+=map(int,input().split())
+for i in ra
+    a+=mapint(input())
 x=y=z=0
 for t in a:
     if t%3==0:
