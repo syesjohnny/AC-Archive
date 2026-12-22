@@ -2,6 +2,25 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxynv1aubm37",
+      "title": "Climbing Stairs.cpp",
+      "filename": "Climbing Stairs.cpp",
+      "lang": "cpp",
+      "code": "class Solution {\npublic:\n    int climbStairs(int n) {\n        if (n<=2) {\n            return n;\n        }\n        int a=1,b=2;\n        for (int i=3; i<=n;i++) {\n            int temp=a+b;\n            a=b;\n            b=temp;\n        }\n        return b;\n    }\n};",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [
+        "dp"
+      ],
+      "issues": "",
+      "source": "https://leetcode.com/problems/climbing-stairs/",
+      "notes": "很容易找到規律，可以注意到其為少了第一項的費氏數列",
+      "created": 1797941356374,
+      "updated": 1797941356374
+    },
+    {
       "id": "emxymbdc0bgzo",
       "title": "寶可夢圖鑑.cpp",
       "filename": "寶可夢圖鑑.cpp",

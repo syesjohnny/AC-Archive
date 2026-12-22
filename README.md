@@ -20,6 +20,7 @@
 
 | 題目 | Judge | 狀態 | 解法 | 檔案 |
 |---|---|---|---|---|
+| [Climbing Stairs.cpp](https://syesjohnny.github.io/AC-Archive/#emxynv1aubm37) | [LeetCode climbing-stairs](https://leetcode.com/problems/climbing-stairs/) | 已完成 | 原始解法 | [leetcode/climbing-stairs.cpp](leetcode/climbing-stairs.cpp) |
 | [哈囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9fkm6o) | [TCIRC a001](https://judge.tcirc.tw/problem/a001) | 已完成 | 原始解法 | [tcirc/a001.cpp](tcirc/a001.cpp) |
 | [電話客服中心.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9oz4y3) | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | 原始解法 | [tcirc/a002.cpp](tcirc/a002.cpp) |
 | [電話客服中心.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9oz4y3) | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | python | [tcirc/a002 (2).py](tcirc/a002%20%282%29.py) |
@@ -183,6 +184,12 @@
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 
 ## 問題與心得
+
+### Climbing Stairs.cpp
+
+**心得**
+
+很容易找到規律，可以注意到其為少了第一項的費氏數列
 
 ### 電話客服中心.cpp
 
