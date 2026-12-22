@@ -120,6 +120,7 @@
 | [平面圓形切割.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh9fdr7fo7) | [ZeroJudge a042](https://zerojudge.tw/ShowProblem?problemid=a042) | 已完成 | 原始解法 | [zerojudge/a042.cpp](zerojudge/a042.cpp) |
 | [空間切割.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhb5gur5d7) | [ZeroJudge a044](https://zerojudge.tw/ShowProblem?problemid=a044) | 已完成 | 原始解法 | [zerojudge/a044.cpp](zerojudge/a044.cpp) |
 | [Sagit's 計分程式.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhc4f0bwdc) | [ZeroJudge a053](https://zerojudge.tw/ShowProblem?problemid=a053) | 已完成 | 原始解法 | [zerojudge/a053.cpp](zerojudge/a053.cpp) |
+| [Sagit's 計分程式.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhc4f0bwdc) | [ZeroJudge a053](https://zerojudge.tw/ShowProblem?problemid=a053) | 已完成 | python | [zerojudge/a053 (2).py](zerojudge/a053%20%282%29.py) |
 | [MOD3.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhfhwp4mq6) | [ZeroJudge a058](https://zerojudge.tw/ShowProblem?problemid=a058) | 已完成 | 原始解法 | [zerojudge/a058.cpp](zerojudge/a058.cpp) |
 | [MOD3.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhfhwp4mq6) | [ZeroJudge a058](https://zerojudge.tw/ShowProblem?problemid=a058) | 已完成 | python | [zerojudge/a058 (2).py](zerojudge/a058%20%282%29.py) |
 | [完全平方和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhidhsagc9) | [ZeroJudge a059](https://zerojudge.tw/ShowProblem?problemid=a059) | 已完成 | 原始解法 | [zerojudge/a059.cpp](zerojudge/a059.cpp) |

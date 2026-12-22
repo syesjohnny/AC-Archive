@@ -634,7 +634,13 @@
       "lang": "cpp",
       "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\nint ans,a;\n\nint main() {\n\tcin>>ans;\n\tfor(int i;i<ans;i++){\n\t\tif (i<10){\n\t\t\ta+=6;\n\t\t}\n\t\telse if (i<20){\n\t\t\ta+=2;\n\t\t}\n\t\telse{\n\t\t\ta+=1;\n\t\t}\n\t}\n\tif(ans>=40){\n\t\ta=100;\n\t}\n\tcout<<a;\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "ans=int(input())\na=0\n\nfor i in range(ans):\n    if i<10:\n        a+=6\n    elif i<20:\n        a+=2\n    else:\n        a+=1\n\nif ans>=40:\n    a=100\n\nprint(a)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -642,7 +648,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a053",
       "notes": "",
       "created": 1797688531548,
-      "updated": 1797688531549
+      "updated": 1797936404826
     },
     {
       "id": "emxuhb5gur5d7",
