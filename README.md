@@ -175,7 +175,7 @@
 | [中位數.cpp](https://syesjohnny.github.io/AC-Archive/#emxyo8ez8fq9w) | [ZeroJudge k026](https://zerojudge.tw/ShowProblem?problemid=k026) | 已完成 | 原始解法 | [zerojudge/k026.cpp](zerojudge/k026.cpp) |
 | [次方練習.cpp](https://syesjohnny.github.io/AC-Archive/#emxyocjdw4oex) | [ZeroJudge k137](https://zerojudge.tw/ShowProblem?problemid=k137) | 已完成 | 原始解法 | [zerojudge/k137.cpp](zerojudge/k137.cpp) |
 | [街燈管理員.cpp](https://syesjohnny.github.io/AC-Archive/#emxyp1foj5hjy) | [ZeroJudge k145](https://zerojudge.tw/ShowProblem?problemid=k145) | 已完成 | 原始解法 | [zerojudge/k145.cpp](zerojudge/k145.cpp) |
-| [圓周率的估算誤差.cpp](https://syesjohnny.github.io/AC-Archive/#emxyppg5mpnof) | [ZeroJudge k175](https://zerojudge.tw/ShowProblem?problemid=k175) | 未完成 | 原始解法 | [zerojudge/k175.cpp](zerojudge/k175.cpp) |
+| [圓周率的估算誤差.cpp](https://syesjohnny.github.io/AC-Archive/#emxyppg5mpnof) | [ZeroJudge k175](https://zerojudge.tw/ShowProblem?problemid=k175) | 已完成 | 原始解法 | [zerojudge/k175.cpp](zerojudge/k175.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
