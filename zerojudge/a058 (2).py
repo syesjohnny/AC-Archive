@@ -1,7 +1,7 @@
 n=int(input())
 a=[]
 for i in range(n):
-    a+=int(input())
+    a.append(int(input()))
 x=y=z=0
 for t in a:
     if t%3==0:
