@@ -8,7 +8,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std; \nint main(){\n\tios_base::sync_with_stdio(0);\n\tcin.tie(0);\n\tlong long a;\n\twhile(cin>>a){\n\t\tcout<<a*a/2-a/2+1<<\"\\n\";\n\t}\n} \n",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while True:\n    try:\n        line=input()\n    except EOFError:\n        break\n    for a in map(int,line.split()):\n        print(a*a//2-a//2+1)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -16,7 +22,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=b558",
       "notes": "純遞迴公式解",
       "created": 1797936077954,
-      "updated": 1797936140972
+      "updated": 1797936233204
     },
     {
       "id": "emxx9n84qtboe",
