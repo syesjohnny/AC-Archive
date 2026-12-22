@@ -106,6 +106,7 @@
 | [迴文.cpp](https://syesjohnny.github.io/AC-Archive/#emxugvznou73p) | [ZeroJudge a022](https://zerojudge.tw/ShowProblem?problemid=a022) | 已完成 | 原始解法 | [zerojudge/a022.cpp](zerojudge/a022.cpp) |
 | [迴文.cpp](https://syesjohnny.github.io/AC-Archive/#emxugvznou73p) | [ZeroJudge a022](https://zerojudge.tw/ShowProblem?problemid=a022) | 已完成 | python | [zerojudge/a022 (2).py](zerojudge/a022%20%282%29.py) |
 | [最大公因數(GCD).cpp](https://syesjohnny.github.io/AC-Archive/#emxugz1heo2vi) | [ZeroJudge a024](https://zerojudge.tw/ShowProblem?problemid=a024) | 已完成 | 原始解法 | [zerojudge/a024.cpp](zerojudge/a024.cpp) |
+| [最大公因數(GCD).cpp](https://syesjohnny.github.io/AC-Archive/#emxugz1heo2vi) | [ZeroJudge a024](https://zerojudge.tw/ShowProblem?problemid=a024) | 已完成 | python | [zerojudge/a024 (2).py](zerojudge/a024%20%282%29.py) |
 | [二進位制轉換.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh1e9jco7h) | [ZeroJudge a034](https://zerojudge.tw/ShowProblem?problemid=a034) | 已完成 | 原始解法 | [zerojudge/a034.cpp](zerojudge/a034.cpp) |
 | [數字翻轉.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh29pi9c25) | [ZeroJudge a038](https://zerojudge.tw/ShowProblem?problemid=a038) | 已完成 | 原始解法 | [zerojudge/a038.cpp](zerojudge/a038.cpp) |
 | [阿姆斯壯數.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh6dvu02ai) | [ZeroJudge a040](https://zerojudge.tw/ShowProblem?problemid=a040) | 已完成 | 原始解法 | [zerojudge/a040.cpp](zerojudge/a040.cpp) |

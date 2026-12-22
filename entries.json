@@ -575,7 +575,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long a,b;\n    cin>>a>>b\n    cout<<__gcd(a,b);\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a,b=map(int,input().split())\nwhile b!=0:\n    a,b=b,a%b\nprint(a)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -583,7 +589,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a024",
       "notes": "",
       "created": 1797687921218,
-      "updated": 1797687921218
+      "updated": 1797921468866
     },
     {
       "id": "emxugvznou73p",
