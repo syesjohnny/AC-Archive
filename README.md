@@ -386,7 +386,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 **心得**
 
 先進入https://ststone1687.github.io/zerojudge-g751/main.html
-在console中貼入硬爆即可ㄓ
+在console中貼入硬爆即可知道其中一個
 
 ### 小明的次方和(簡單版).cpp
 
