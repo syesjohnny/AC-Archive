@@ -201,7 +201,13 @@
       "lang": "cpp",
       "code": "暫無",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=int(input())\nb,c=map(int,input().split())\nif a%2==0:print(\"不能\")\nelse:\n    print(\"能\")\n    print(pow(b,a)+pow(c,a))"
+        }
+      ],
       "review": true,
       "status": "todo",
       "tags": [],
@@ -209,7 +215,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=q082",
       "notes": "python 這裡寫起來方便多了",
       "created": 1797692545828,
-      "updated": 1797774843557
+      "updated": 1797922941658
     },
     {
       "id": "emxuiddkddjke",
