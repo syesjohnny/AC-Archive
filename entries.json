@@ -80,7 +80,13 @@
       "lang": "cpp",
       "code": "暫無",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "a=int(input())\nb=input()\nd=\"\"\nfor i in range (len(b)):\n    d+=str(int(b[i] in \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"))\n\nk=\"0\"*a\ntyp=\"1\"\ng=0\n\nwhile 1:\n    if k in d:\n        g+=1\n        k+=typ*a\n        if typ==\"0\":\n            typ=\"1\"\n        else:\n            typ=\"0\"\n\n    else:break\nk=\"1\"*a\ntyp=\"0\"\nh=0\n\nwhile 1:\n    if k in d:\n        h+=1\n        k+=typ*a\n        if typ==\"0\":\n            typ=\"1\"\n        else:\n            typ=\"0\"\n\n    else:break\nprint(max(g,h)*a)"
+        }
+      ],
       "review": false,
       "status": "todo",
       "tags": [],
@@ -88,7 +94,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c462",
       "notes": "",
       "created": 1797693785014,
-      "updated": 1797693785014
+      "updated": 1797923171234
     },
     {
       "id": "emxuk72y7q2hy",
