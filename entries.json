@@ -609,7 +609,13 @@
       "lang": "cpp",
       "code": "暫無",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "print(eval(input().replace('/','//')))"
+        }
+      ],
       "review": false,
       "status": "todo",
       "tags": [],
@@ -617,7 +623,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a021",
       "notes": "",
       "created": 1797687750454,
-      "updated": 1797687750454
+      "updated": 1797921407466
     },
     {
       "id": "emxugrikpezfi",

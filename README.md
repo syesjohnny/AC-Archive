@@ -102,6 +102,7 @@
 | [五則運算.cpp](https://syesjohnny.github.io/AC-Archive/#emxuglkl5gtiu) | [ZeroJudge a017](https://zerojudge.tw/ShowProblem?problemid=a017) | 未完成 | 原始解法 | [zerojudge/a017.cpp](zerojudge/a017.cpp) |
 | [身分證檢驗.cpp](https://syesjohnny.github.io/AC-Archive/#emxugrikpezfi) | [ZeroJudge a020](https://zerojudge.tw/ShowProblem?problemid=a020) | 已完成 | 原始解法 | [zerojudge/a020.cpp](zerojudge/a020.cpp) |
 | [大數運算.cpp](https://syesjohnny.github.io/AC-Archive/#emxugvdpyxpvm) | [ZeroJudge a021](https://zerojudge.tw/ShowProblem?problemid=a021) | 未完成 | 原始解法 | [zerojudge/a021.cpp](zerojudge/a021.cpp) |
+| [大數運算.cpp](https://syesjohnny.github.io/AC-Archive/#emxugvdpyxpvm) | [ZeroJudge a021](https://zerojudge.tw/ShowProblem?problemid=a021) | 未完成 | python | [zerojudge/a021 (2).py](zerojudge/a021%20%282%29.py) |
 | [迴文.cpp](https://syesjohnny.github.io/AC-Archive/#emxugvznou73p) | [ZeroJudge a022](https://zerojudge.tw/ShowProblem?problemid=a022) | 已完成 | 原始解法 | [zerojudge/a022.cpp](zerojudge/a022.cpp) |
 | [最大公因數(GCD).cpp](https://syesjohnny.github.io/AC-Archive/#emxugz1heo2vi) | [ZeroJudge a024](https://zerojudge.tw/ShowProblem?problemid=a024) | 已完成 | 原始解法 | [zerojudge/a024.cpp](zerojudge/a024.cpp) |
 | [二進位制轉換.cpp](https://syesjohnny.github.io/AC-Archive/#emxuh1e9jco7h) | [ZeroJudge a034](https://zerojudge.tw/ShowProblem?problemid=a034) | 已完成 | 原始解法 | [zerojudge/a034.cpp](zerojudge/a034.cpp) |
