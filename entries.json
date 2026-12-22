@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxyo8ez8fq9w",
+      "title": "中位數.cpp",
+      "filename": "中位數.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a;\n    int in[a];\n    for(int i;i<a;i++){\n    \tcin>>b;\n    \tin[i]=b;\n\t}\n\tsort(in,in+a);\n\tif(a%2){\n\t\tcout<<in[a/2];\n\t}else{\n\t\tcout<<float(in[a/2]+in[a/2-1])/2;\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k026",
+      "notes": "",
+      "created": 1797941980628,
+      "updated": 1797941980628
+    },
+    {
       "id": "emxynv1aubm37",
       "title": "Climbing Stairs.cpp",
       "filename": "Climbing Stairs.cpp",
