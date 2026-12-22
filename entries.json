@@ -1793,7 +1793,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    cout<<n-1911;\n}\n",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "print(int(input())-1911)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -1801,7 +1807,7 @@
       "source": "https://judge.tcirc.tw/problem/a014,https://zerojudge.tw/ShowProblem?problemid=d049",
       "notes": "",
       "created": 1797681968385,
-      "updated": 1797690146076
+      "updated": 1797921807394
     },
     {
       "id": "emxudfg8wrfay",

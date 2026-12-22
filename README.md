@@ -34,6 +34,7 @@
 | [Johnny B. Goode.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8qtisu) | [TCIRC a012](https://judge.tcirc.tw/problem/a012) | 已完成（需要複習） | 原始解法 | [tcirc/a012.cpp](tcirc/a012.cpp) |
 | [You can say that again!.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8s63ts) | [TCIRC a013](https://judge.tcirc.tw/problem/a013) | 已完成 | 原始解法 | [tcirc/a013.cpp](tcirc/a013.cpp) |
 | [中華民國萬歲.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8xua2e) | [TCIRC a014](https://judge.tcirc.tw/problem/a014)<br>[ZeroJudge d049](https://zerojudge.tw/ShowProblem?problemid=d049) | 已完成 | 原始解法 | [tcirc/a014.cpp](tcirc/a014.cpp) |
+| [中華民國萬歲.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8xua2e) | [TCIRC a014](https://judge.tcirc.tw/problem/a014)<br>[ZeroJudge d049](https://zerojudge.tw/ShowProblem?problemid=d049) | 已完成 | python | [tcirc/a014 (2).py](tcirc/a014%20%282%29.py) |
 | [妳那裡現在幾點了.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9d2wrt) | [TCIRC a015](https://judge.tcirc.tw/problem/a015) | 已完成 | 原始解法 | [tcirc/a015.cpp](tcirc/a015.cpp) |
 | [糟糕，我發燒了！.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9tzhym) | [TCIRC a016](https://judge.tcirc.tw/problem/a016) | 已完成（需要複習） | 原始解法 | [tcirc/a016.cpp](tcirc/a016.cpp) |
 | [BASIC 的 SGN 函數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8gipja) | [TCIRC a017](https://judge.tcirc.tw/problem/a017) | 已完成 | 原始解法 | [tcirc/a017.cpp](tcirc/a017.cpp) |
