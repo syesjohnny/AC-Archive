@@ -762,7 +762,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n    while(cin>>a){\n    if(a%400==0){\n    \tcout<<\"閏年\\n\";\n\t}else if(a%100!=0&&a%4==0){\n\t\tcout<<\"閏年\\n\";\n\t}else{\n\t\tcout<<\"平年\\n\";\n\t}\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while True:\n    try:\n        y=int(input())\n    except:\n        break\n    output=\"平年\"\n    if y%4==0:\n        output=\"閏年\"\n    if y%100==0:\n        output=\"平年\"\n    if y%400==0:\n        output=\"閏年\"\n    print(output)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -770,7 +776,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a004",
       "notes": "",
       "created": 1797686799520,
-      "updated": 1797686937429
+      "updated": 1797921280954
     },
     {
       "id": "emxuga7563dlm",
