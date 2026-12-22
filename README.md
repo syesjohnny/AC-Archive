@@ -125,6 +125,7 @@
 | [排序.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhrj9uh7sh) | [ZeroJudge a104](https://zerojudge.tw/ShowProblem?problemid=a104) | 已完成 | python | [zerojudge/a104 (2).py](zerojudge/a104%20%282%29.py) |
 | [質數又來囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhsdeonk13) | [ZeroJudge a121](https://zerojudge.tw/ShowProblem?problemid=a121) | 未完成 | 原始解法 | [zerojudge/a121.txt](zerojudge/a121.txt) |
 | [Print it all.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhut03hpvj) | [ZeroJudge a147](https://zerojudge.tw/ShowProblem?problemid=a147) | 已完成 | 原始解法 | [zerojudge/a147.cpp](zerojudge/a147.cpp) |
+| [Print it all.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhut03hpvj) | [ZeroJudge a147](https://zerojudge.tw/ShowProblem?problemid=a147) | 已完成 | python | [zerojudge/a147 (2).py](zerojudge/a147%20%282%29.py) |
 | [You Cannot Pass.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhxcltaisg) | [ZeroJudge a148](https://zerojudge.tw/ShowProblem?problemid=a148) | 已完成 | 原始解法 | [zerojudge/a148.cpp](zerojudge/a148.cpp) |
 | [乘乘樂.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhz4aktnst) | [ZeroJudge a149](https://zerojudge.tw/ShowProblem?problemid=a149) | 已完成 | 原始解法 | [zerojudge/a149.cpp](zerojudge/a149.cpp) |
 | [明明愛數數.cpp](https://syesjohnny.github.io/AC-Archive/#emxui0lw3zi15) | [ZeroJudge a215](https://zerojudge.tw/ShowProblem?problemid=a215) | 已完成 | 原始解法 | [zerojudge/a215.cpp](zerojudge/a215.cpp) |
