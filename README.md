@@ -381,6 +381,12 @@ do while可以保證跑一次
 
 Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設的整數轉字串長度限制。
 
+### 聽說只有5%的人能通過這題.js
+
+**心得**
+
+先進入https://ststone1687.github.io/zerojudge-g751/main.html
+
 ### 小明的次方和(簡單版).cpp
 
 **心得**
