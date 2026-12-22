@@ -235,7 +235,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long k;\n    vector<string>z={\"鼠\",\"牛\",\"虎\",\"兔\",\"龍\",\"蛇\",\"馬\",\"羊\",\"猴\",\"雞\",\"狗\",\"豬\"};\n    while(cin>>k){\n        k=k>0?(k-1)%12:((k%12)+12)%12;\n        cout<<z[k]<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "while(1):\n    try:\n        k=int(input())\n        if k>0:\n            k=(k-1)%12\n        else:\n            k%=12\n        print(\"鼠牛虎兔龍蛇馬羊猴雞狗豬\"[k])\n    except EOFError:break"
+        }
+      ],
       "review": true,
       "status": "done",
       "tags": [],
@@ -243,7 +249,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c636",
       "notes": "套一個+12取負數餘",
       "created": 1797690081745,
-      "updated": 1797774845469
+      "updated": 1797921789234
     },
     {
       "id": "emxui562p6640",

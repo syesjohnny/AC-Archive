@@ -147,6 +147,7 @@
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | 原始解法 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | 原始解法 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
+| [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | python | [zerojudge/c636 (2).py](zerojudge/c636%20%282%29.py) |
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | 原始解法 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [鐵路.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
