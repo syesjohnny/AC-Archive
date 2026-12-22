@@ -86,6 +86,7 @@
 | [哈囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | 原始解法 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
 | [哈囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | python | [zerojudge/a001 (2).py](zerojudge/a001%20%282%29.py) |
 | [簡易加法.cpp](https://syesjohnny.github.io/AC-Archive/#emxug8tjw2rob) | [ZeroJudge a002](https://zerojudge.tw/ShowProblem?problemid=a002) | 已完成 | 原始解法 | [zerojudge/a002.cpp](zerojudge/a002.cpp) |
+| [簡易加法.cpp](https://syesjohnny.github.io/AC-Archive/#emxug8tjw2rob) | [ZeroJudge a002](https://zerojudge.tw/ShowProblem?problemid=a002) | 已完成 | python | [zerojudge/a002 (2).py](zerojudge/a002%20%282%29.py) |
 | [兩光法師占卜術.cpp](https://syesjohnny.github.io/AC-Archive/#emxuga7563dlm) | [ZeroJudge a003](https://zerojudge.tw/ShowProblem?problemid=a003) | 已完成 | 原始解法 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
 | [文文的求婚.cpp](https://syesjohnny.github.io/AC-Archive/#emxugazz4uy9c) | [ZeroJudge a004](https://zerojudge.tw/ShowProblem?problemid=a004) | 已完成 | 原始解法 | [zerojudge/a004.cpp](zerojudge/a004.cpp) |
 | [Eva 的回家作業.cpp](https://syesjohnny.github.io/AC-Archive/#emxugcbvy7xfy) | [ZeroJudge a005](https://zerojudge.tw/ShowProblem?problemid=a005) | 已完成 | 原始解法 | [zerojudge/a005.cpp](zerojudge/a005.cpp) |
