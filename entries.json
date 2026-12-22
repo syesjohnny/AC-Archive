@@ -337,7 +337,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int t;\n    cin>>t;\n    while(t--){\n        string s;\n        cin>>s;\n        long long p=1;\n        for(char c:s)p*=c-'0';\n        cout<<p<<'\\n';\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "for i in range(int(input())):\n    b=int(input())\n    c=1\n    for j in range(len(str(b))):\n        c*=int(str(b)[j])\n    print(c)"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -345,7 +351,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a149",
       "notes": "",
       "created": 1797689604476,
-      "updated": 1797689604476
+      "updated": 1797921696666
     },
     {
       "id": "emxuhxcltaisg",
