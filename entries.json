@@ -2,6 +2,25 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxymbdc0bgzo",
+      "title": "寶可夢圖鑑.cpp",
+      "filename": "寶可夢圖鑑.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    set<int> poke;\n    for (int i=0;i<n;i++){\n        int x;\n        cin>>x;\n        poke.insert(x);\n    }\n    cout<<poke.size();\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [
+        "set"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=j224",
+      "notes": "用set不重複特性",
+      "created": 1797938759232,
+      "updated": 1797938759232
+    },
+    {
       "id": "emxylxstk4c7c",
       "title": "聽說只有5%的人能通過這題.js",
       "filename": "聽說只有5%的人能通過這題.js",
