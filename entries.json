@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxyp1foj5hjy",
+      "title": "街燈管理員.cpp",
+      "filename": "街燈管理員.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tlong long n;\n    cin>>n;\n    cout<<(long long)sqrt((long double)n);\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k145",
+      "notes": "",
+      "created": 1797943334563,
+      "updated": 1797943334563
+    },
+    {
       "id": "emxyocjdw4oex",
       "title": "次方練習.cpp",
       "filename": "次方練習.cpp",
