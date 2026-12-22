@@ -139,6 +139,7 @@
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | python | [zerojudge/a244 (2).py](zerojudge/a244%20%282%29.py) |
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | 原始解法 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
+| [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | python | [zerojudge/a799 (2).py](zerojudge/a799%20%282%29.py) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | 原始解法 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [00514 - Rails.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8kg5br) | [ZeroJudge c123](https://zerojudge.tw/ShowProblem?problemid=c123) | 已完成 | 原始解法 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [APCS 2017-0304-1秘密差.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk0nx5gnzq) | [ZeroJudge c290](https://zerojudge.tw/ShowProblem?problemid=c290) | 已完成 | 原始解法 | [zerojudge/c290.cpp](zerojudge/c290.cpp) |

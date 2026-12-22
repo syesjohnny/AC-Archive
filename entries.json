@@ -252,7 +252,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long x;\n    cin>>x;\n    cout<<abs(x)<<'\\n';\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "print(abs(int(input())))"
+        }
+      ],
       "review": false,
       "status": "done",
       "tags": [],
@@ -260,7 +266,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a799",
       "notes": "",
       "created": 1797689886721,
-      "updated": 1797689886721
+      "updated": 1797921773274
     },
     {
       "id": "emxui35ahnrgz",
