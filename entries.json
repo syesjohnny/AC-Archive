@@ -2,6 +2,23 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxyppg5mpnof",
+      "title": "圓周率的估算誤差.cpp",
+      "filename": "圓周率的估算誤差.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n;\n    cin>>n;\n    double pi=acos(-1.0);\n    cout<<scientific<<setprecision(2)<<pi-n*sin(pi/n);\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "todo",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k175",
+      "notes": "1.pi=arccos(-1)\n2.scientific<<setprecision(n)<<x 可以變成科學記號",
+      "created": 1797944454922,
+      "updated": 1797944454922
+    },
+    {
       "id": "emxyph0lmblxm",
       "title": "待辦.txt",
       "filename": "待辦.txt",
