@@ -184,7 +184,13 @@
       "lang": "cpp",
       "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    cin>>n;\n    long long x,mx=LLONG_MIN,mn=LLONG_MAX;\n    int pi=1,ni=1;\n    for(int i=1;i<=n;i++){\n        cin>>x;\n        if(x>mx)mx=x,pi=i;\n        if(x<mn)mn=x,ni=i;\n    }\n    cout<<mx<<' '<<pi<<'\\n'<<mn<<' '<<ni<<'\\n';\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "input()\na=list(map(int,input().split()))\nprint(max(a),a.index(max(a))+1)\nprint(min(a),a.index(min(a))+1)"
+        }
+      ],
       "review": true,
       "status": "done",
       "tags": [],
@@ -192,7 +198,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=s207",
       "notes": "LLONG_MIN LLONG_MAX 快速調取正負上限",
       "created": 1797692707386,
-      "updated": 1797774841670
+      "updated": 1797922976730
     },
     {
       "id": "emxujq5us9311",
