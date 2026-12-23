@@ -187,6 +187,7 @@
 | [待辦.txt](https://syesjohnny.github.io/AC-Archive/#emxyph0lmblxm) | — | 未完成 | 原始解法 | [unsorted/待辦.txt](unsorted/%E5%BE%85%E8%BE%A6.txt) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
+| [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
 
 ## 問題與心得
 

@@ -2,6 +2,25 @@
   "version": 3,
   "entries": [
     {
+      "id": "emxzh9eg5oe90",
+      "title": "unnamed2.cpp",
+      "filename": "unnamed2.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    int n;\n    long long k;\n    cin>>n>>k;\n    vector<long long> a(n+1),dp(n+2,0);\n    for(int i=1;i<=n;i++) cin>>a[i];\n    for(int i=n;i>=1;i--){\n        dp[i]=dp[i+1];\n        for(long long m=1,f=k;i+f<=n;m++,f*=m){\n            dp[i]=max(dp[i],m*a[i]+dp[i+f+1]);\n        }\n    }\n    cout<<dp[1];\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "review": false,
+      "status": "done",
+      "tags": [
+        "dp"
+      ],
+      "issues": "",
+      "source": "",
+      "notes": "",
+      "created": 1797990735461,
+      "updated": 1797990735461
+    },
+    {
       "id": "emxyppg5mpnof",
       "title": "圓周率的估算誤差.cpp",
       "filename": "圓周率的估算誤差.cpp",
