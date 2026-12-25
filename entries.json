@@ -8,7 +8,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string a,b,name;\n    getline(cin,a);getline(cin,b);\n    stringstream p(a);\n    while(p>>name){\n    \tcout<<b<<\", \"<<name<<\"\\n\";\n\t}\n}\n",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "name=list(input().split())\nq=input()\nfor a in name:\n    print(f\"{q}, {a}\")"
+        }
+      ],
       "pinned": false,
       "review": true,
       "status": "done",
@@ -17,7 +23,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=b969",
       "notes": "stringstream可以用來分割空格資料",
       "created": 1798195037278,
-      "updated": 1798195055413
+      "updated": 1798195424461
     },
     {
       "id": "eapi51769073267",
