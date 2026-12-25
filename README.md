@@ -421,7 +421,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 **心得**
 
-1.pi=arccos(-1)
+1.```python pi=arccos(-1)```
 2.scientific<<setprecision(n)<<x 可以變成科學記號
 
 ### 小明的次方和(簡單版).cpp
