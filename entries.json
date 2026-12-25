@@ -35,9 +35,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=k175",
-      "notes": "1.$\\pi\\sqrt{x} \\rfloor$\n2.scientific<<setprecision(n)<<x 可以變成科學記號",
+      "notes": "1.$\\pi  = \\rfloor$\n2.scientific<<setprecision(n)<<x 可以變成科學記號",
       "created": 1797944454922,
-      "updated": 1798158484557
+      "updated": 1798158494208
     },
     {
       "id": "emxyph0lmblxm",
