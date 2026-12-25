@@ -2,24 +2,6 @@
   "version": 3,
   "entries": [
     {
-      "id": "eapi51708946836",
-      "title": "矩形之內接三角形面積.cpp",
-      "filename": "矩形之內接三角形面積.cpp",
-      "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long a,b,c;\n    while(cin>>a>>b>>c){\n    \tlong long sum=a+b+c;\n\t    long long ans=round(sqrt(sum*sum-4*a*c));\n\t    cout<<ans<<\"\\n\";\n\t}\n}\n",
-      "solutionName": "原始解法",
-      "solutions": [],
-      "pinned": false,
-      "review": false,
-      "status": "done",
-      "tags": [],
-      "issues": "",
-      "source": "https://zerojudge.tw/ShowProblem?problemid=d199",
-      "notes": "",
-      "created": 1798165441635,
-      "updated": 1798165441635
-    },
-    {
       "id": "emxzh9eg5oe90",
       "title": "unnamed2.cpp",
       "filename": "unnamed2.cpp",
