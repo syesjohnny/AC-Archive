@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51787063204",
+      "title": "接觸不良的空白鍵.cpp",
+      "filename": "接觸不良的空白鍵.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tvector<string> v;\n\twhile(cin>>a){\n\t\tv.push_back(a);\n\t}\n\tfor(int i=0,len=v.size();i<len;i++){\n\t\tcout<<v[i]<<\" \";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f351",
+      "notes": "",
+      "created": 1798202686157,
+      "updated": 1798202686157
+    },
+    {
       "id": "eapi51786494400",
       "title": "新手練習題—陣列.cpp",
       "filename": "新手練習題—陣列.cpp",
