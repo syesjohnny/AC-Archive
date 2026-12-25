@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51782838730",
+      "title": "蝸牛好蟀.cpp",
+      "filename": "蝸牛好蟀.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"Snail is \\\"handsome.\\\"\";\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=i722",
+      "notes": "就跳脫符",
+      "created": 1798200613253,
+      "updated": 1798200613253
+    },
+    {
       "id": "eapi51782639481",
       "title": "月份名稱.cpp",
       "filename": "月份名稱.cpp",

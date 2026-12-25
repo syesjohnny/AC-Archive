@@ -179,6 +179,7 @@
 | [小億老師的幸運數字.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51781915798) | [ZeroJudge g779](https://zerojudge.tw/ShowProblem?problemid=g779) | 已完成 | 原始解法 | [zerojudge/g779.cpp](zerojudge/g779.cpp) |
 | [巨大金莎巧克力金字塔.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51782068101) | [ZeroJudge h213](https://zerojudge.tw/ShowProblem?problemid=h213) | 已完成 | 原始解法 | [zerojudge/h213.cpp](zerojudge/h213.cpp) |
 | [月份名稱.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51782639481) | [ZeroJudge h291](https://zerojudge.tw/ShowProblem?problemid=h291) | 已完成 | 原始解法 | [zerojudge/h291.cpp](zerojudge/h291.cpp) |
+| [蝸牛好蟀.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51782838730) | [ZeroJudge i722](https://zerojudge.tw/ShowProblem?problemid=i722) | 已完成 | 原始解法 | [zerojudge/i722.cpp](zerojudge/i722.cpp) |
 | [A.微積分（calculus）.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | [ZeroJudge i861](https://zerojudge.tw/ShowProblem?problemid=i861) | 已完成 | 原始解法 | [zerojudge/i861.cpp](zerojudge/i861.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | 原始解法 | [zerojudge/j224.cpp](zerojudge/j224.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | python | [zerojudge/j224 (2).py](zerojudge/j224%20%282%29.py) |
@@ -442,6 +443,12 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 **心得**
 
 平方和公式$S_n=\frac{n(n+1)(2n+1)}{6}$
+
+### 蝸牛好蟀.cpp
+
+**心得**
+
+就跳脫符
 
 ### 寶可夢圖鑑.cpp
 
