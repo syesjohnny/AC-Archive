@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51783378964",
+      "title": "文文與她的距離 (楚河漢界篇).cpp",
+      "filename": "文文與她的距離 (楚河漢界篇).cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string a,b;\n    cin>>a>>b;\n    cout<<\"|\"<<a;\n    for(int i=0,n=a.size();i<10-n;i++) cout<<\" \";\n    cout<<\"|\";\n    for(int i=0,n=b.size();i<10-n;i++) cout<<\" \";\n    cout<<b<<\"|\";\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k152",
+      "notes": "",
+      "created": 1798200878445,
+      "updated": 1798200878445
+    },
+    {
       "id": "eapi51783133845",
       "title": "絕交.cpp",
       "filename": "絕交.cpp",
