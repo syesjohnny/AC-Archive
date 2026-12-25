@@ -440,7 +440,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 **心得**
 
-$S_n=1/6 * n(n+1)(2n+1)$
+$S_n=1\times/6 * n(n+1)(2n+1)$
 
 ### 寶可夢圖鑑.cpp
 
