@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51781915798",
+      "title": "小億老師的幸運數字.cpp",
+      "filename": "小億老師的幸運數字.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n    cin>>a>>b;\n    if(a%b){\n    \twhile(a>0){\n    \t\tif(a%10==b){\n    \t\t\tcout<<\"YES\";\n    \t\t\treturn 0;\n\t\t\t}\n\t\t\ta/=10;\n\t\t}\n    \tcout<<\"NO\";\n\t}else{\n\t\tcout<<\"YES\";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=g779",
+      "notes": "",
+      "created": 1798200168364,
+      "updated": 1798200168364
+    },
+    {
       "id": "eapi51781156457",
       "title": "社團點點名.cpp",
       "filename": "社團點點名.cpp",

@@ -176,6 +176,7 @@
 | [Is CIA Today_.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780821671) | [ZeroJudge f925](https://zerojudge.tw/ShowProblem?problemid=f925) | 已完成 | 原始解法 | [zerojudge/f925.cpp](zerojudge/f925.cpp) |
 | [社團點點名.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51781156457) | [ZeroJudge g489](https://zerojudge.tw/ShowProblem?problemid=g489) | 已完成 | 原始解法 | [zerojudge/g489.cpp](zerojudge/g489.cpp) |
 | [聽說只有5%的人能通過這題.js](https://syesjohnny.github.io/AC-Archive/#emxylxstk4c7c) | [ZeroJudge g751](https://zerojudge.tw/ShowProblem?problemid=g751) | 已完成 | 原始解法 | [zerojudge/g751.js](zerojudge/g751.js) |
+| [小億老師的幸運數字.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51781915798) | [ZeroJudge g779](https://zerojudge.tw/ShowProblem?problemid=g779) | 已完成 | 原始解法 | [zerojudge/g779.cpp](zerojudge/g779.cpp) |
 | [A.微積分（calculus）.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | [ZeroJudge i861](https://zerojudge.tw/ShowProblem?problemid=i861) | 已完成 | 原始解法 | [zerojudge/i861.cpp](zerojudge/i861.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | 原始解法 | [zerojudge/j224.cpp](zerojudge/j224.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | python | [zerojudge/j224 (2).py](zerojudge/j224%20%282%29.py) |
