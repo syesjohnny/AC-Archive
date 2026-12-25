@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51767836069",
+      "title": "我不說髒話 (續).cpp",
+      "filename": "我不說髒話 (續).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    for(int i;i<a;i++){\n    \tcout<<i+1<<\". I don't say swear words!\\n\";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b970",
+      "notes": "",
+      "created": 1798193219670,
+      "updated": 1798193219670
+    },
+    {
       "id": "eapi51709704245",
       "title": "矩形之內接三角形面積.cpp",
       "filename": "矩形之內接三角形面積.cpp",
