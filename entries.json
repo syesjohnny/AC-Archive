@@ -19,7 +19,7 @@
       "source": "",
       "notes": "",
       "created": 1797990735461,
-      "updated": 1798158226544
+      "updated": 1798158984521
     },
     {
       "id": "emxyppg5mpnof",
@@ -37,7 +37,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=k175",
       "notes": "1. $\\pi  = \\arccos(-1)$\n2. `scientific<<setprecision(n)<<x` 可以讓浮點數改成科學記號",
       "created": 1797944454922,
-      "updated": 1798158545104
+      "updated": 1798158981953
     },
     {
       "id": "emxyph0lmblxm",
