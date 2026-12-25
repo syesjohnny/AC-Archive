@@ -190,9 +190,9 @@
 | [第四個因數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51774999347) | [ZeroJudge s137](https://zerojudge.tw/ShowProblem?problemid=s137) | 已完成 | 原始解法 | [zerojudge/s137.cpp](zerojudge/s137.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -451,20 +451,50 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 python 這裡寫起來方便多了
 
+### 第四個因數.cpp
+
+**心得**
+
+設 $k=\sqrt{n+1}$
+
+則 $k^2=n+1$
+
+$n=k^2-1=(k-1)(k+1)$
+
+其中 $k-1$ 可以放兩個地方:
+
+1. 假設 $k-1$ 為第 $2$ 個因數，因為 $k^2-1\nmid k$,故不合
+
+2. 假設 $k-1$ 為第 $3$ 個因數
+
+   則 $n$ 的因數可寫成 $1,?,k-1,k+1,?,k^2-1$
+
+   $n$ 有 $6$ 個因數，其中 $6$ 可寫成 $6\times1$ 或 $3\times2$
+
+   因此 $n$ 可寫成 $2$ 種質因數分解 (由因數個數公式反推而來):
+
+      - 假設 $n=a^5$ 因 $(k+1)-(k-1)=2$ 則 $a^3-a^2=2,a$ 無正整數解,不合
+
+      - 假設 $n=a^2\times b$ 則 $n$ 的因數必有 $a^2$ 跟 $b$ 這 $2$ 個,依據大小關係不會出現 $a$ 跟 $a\times b$ 這2個
+
+符合要求的四位最小解 $(a,b)$ 為 $(7,47)$
+
+對應的 $n$ 為 $2303$
+
 ### 找最大值、最小值與其出現的位置.cpp
 
 **心得**
 
 LLONG_MIN LLONG_MAX 快速調取正負上限
 
-### unnamed1.cpp
-
-**心得**
-
-索引一直搞混
-
 ### 最大子陣列總和.cpp
 
 **心得**
 
 第一次學 DP
+
+### unnamed1.cpp
+
+**心得**
+
+索引一直搞混
