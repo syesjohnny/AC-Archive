@@ -209,6 +209,7 @@
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
 | [多項式 - 湊出 a_n.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51779499629) | [ZeroJudge s562](https://zerojudge.tw/ShowProblem?problemid=s562) | 已完成 | 原始解法 | [zerojudge/s562.cpp](zerojudge/s562.cpp) |
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
+| [每日一題WORDLE遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51797623372) | [ZeroJudge t256](https://zerojudge.tw/ShowProblem?problemid=t256) | 已完成 | 原始解法 | [zerojudge/t256.cpp](zerojudge/t256.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
 | [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
@@ -542,6 +543,12 @@ LLONG_MIN LLONG_MAX 快速調取正負上限
 
 跟s562很像
 觀察規律，可以發現二進位有偶數個 $1$ 的是 $+$ 奇數為 $-$
+
+### 每日一題WORDLE遊戲.cpp
+
+**心得**
+
+利用WA提示得到當天答案
 
 ### unnamed1.cpp
 
