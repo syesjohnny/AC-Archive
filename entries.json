@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51782639481",
+      "title": "月份名稱.cpp",
+      "filename": "月份名稱.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string animal[12]={\"January\", \"February\", \"March\", \"April\", \"May\", \"June\",\n                       \"July\", \"August\", \"September\", \"October\", \"November\", \"December\"};\n    int n;\n    cin>>n;\n    cout<<animal[n-1];\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=h291",
+      "notes": "",
+      "created": 1798200514303,
+      "updated": 1798200514303
+    },
+    {
       "id": "eapi51782068101",
       "title": "巨大金莎巧克力金字塔.cpp",
       "filename": "巨大金莎巧克力金字塔.cpp",
