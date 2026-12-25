@@ -10,14 +10,14 @@
       "solutionName": "原始解法",
       "solutions": [],
       "pinned": false,
-      "review": false,
+      "review": true,
       "status": "done",
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=b969",
       "notes": "stringstream可以用來分割空格資料",
       "created": 1798195037278,
-      "updated": 1798195037278
+      "updated": 1798195055413
     },
     {
       "id": "eapi51769073267",
