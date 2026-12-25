@@ -192,6 +192,7 @@
 | [星期幾？.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783714302) | [ZeroJudge l960](https://zerojudge.tw/ShowProblem?problemid=l960) | 已完成 | 原始解法 | [zerojudge/l960.cpp](zerojudge/l960.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
+| [我要變得更強!.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51784198674) | [ZeroJudge o254](https://zerojudge.tw/ShowProblem?problemid=o254) | 已完成 | 原始解法 | [zerojudge/o254.cpp](zerojudge/o254.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | python | [zerojudge/p913 (2).py](zerojudge/p913%20%282%29.py) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |

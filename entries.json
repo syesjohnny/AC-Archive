@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51784198674",
+      "title": "我要變得更強!.cpp",
+      "filename": "我要變得更強!.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b;\n\tcin>>a>>b;\n\tif(a>b){\n\t\tcout<<a;\n\t}else{\n\t\tcout<<b+1;\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=o254",
+      "notes": "",
+      "created": 1798201273578,
+      "updated": 1798201273578
+    },
+    {
       "id": "eapi51783994088",
       "title": "I love Fortnite 1.cpp",
       "filename": "I love Fortnite 1.cpp",
