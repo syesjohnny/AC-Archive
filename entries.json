@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51786494400",
+      "title": "新手練習題—陣列.cpp",
+      "filename": "新手練習題—陣列.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n\tcin>>a;\n\tvector<int> v(a);\n\tfor(int i=0;i<a;i++){\n\t\tcin>>v[i];\n\t}\n\tfor(int i=a;i>0;i--){\n\t\tcout<<v[i-1]<<\" \";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f345",
+      "notes": "",
+      "created": 1798202397494,
+      "updated": 1798202397494
+    },
+    {
       "id": "eapi51785399717",
       "title": "客製金莎巧克力金字塔.cpp",
       "filename": "客製金莎巧克力金字塔.cpp",

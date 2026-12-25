@@ -173,6 +173,7 @@
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
 | [鐵路.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [1. 人力分配.cpp](https://syesjohnny.github.io/AC-Archive/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
+| [新手練習題—陣列.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51786494400) | [ZeroJudge f345](https://zerojudge.tw/ShowProblem?problemid=f345) | 已完成 | 原始解法 | [zerojudge/f345.cpp](zerojudge/f345.cpp) |
 | [我只是個輸出。.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51784342664) | [ZeroJudge f775](https://zerojudge.tw/ShowProblem?problemid=f775) | 已完成 | 原始解法 | [zerojudge/f775.cpp](zerojudge/f775.cpp) |
 | [Is CIA Today_.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780821671) | [ZeroJudge f925](https://zerojudge.tw/ShowProblem?problemid=f925) | 已完成 | 原始解法 | [zerojudge/f925.cpp](zerojudge/f925.cpp) |
 | [社團點點名.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51781156457) | [ZeroJudge g489](https://zerojudge.tw/ShowProblem?problemid=g489) | 已完成 | 原始解法 | [zerojudge/g489.cpp](zerojudge/g489.cpp) |
@@ -205,9 +206,9 @@
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
 | [多項式 - 湊出 a_n.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51779499629) | [ZeroJudge s562](https://zerojudge.tw/ShowProblem?problemid=s562) | 已完成 | 原始解法 | [zerojudge/s562.cpp](zerojudge/s562.cpp) |
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -539,14 +540,14 @@ LLONG_MIN LLONG_MAX 快速調取正負上限
 跟s562很像
 觀察規律，可以發現二進位有偶數個 $1$ 的是 $+$ 奇數為 $-$
 
-### 最大子陣列總和.cpp
-
-**心得**
-
-第一次學 DP
-
 ### unnamed1.cpp
 
 **心得**
 
 索引一直搞混
+
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP
