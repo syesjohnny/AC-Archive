@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51782068101",
+      "title": "巨大金莎巧克力金字塔.cpp",
+      "filename": "巨大金莎巧克力金字塔.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<357389824;\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=h213",
+      "notes": "Sn=1/6 * n(n+1)(2n+1)",
+      "created": 1798200228091,
+      "updated": 1798200228091
+    },
+    {
       "id": "eapi51781915798",
       "title": "小億老師的幸運數字.cpp",
       "filename": "小億老師的幸運數字.cpp",
