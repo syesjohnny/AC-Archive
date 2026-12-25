@@ -172,6 +172,7 @@
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
 | [切牌.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51793122826) | [ZeroJudge f073](https://zerojudge.tw/ShowProblem?problemid=f073) | 已完成 | 原始解法 | [zerojudge/f073.cpp](zerojudge/f073.cpp) |
+| [切牌 (n 行版).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51793870185) | [ZeroJudge f103](https://zerojudge.tw/ShowProblem?problemid=f103) | 已完成 | 原始解法 | [zerojudge/f103.cpp](zerojudge/f103.cpp) |
 | [鐵路.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8nd5w1) | [ZeroJudge f105](https://zerojudge.tw/ShowProblem?problemid=f105) | 已完成 | 原始解法 | [zerojudge/f105.cpp](zerojudge/f105.cpp) |
 | [1. 人力分配.cpp](https://syesjohnny.github.io/AC-Archive/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
 | [新手練習題—陣列.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51786494400) | [ZeroJudge f345](https://zerojudge.tw/ShowProblem?problemid=f345) | 已完成 | 原始解法 | [zerojudge/f345.cpp](zerojudge/f345.cpp) |

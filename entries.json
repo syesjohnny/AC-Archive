@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51793870185",
+      "title": "切牌 (n 行版).cpp",
+      "filename": "切牌 (n 行版).cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n,m;\n    cin>>n>>m;\n    string s[n];\n    for(int i=0;i<n;i++)cin>>s[i];\n    for(int i=m;i<n;i++)cout<<s[i]<<'\\n';\n    for(int i=0;i<m-1;i++)cout<<s[i]<<'\\n';\n    cout<<s[m-1];\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f103",
+      "notes": "",
+      "created": 1798206035479,
+      "updated": 1798206035479
+    },
+    {
       "id": "eapi51793122826",
       "title": "切牌.cpp",
       "filename": "切牌.cpp",
