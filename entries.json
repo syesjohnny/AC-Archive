@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51793122826",
+      "title": "切牌.cpp",
+      "filename": "切牌.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n,m;\n    cin>>n;\n    string s[n];\n    for(int i=0;i<n;i++)cin>>s[i];\n    cin>>m;\n    for(int i=m;i<n;i++)cout<<s[i]<<' ';\n    for(int i=0;i<m-1;i++)cout<<s[i]<<' ';\n    cout<<s[m-1];\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f073",
+      "notes": "",
+      "created": 1798205666582,
+      "updated": 1798205666582
+    },
+    {
       "id": "eapi51787063204",
       "title": "接觸不良的空白鍵.cpp",
       "filename": "接觸不良的空白鍵.cpp",
