@@ -1,0 +1,56 @@
+name: AC-Archive Upload API
+run-name: Upload archive entry
+
+on:
+  workflow_dispatch:
+    inputs:
+      filename:
+        description: "檔名（例如 hello.cpp）"
+        type: string
+        required: true
+      url:
+        description: "原題網址（多個網址用逗號分隔）"
+        type: string
+        required: false
+      tags:
+        description: "標籤（用逗號分隔）"
+        type: string
+        required: false
+      code:
+        description: "程式碼"
+        type: string
+        required: true
+      problem:
+        description: "問題（Markdown / LaTeX）"
+        type: string
+        required: false
+      notes:
+        description: "心得（Markdown / LaTeX）"
+        type: string
+        required: false
+      status:
+        description: "題目狀態"
+        type: choice
+        options:
+          - todo
+          - done
+        default: todo
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    # 與原網站相同，只有儲存庫所有者能新增題目。
+    if: ${{ github.actor == github.repository_owner && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Upload question
+        run: node .github/scripts/upload.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
