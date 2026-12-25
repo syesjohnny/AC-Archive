@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51783714302",
+      "title": "星期幾？.cpp",
+      "filename": "星期幾？.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring days[7]={\n        \"Sunday\",\"Monday\",\"Tuesday\",\"Wednesday\", \n        \"Thursday\",\"Friday\",\"Saturday\"\n    };\n    \n    string s;\n    cin>>s;\n    for(int i=0;i<7;i++){\n        if(s==days[i]){\n            cout<<i;\n            return 0;\n        }\n    }\n    cout<<\"error\";\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=l960",
+      "notes": "",
+      "created": 1798201039388,
+      "updated": 1798201039388
+    },
+    {
       "id": "eapi51783378964",
       "title": "文文與她的距離 (楚河漢界篇).cpp",
       "filename": "文文與她的距離 (楚河漢界篇).cpp",
