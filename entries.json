@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51779499629",
+      "title": "多項式 - 湊出 a_n.cpp",
+      "filename": "多項式 - 湊出 a_n.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    long long n,k,l;\n    cin>>l;\n    for(long long i=0;i<l;i++){\n    \tcin>>n;\n    \tk=0;\n    \twhile(n>0){\n    \t\tn&=(n-1);\n    \t\tk++;\n\t\t}\n        cout<<k<<\"\\n\";\n    }\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=s562",
+      "notes": "很容易注意到因為次方為 $2$ 的冪所以只要把十進位改成二進位算 $1$ 的數量就能得出答案",
+      "created": 1798198929284,
+      "updated": 1798198929284
+    },
+    {
       "id": "eapi51774999347",
       "title": "第四個因數.cpp",
       "filename": "第四個因數.cpp",

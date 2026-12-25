@@ -190,9 +190,10 @@
 | [第四個因數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51774999347) | [ZeroJudge s137](https://zerojudge.tw/ShowProblem?problemid=s137) | 已完成 | 原始解法 | [zerojudge/s137.cpp](zerojudge/s137.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
+| [多項式 - 湊出 a_n.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51779499629) | [ZeroJudge s562](https://zerojudge.tw/ShowProblem?problemid=s562) | 已完成 | 原始解法 | [zerojudge/s562.cpp](zerojudge/s562.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -487,14 +488,20 @@ $n=k^2-1=(k-1)(k+1)$
 
 LLONG_MIN LLONG_MAX 快速調取正負上限
 
-### 最大子陣列總和.cpp
+### 多項式 - 湊出 a_n.cpp
 
 **心得**
 
-第一次學 DP
+很容易注意到因為次方為 $2$ 的冪所以只要把十進位改成二進位算 $1$ 的數量就能得出答案
 
 ### unnamed1.cpp
 
 **心得**
 
 索引一直搞混
+
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP
