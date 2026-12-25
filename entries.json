@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51769073267",
+      "title": "等差數列.cpp",
+      "filename": "等差數列.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long a,b,c;\n    cin>>a>>b>>c;\n    if(c>0){\n    \tfor(long long i=a;i<=b;i+=c){\n    \t\tcout<<i<<\" \";\n\t\t}\n\t}else{\n\t\tfor(long long i=a;i>=b;i+=c){\n    \t\tcout<<i<<\" \";\n\t\t}\n\t}\n\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "一開始沒過\n後來發現公差<0時for迴圈會自己跳出\n還有int範圍太小所以有些結果是錯誤的",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b971",
+      "notes": "",
+      "created": 1798193799262,
+      "updated": 1798193799262
+    },
+    {
       "id": "eapi51767836069",
       "title": "我不說髒話 (續).cpp",
       "filename": "我不說髒話 (續).cpp",
