@@ -15,9 +15,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=h213",
-      "notes": "$S_n=1\\times/6 * n(n+1)(2n+1)$",
+      "notes": "$S_n=1\\times n(n+1)(2n+1)/6$",
       "created": 1798200228091,
-      "updated": 1798200263106
+      "updated": 1798200272305
     },
     {
       "id": "eapi51781915798",
