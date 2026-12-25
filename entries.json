@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51784342664",
+      "title": "我只是個輸出。.cpp",
+      "filename": "我只是個輸出。.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"_xdddd\";\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f775",
+      "notes": "",
+      "created": 1798201345832,
+      "updated": 1798201345832
+    },
+    {
       "id": "eapi51784198674",
       "title": "我要變得更強!.cpp",
       "filename": "我要變得更強!.cpp",
