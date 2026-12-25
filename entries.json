@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51780821671",
+      "title": "Is CIA Today_.cpp",
+      "filename": "Is CIA Today_.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a,b;\n    cin>>a>>b;\n    if(a==6&&b==12){\n    \tcout<<\"Yes\";\n\t}else{\n\t\tcout<<\"No\";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f925",
+      "notes": "",
+      "created": 1798199593680,
+      "updated": 1798199593680
+    },
+    {
       "id": "eapi51780149811",
       "title": "多項式 - 判斷正負.cpp",
       "filename": "多項式 - 判斷正負.cpp",
