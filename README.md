@@ -183,6 +183,7 @@
 | [A.微積分（calculus）.cpp](https://syesjohnny.github.io/AC-Archive/#emxylotqj0m4n) | [ZeroJudge i861](https://zerojudge.tw/ShowProblem?problemid=i861) | 已完成 | 原始解法 | [zerojudge/i861.cpp](zerojudge/i861.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | 原始解法 | [zerojudge/j224.cpp](zerojudge/j224.cpp) |
 | [寶可夢圖鑑.cpp](https://syesjohnny.github.io/AC-Archive/#emxymbdc0bgzo) | [ZeroJudge j224](https://zerojudge.tw/ShowProblem?problemid=j224) | 已完成 | python | [zerojudge/j224 (2).py](zerojudge/j224%20%282%29.py) |
+| [絕交.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783133845) | [ZeroJudge j329](https://zerojudge.tw/ShowProblem?problemid=j329) | 已完成 | 原始解法 | [zerojudge/j329.cpp](zerojudge/j329.cpp) |
 | [中位數.cpp](https://syesjohnny.github.io/AC-Archive/#emxyo8ez8fq9w) | [ZeroJudge k026](https://zerojudge.tw/ShowProblem?problemid=k026) | 已完成 | 原始解法 | [zerojudge/k026.cpp](zerojudge/k026.cpp) |
 | [次方練習.cpp](https://syesjohnny.github.io/AC-Archive/#emxyocjdw4oex) | [ZeroJudge k137](https://zerojudge.tw/ShowProblem?problemid=k137) | 已完成 | 原始解法 | [zerojudge/k137.cpp](zerojudge/k137.cpp) |
 | [街燈管理員.cpp](https://syesjohnny.github.io/AC-Archive/#emxyp1foj5hjy) | [ZeroJudge k145](https://zerojudge.tw/ShowProblem?problemid=k145) | 已完成 | 原始解法 | [zerojudge/k145.cpp](zerojudge/k145.cpp) |
