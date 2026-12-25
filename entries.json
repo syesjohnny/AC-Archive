@@ -15,9 +15,9 @@
       "tags": [],
       "issues": "\n## 解題思路\n\n由題目提到的「安全的函數」以及輸出長度為 64 個字元，很容易注意到 $f(x)$ 為 SHA-256。\n\n設雜湊結果中各段連續 0 的長度為 $s_1,s_2,\\ldots,s_n$。\n\n$$\nQ=\\sum_{i=1}^{n}s_i^2=s_1^2+s_2^2+\\cdots+s_n^2>576\n$$\n\n若直接暴力枚舉字串，在指定位置出現連續 25 個十六進位 0 的機率僅為\n\n$$\n16^{-25}=2^{-100}\n$$\n\n因此極難透過暴力搜尋取得答案。\n\n## 比特幣挖礦原理 🥀\n\nBitcoin 採用雙重 SHA-256，其區塊雜湊值的計算方式為\n\n$$\nH=\\operatorname{SHA256}(\\operatorname{SHA256}(B))\n$$\n\n其中 $B$ 為長度 80 bytes 的區塊標頭，超過題目限制的 50 bytes。\n\n但第一次 SHA-256 的原始結果僅有 32 bytes，因此令\n\n$$\nY=\\operatorname{SHA256}(B)\n$$\n\n便可得到\n\n$$\nf(Y)=\\operatorname{SHA256}(Y)=H\n$$\n\n我們便能利用全球礦工已完成的運算成果。\n\n例如利用 Bitcoin 高度為 `756951` 的區塊（[參考資料](https://crypto.stackexchange.com/questions/110926/what-s-the-smallest-known-sha256-hash-that-was-ever-produced)），其雜湊結果包含一段長度為 24 的連續 0，以及另外兩個獨立的 0，因此安全感為\n\n$$\nQ=24^2+1^2+1^2=578>576\n$$\n\n最後只需將第一次 SHA-256 的結果以原始二進位字元輸出即可\n",
       "source": "https://zerojudge.tw/ShowProblem?problemid=t463",
-      "notes": "這題看到先是驚嚇再是驚喜\n雖然算不上很難",
+      "notes": "這題看到先是驚嚇再是驚喜\n雖然算不上很難但是挺有意思的",
       "created": 1798211305840,
-      "updated": 1798211424049
+      "updated": 1798211432258
     },
     {
       "id": "eapi51797623372",
