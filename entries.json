@@ -20,24 +20,6 @@
       "updated": 1798165441635
     },
     {
-      "id": "eapi51707529199",
-      "title": "矩形之內接三角形面積.cpp",
-      "filename": "矩形之內接三角形面積.cpp",
-      "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long a,b,c;\n    while(cin>>a>>b>>c){\n    \tlong long sum=a+b+c;\n\t    long long ans=round(sqrt(sum*sum-4*a*c));\n\t    cout<<ans<<\"\\n\";\n\t}\n}\n",
-      "solutionName": "原始解法",
-      "solutions": [],
-      "pinned": false,
-      "review": false,
-      "status": "done",
-      "tags": [],
-      "issues": "",
-      "source": "https://zerojudge.tw/ShowProblem?problemid=d199",
-      "notes": "",
-      "created": 1798164784043,
-      "updated": 1798164784043
-    },
-    {
       "id": "emxzh9eg5oe90",
       "title": "unnamed2.cpp",
       "filename": "unnamed2.cpp",
@@ -2042,24 +2024,6 @@
       "updated": 1797683931539
     },
     {
-      "id": "emxudfg96y37j",
-      "title": "串串的強迫症.cpp",
-      "filename": "串串的強迫症.cpp",
-      "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"\\\\I am Chuang Chuang\\\"\\n\\n\\\\He is Diang Diang\\\"\";\n}\n",
-      "solutionName": "原始解法",
-      "solutions": [],
-      "pinned": false,
-      "review": false,
-      "status": "done",
-      "tags": [],
-      "issues": "",
-      "source": "https://judge.tcirc.tw/problem/b004",
-      "notes": "經典跳脫字元",
-      "created": 1797681968394,
-      "updated": 1797683981599
-    },
-    {
       "id": "emxudfg96c91z",
       "title": "伏林的三角地.cpp",
       "filename": "伏林的三角地.cpp",
@@ -2076,6 +2040,24 @@
       "notes": "套long long可防止運算過程溢位",
       "created": 1797681968394,
       "updated": 1797684154750
+    },
+    {
+      "id": "emxudfg96y37j",
+      "title": "串串的強迫症.cpp",
+      "filename": "串串的強迫症.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"\\\\I am Chuang Chuang\\\"\\n\\n\\\\He is Diang Diang\\\"\";\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://judge.tcirc.tw/problem/b004",
+      "notes": "經典跳脫字元",
+      "created": 1797681968394,
+      "updated": 1797683981599
     },
     {
       "id": "emxudfg95bmcd",
