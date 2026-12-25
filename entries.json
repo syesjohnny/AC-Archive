@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51804599641",
+      "title": "零的安全感.cpp",
+      "filename": "零的安全感.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    unsigned char a[]={245,178,9,73,139,250,214,80,235,0,11,25,23,252,17,155,96,30,121,156,24,192,11,110,86,46,113,48,14,209,204,147};\n    for(auto x:a)cout<<x;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=t463",
+      "notes": "",
+      "created": 1798211305840,
+      "updated": 1798211305840
+    },
+    {
       "id": "eapi51797623372",
       "title": "每日一題WORDLE遊戲.cpp",
       "filename": "每日一題WORDLE遊戲.cpp",
