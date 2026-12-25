@@ -21,9 +21,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=b969",
-      "notes": "stringstream可以用來分割空格資料",
+      "notes": "stringstream可以用來分割空格資料\n\n用python依舊更",
       "created": 1798195037278,
-      "updated": 1798195424461
+      "updated": 1798195433939
     },
     {
       "id": "eapi51769073267",
