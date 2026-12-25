@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51771589612",
+      "title": "hello, everyone.cpp",
+      "filename": "hello, everyone.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string a,b,name;\n    getline(cin,a);getline(cin,b);\n    stringstream p(a);\n    while(p>>name){\n    \tcout<<b<<\", \"<<name<<\"\\n\";\n\t}\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b969",
+      "notes": "stringstream可以用來分割空格資料",
+      "created": 1798195037278,
+      "updated": 1798195037278
+    },
+    {
       "id": "eapi51769073267",
       "title": "等差數列.cpp",
       "filename": "等差數列.cpp",

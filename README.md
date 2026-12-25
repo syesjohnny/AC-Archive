@@ -151,6 +151,7 @@
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | python | [zerojudge/b558 (2).py](zerojudge/b558%20%282%29.py) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | 原始解法 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | python | [zerojudge/b964 (2).py](zerojudge/b964%20%282%29.py) |
+| [hello, everyone.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51771589612) | [ZeroJudge b969](https://zerojudge.tw/ShowProblem?problemid=b969) | 已完成 | 原始解法 | [zerojudge/b969.cpp](zerojudge/b969.cpp) |
 | [我不說髒話 (續).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51767836069) | [ZeroJudge b970](https://zerojudge.tw/ShowProblem?problemid=b970) | 已完成 | 原始解法 | [zerojudge/b970.cpp](zerojudge/b970.cpp) |
 | [等差數列.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51769073267) | [ZeroJudge b971](https://zerojudge.tw/ShowProblem?problemid=b971) | 已完成 | 原始解法 | [zerojudge/b971.cpp](zerojudge/b971.cpp) |
 | [00514 - Rails.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8kg5br) | [ZeroJudge c123](https://zerojudge.tw/ShowProblem?problemid=c123) | 已完成 | 原始解法 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
@@ -385,6 +386,12 @@ do while可以保證跑一次
 **心得**
 
 純遞迴公式解
+
+### hello, everyone.cpp
+
+**心得**
+
+stringstream可以用來分割空格資料
 
 ### 等差數列.cpp
 
