@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51785399717",
+      "title": "客製金莎巧克力金字塔.cpp",
+      "filename": "客製金莎巧克力金字塔.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    cin>>n;\n    int a=(2*pow(n,3)+3*pow(n,2)+n)/6;\n    cout<<a;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=h215",
+      "notes": "",
+      "created": 1798201863560,
+      "updated": 1798201863560
+    },
+    {
       "id": "eapi51784342664",
       "title": "我只是個輸出。.cpp",
       "filename": "我只是個輸出。.cpp",
