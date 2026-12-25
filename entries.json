@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51783994088",
+      "title": "I love Fortnite 1.cpp",
+      "filename": "I love Fortnite 1.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n \nint main() {\n    int n;\n    string m[12]={\"Aspect of Combat\",\"Ringmaster Scarr\",\"Night Rose\",\"Aspect of Speed\",\n                  \"Shrouded Striker\",\"Unstoppable\",\"Aspect of Siphon\",\"Infernal Defenses\",\n                  \"The Machinist\",\"Shogun X\",\"Megalo Don\",\"Aspect of Agility\"};\n    while(cin>>n){\n        cout<<m[n%12]<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q859",
+      "notes": "打字比程式難的來了",
+      "created": 1798201176254,
+      "updated": 1798201176254
+    },
+    {
       "id": "eapi51783714302",
       "title": "星期幾？.cpp",
       "filename": "星期幾？.cpp",
