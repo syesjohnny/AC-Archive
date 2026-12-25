@@ -211,9 +211,9 @@
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
 | [每日一題WORDLE遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51797623372) | [ZeroJudge t256](https://zerojudge.tw/ShowProblem?problemid=t256) | 已完成 | 原始解法 | [zerojudge/t256.cpp](zerojudge/t256.cpp) |
 | [零的安全感.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51804599641) | [ZeroJudge t463](https://zerojudge.tw/ShowProblem?problemid=t463) | 已完成 | 原始解法 | [zerojudge/t463.cpp](zerojudge/t463.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -551,14 +551,88 @@ LLONG_MIN LLONG_MAX 快速調取正負上限
 
 利用WA提示得到當天答案
 
-### unnamed1.cpp
+### 零的安全感.cpp
 
-**心得**
+**問題**
 
-索引一直搞混
+## 解題思路
+
+由題目提到的「安全的函數」以及輸出長度為 64 個字元，很容易注意到 $f(x)$ 為 SHA-256。
+
+設雜湊結果中各段連續 0 的長度為 $s_1,s_2,\ldots,s_n$。
+
+$$
+Q=\sum_{i=1}^{n}s_i^2=s_1^2+s_2^2+\cdots+s_n^2>576
+$$
+
+若直接暴力枚舉字串，在指定位置出現連續 25 個十六進位 0 的機率僅為
+
+$$
+16^{-25}=2^{-100}
+$$
+
+因此極難透過暴力搜尋取得答案。
+
+## 比特幣挖礦原理 🥀
+
+Bitcoin 採用雙重 SHA-256，其區塊雜湊值的計算方式為
+
+$$
+H=\operatorname{SHA256}(\operatorname{SHA256}(B))
+$$
+
+其中 $B$ 為長度 80 bytes 的區塊標頭，超過題目限制的 50 bytes。
+
+但第一次 SHA-256 的原始結果僅有 32 bytes，因此令
+
+$$
+Y=\operatorname{SHA256}(B)
+$$
+
+便可得到
+
+$$
+f(Y)=\operatorname{SHA256}(Y)=H
+$$
+
+我們便能利用全球礦工已完成的運算成果。
+
+例如利用 Bitcoin 高度為 `756951` 的區塊（[參考資料](https://crypto.stackexchange.com/questions/110926/what-s-the-smallest-known-sha256-hash-that-was-ever-produced)），其雜湊結果包含一段長度為 24 的連續 0，以及另外兩個獨立的 0，因此安全感為
+
+$$
+Q=24^2+1^2+1^2=578>576
+$$
+
+最後只需將第一次 SHA-256 的結果以原始二進位字元輸出即可。
+
+注意不能輸出十六進位字串，也不能附加換行或空格，否則會改變雜湊結果。
+
+## 參考程式碼
+
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    unsigned char a[]={245,178,9,73,139,250,214,80,235,0,11,25,23,252,17,155,96,30,121,156,24,192,11,110,86,46,113,48,14,209,204,147};
+    for(auto x:a)cout<<x;
+}
+```
+
+## 複雜度分析
+
+- 時間複雜度：$O(1)$ 🗿
+- 空間複雜度：$O(1)$
+
+別人挖礦賺比特幣，我挖礦拿 AC。
 
 ### 最大子陣列總和.cpp
 
 **心得**
 
 第一次學 DP
+
+### unnamed1.cpp
+
+**心得**
+
+索引一直搞混
