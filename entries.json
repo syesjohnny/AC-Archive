@@ -6,7 +6,7 @@
       "title": "我不說髒話 (續).cpp",
       "filename": "我不說髒話 (續).cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    for(int i;i<a;i++){\n    \tcout<<i+1<<\". I don't say swear words!\\n\";\n\t}\n}\n",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a;\n    cin>>a;\n    for(int i=0;i<a;i++){\n    \tcout<<i+1<<\". I don't say swear words!\\n\";\n\t}\n}\n",
       "solutionName": "原始解法",
       "solutions": [],
       "pinned": false,
@@ -17,7 +17,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=b970",
       "notes": "",
       "created": 1798193219670,
-      "updated": 1798193219670
+      "updated": 1798193305679
     },
     {
       "id": "eapi51709704245",
