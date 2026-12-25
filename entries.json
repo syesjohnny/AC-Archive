@@ -15,9 +15,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=h213",
-      "notes": "Sn=1/6 * n(n+1)(2n+1)",
+      "notes": "S_n=1/6 * n(n+1)(2n+1)",
       "created": 1798200228091,
-      "updated": 1798200228091
+      "updated": 1798200240675
     },
     {
       "id": "eapi51781915798",
