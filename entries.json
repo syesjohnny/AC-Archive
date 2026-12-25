@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51781156457",
+      "title": "社團點點名.cpp",
+      "filename": "社團點點名.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int m,n;\n    cin>>m>>n;\n    cout<<m-n;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=g489",
+      "notes": "不明所以的題目，應到-實到=未到",
+      "created": 1798199765386,
+      "updated": 1798199765386
+    },
+    {
       "id": "eapi51780821671",
       "title": "Is CIA Today_.cpp",
       "filename": "Is CIA Today_.cpp",
