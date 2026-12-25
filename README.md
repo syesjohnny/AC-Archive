@@ -26,7 +26,7 @@
 | [電話客服中心.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9oz4y3) | [TCIRC a002](https://judge.tcirc.tw/problem/a002)<br>[ZeroJudge a054](https://zerojudge.tw/ShowProblem?problemid=a054) | 已完成 | python | [tcirc/a002 (2).py](tcirc/a002%20%282%29.py) |
 | [提款卡密碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxufevj3i8oc) | [TCIRC a003](https://judge.tcirc.tw/problem/a003)<br>[ZeroJudge a065](https://zerojudge.tw/ShowProblem?problemid=a065) | 已完成 | 原始解法 | [tcirc/a003.cpp](tcirc/a003.cpp) |
 | [提款卡密碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxufevj3i8oc) | [TCIRC a003](https://judge.tcirc.tw/problem/a003)<br>[ZeroJudge a065](https://zerojudge.tw/ShowProblem?problemid=a065) | 已完成 | python | [tcirc/a003 (2).py](tcirc/a003%20%282%29.py) |
-| [經濟大恐慌.cpp](https://syesjohnny.github.io/AC-Archive/#emxufg7g2noi2) | [TCIRC a004](https://judge.tcirc.tw/problem/a004) | 已完成 | 原始解法 | [tcirc/a004.cpp](tcirc/a004.cpp) |
+| [經濟大恐慌.cpp](https://syesjohnny.github.io/AC-Archive/#emxufg7g2noi2) | [TCIRC a004](https://judge.tcirc.tw/problem/a004)<br>[ZeroJudge b294](https://zerojudge.tw/ShowProblem?problemid=b294) | 已完成 | 原始解法 | [tcirc/a004.cpp](tcirc/a004.cpp) |
 | [獨角蟲進化計算器.cpp](https://syesjohnny.github.io/AC-Archive/#emxufh3rukwqt) | [TCIRC a005](https://judge.tcirc.tw/problem/a005) | 已完成 | 原始解法 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8r3tbz) | [TCIRC a007](https://judge.tcirc.tw/problem/a007) | 已完成 | 原始解法 | [tcirc/a007.cpp](tcirc/a007.cpp) |
 | [盈虧互補.cpp](https://syesjohnny.github.io/AC-Archive/#emxufj0g6oxhk) | [TCIRC a008](https://judge.tcirc.tw/problem/a008) | 已完成 | 原始解法 | [tcirc/a008.cpp](tcirc/a008.cpp) |
@@ -205,9 +205,9 @@
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
 | [多項式 - 湊出 a_n.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51779499629) | [ZeroJudge s562](https://zerojudge.tw/ShowProblem?problemid=s562) | 已完成 | 原始解法 | [zerojudge/s562.cpp](zerojudge/s562.cpp) |
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -539,14 +539,14 @@ LLONG_MIN LLONG_MAX 快速調取正負上限
 跟s562很像
 觀察規律，可以發現二進位有偶數個 $1$ 的是 $+$ 奇數為 $-$
 
-### unnamed1.cpp
-
-**心得**
-
-索引一直搞混
-
 ### 最大子陣列總和.cpp
 
 **心得**
 
 第一次學 DP
+
+### unnamed1.cpp
+
+**心得**
+
+索引一直搞混
