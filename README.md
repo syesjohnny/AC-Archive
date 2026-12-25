@@ -440,7 +440,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 **心得**
 
-$S_n=\frac{n(n+1)(2n+1)/6$
+$S_n=\frac{n(n+1)(2n+1)}{6}$
 
 ### 寶可夢圖鑑.cpp
 
