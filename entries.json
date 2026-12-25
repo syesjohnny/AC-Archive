@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51774999347",
+      "title": "第四個因數.cpp",
+      "filename": "第四個因數.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    cout<<2303;\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=s137",
+      "notes": "",
+      "created": 1798196714906,
+      "updated": 1798196714906
+    },
+    {
       "id": "eapi51771589612",
       "title": "hello, everyone.cpp",
       "filename": "hello, everyone.cpp",
