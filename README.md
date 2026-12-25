@@ -394,7 +394,7 @@ do while可以保證跑一次
 
 stringstream可以用來分割空格資料
 
-用python依舊更
+用python依舊更舒服一點
 
 ### 等差數列.cpp
 
