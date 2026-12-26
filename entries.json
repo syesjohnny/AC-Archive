@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51970027982",
+      "title": "共同的數 - 簡易版.cpp",
+      "filename": "共同的數 - 簡易版.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n,m,l;\n    cin>>n>>m;\n    for(int i=0;i<n;i++){\n    \tset<int> s;\n    \tfor(int j=0;j<m*2;j++){\n    \t\tcin>>l;\n    \t\ts.insert(l);\n\t\t}\n\t\tcout<<m*2-s.size()<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d478",
+      "notes": "set結束",
+      "created": 1798299833672,
+      "updated": 1798299833672
+    },
+    {
       "id": "eapi51969261270",
       "title": "班號.cpp",
       "filename": "班號.cpp",
