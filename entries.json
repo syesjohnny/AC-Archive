@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51957627877",
+      "title": "Hey Jude.cpp",
+      "filename": "Hey Jude.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string a;\n    getline(cin,a);\n    cout<<\"Hey \"<<a;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c185",
+      "notes": "",
+      "created": 1798293442771,
+      "updated": 1798293442771
+    },
+    {
       "id": "eapi51956613370",
       "title": "吞食天地.cpp",
       "filename": "吞食天地.cpp",
