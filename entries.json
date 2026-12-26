@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51969101172",
+      "title": "數字三角形.cpp",
+      "filename": "數字三角形.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a;\n    while(cin>>a&&a!=0){\n\t    for(int i=0;i<a;i++){\n\t    \tfor(int j=0;j<a-i-1;j++){\n\t    \t\tcout<<\"_\";\n\t\t\t}\n\t\t\tfor(int j=0;j<=i;j++){\n\t\t\t\tcout<<\"+\";\n\t\t\t}\n\t\t\tcout<<\"\\n\"; \n\t\t}\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d649",
+      "notes": "",
+      "created": 1798299354854,
+      "updated": 1798299354854
+    },
+    {
       "id": "eapi51968327228",
       "title": "我是優質學生.cpp",
       "filename": "我是優質學生.cpp",
