@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51959241514",
+      "title": "成為出題者.cpp",
+      "filename": "成為出題者.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a;\n    cin>>a;\n    cout<<a*0.3;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c379",
+      "notes": "",
+      "created": 1798294292581,
+      "updated": 1798294292581
+    },
+    {
       "id": "eapi51958996746",
       "title": "加減乘除zerojudge版.cpp",
       "filename": "加減乘除zerojudge版.cpp",
