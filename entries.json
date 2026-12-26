@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51969261270",
+      "title": "班號.cpp",
+      "filename": "班號.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n;\n    while(cin>>n){\n        cout<<\"\\'C\\' can use printf(\\\"%d\\\",n); to show integer like \"<<n<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d559",
+      "notes": "",
+      "created": 1798299460611,
+      "updated": 1798299460611
+    },
+    {
       "id": "eapi51969101172",
       "title": "數字三角形.cpp",
       "filename": "數字三角形.cpp",

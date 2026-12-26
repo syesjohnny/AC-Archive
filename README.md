@@ -179,6 +179,7 @@
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | 原始解法 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | python | [zerojudge/d124 (2).py](zerojudge/d124%20%282%29.py) |
 | [矩形之內接三角形面積.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51709704245) | [ZeroJudge d199](https://zerojudge.tw/ShowProblem?problemid=d199) | 已完成 | 原始解法 | [zerojudge/d199.cpp](zerojudge/d199.cpp) |
+| [班號.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969261270) | [ZeroJudge d559](https://zerojudge.tw/ShowProblem?problemid=d559) | 已完成 | 原始解法 | [zerojudge/d559.cpp](zerojudge/d559.cpp) |
 | [數字三角形.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969101172) | [ZeroJudge d649](https://zerojudge.tw/ShowProblem?problemid=d649) | 已完成 | 原始解法 | [zerojudge/d649.cpp](zerojudge/d649.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
