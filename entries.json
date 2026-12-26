@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51961970450",
+      "title": "Bert的三角形 (3).cpp",
+      "filename": "Bert的三角形 (3).cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a;\n    cin>>a;\n    for(int i;i<a;i++){\n    \tfor(int j=0;j<a-i-1;j++){\n    \t\tcout<<\"_\";\n\t\t}\n\t\tfor(int j=0;j<=i*2;j++){\n\t\t\tcout<<\"*\";\n\t\t}\n\t\tfor(int j=0;j<a-i-1;j++){\n    \t\tcout<<\"_\";\n\t\t}\n\t\tcout<<\"\\n\"; \n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c420",
+      "notes": "",
+      "created": 1798295696083,
+      "updated": 1798295696083
+    },
+    {
       "id": "eapi51961724622",
       "title": "蝸牛老師的點名單.cpp",
       "filename": "蝸牛老師的點名單.cpp",

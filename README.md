@@ -168,6 +168,7 @@
 | [加減乘除zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958996746) | [ZeroJudge c382](https://zerojudge.tw/ShowProblem?problemid=c382) | 已完成 | 原始解法 | [zerojudge/c382.cpp](zerojudge/c382.cpp) |
 | [Bert的三角形 (1).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958653554) | [ZeroJudge c418](https://zerojudge.tw/ShowProblem?problemid=c418) | 已完成 | 原始解法 | [zerojudge/c418.cpp](zerojudge/c418.cpp) |
 | [Bert的三角形 (2).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958504166) | [ZeroJudge c419](https://zerojudge.tw/ShowProblem?problemid=c419) | 已完成 | 原始解法 | [zerojudge/c419.cpp](zerojudge/c419.cpp) |
+| [Bert的三角形 (3).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961970450) | [ZeroJudge c420](https://zerojudge.tw/ShowProblem?problemid=c420) | 已完成 | 原始解法 | [zerojudge/c420.cpp](zerojudge/c420.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | 原始解法 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | python | [zerojudge/c461 (2).py](zerojudge/c461%20%282%29.py) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | 原始解法 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
