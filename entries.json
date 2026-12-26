@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51960041499",
+      "title": "連接詞.cpp",
+      "filename": "連接詞.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    vector<string> k;\n    string a;\n    while(cin>>a){\n    \tk.push_back(a);\n\t}\n\tfor(int i=1,len=k.size();i<len;i++){\n\t\tcout<<k[i];\n\t\tif(i!=len-1){\n\t\t\tcout<<\" \"<<k[0]<<\" \";\n\t\t}\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c659",
+      "notes": "",
+      "created": 1798294696031,
+      "updated": 1798294696031
+    },
+    {
       "id": "eapi51959241514",
       "title": "成為出題者.cpp",
       "filename": "成為出題者.cpp",
