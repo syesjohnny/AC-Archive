@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51961154618",
+      "title": "我是電視迷.cpp",
+      "filename": "我是電視迷.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b;\n    cin>>a>>b;\n    cout<<(b-a+100)%100;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b877",
+      "notes": "經典循環序列",
+      "created": 1798295272892,
+      "updated": 1798295272892
+    },
+    {
       "id": "eapi51960041499",
       "title": "連接詞.cpp",
       "filename": "連接詞.cpp",
