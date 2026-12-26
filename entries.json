@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51967243705",
+      "title": "把單字拼出來.cpp",
+      "filename": "把單字拼出來.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string a;\n    cin>>a;\n    for(int i=0;i<a.size();i++){\n    \tcout<<a[i];\n    \tif(i!=a.size()-1){\n    \t    cout<<\"-\";\t\n\t\t}\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f017",
+      "notes": "",
+      "created": 1798298414545,
+      "updated": 1798298414545
+    },
+    {
       "id": "eapi51966650734",
       "title": "1. 小豪的回家作業 (Homework).cpp",
       "filename": "1. 小豪的回家作業 (Homework).cpp",
