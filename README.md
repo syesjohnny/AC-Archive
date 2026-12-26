@@ -162,6 +162,7 @@
 | [APCS 2017-0304-1秘密差.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk0nx5gnzq) | [ZeroJudge c290](https://zerojudge.tw/ShowProblem?problemid=c290) | 已完成 | python | [zerojudge/c290 (2).py](zerojudge/c290%20%282%29.py) |
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | 原始解法 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | python | [zerojudge/c295 (2).py](zerojudge/c295%20%282%29.py) |
+| [Bert的三角形 (2).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958504166) | [ZeroJudge c419](https://zerojudge.tw/ShowProblem?problemid=c419) | 已完成 | 原始解法 | [zerojudge/c419.cpp](zerojudge/c419.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | 原始解法 | [zerojudge/c461.cpp](zerojudge/c461.cpp) |
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | python | [zerojudge/c461 (2).py](zerojudge/c461%20%282%29.py) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | 原始解法 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
