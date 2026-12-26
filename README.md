@@ -181,6 +181,7 @@
 | [矩形之內接三角形面積.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51709704245) | [ZeroJudge d199](https://zerojudge.tw/ShowProblem?problemid=d199) | 已完成 | 原始解法 | [zerojudge/d199.cpp](zerojudge/d199.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
+| [1. 小豪的回家作業 (Homework).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51966650734) | [ZeroJudge f043](https://zerojudge.tw/ShowProblem?problemid=f043) | 已完成 | 原始解法 | [zerojudge/f043.cpp](zerojudge/f043.cpp) |
 | [三路縱隊.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51965156700) | [ZeroJudge f047](https://zerojudge.tw/ShowProblem?problemid=f047) | 已完成 | 原始解法 | [zerojudge/f047.cpp](zerojudge/f047.cpp) |
 | [切牌.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51793122826) | [ZeroJudge f073](https://zerojudge.tw/ShowProblem?problemid=f073) | 已完成 | 原始解法 | [zerojudge/f073.cpp](zerojudge/f073.cpp) |
 | [切牌 (n 行版).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51793870185) | [ZeroJudge f103](https://zerojudge.tw/ShowProblem?problemid=f103) | 已完成 | 原始解法 | [zerojudge/f103.cpp](zerojudge/f103.cpp) |

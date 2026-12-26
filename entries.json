@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51966650734",
+      "title": "1. 小豪的回家作業 (Homework).cpp",
+      "filename": "1. 小豪的回家作業 (Homework).cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int a,b;\n    cin>>a>>b;\n    if(a==b)b-=3;\n\tif(a-b>b){\n\t\tcout<<b<<\"+\"<<a-b<<\"=\"<<a;\n\t}else{\n\t\tcout<<a-b<<\"+\"<<b<<\"=\"<<a;\n\t}\n    \n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f043",
+      "notes": "",
+      "created": 1798298117510,
+      "updated": 1798298117510
+    },
+    {
       "id": "eapi51965156700",
       "title": "三路縱隊.cpp",
       "filename": "三路縱隊.cpp",
