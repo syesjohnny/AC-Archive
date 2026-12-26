@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51961724622",
+      "title": "蝸牛老師的點名單.cpp",
+      "filename": "蝸牛老師的點名單.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n\tios::sync_with_stdio(0);\n\tcin.tie(0);\n\tstring a;\n    while(cin>>a){\n    \tcout<<a<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c186",
+      "notes": "",
+      "created": 1798295567765,
+      "updated": 1798295567765
+    },
+    {
       "id": "eapi51961154618",
       "title": "我是電視迷.cpp",
       "filename": "我是電視迷.cpp",
