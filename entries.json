@@ -2417,10 +2417,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://judge.tcirc.tw/problem/a032",
+      "source": "https://judge.tcirc.tw/problem/a032,https://zerojudge.tw/ShowProblem?problemid=d461",
       "notes": "經典單淘汰制 n-1 秒殺",
       "created": 1797681968404,
-      "updated": 1797683665003
+      "updated": 1798294771521
     },
     {
       "id": "emxudfg9fkm6o",
