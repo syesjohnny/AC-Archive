@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51968327228",
+      "title": "我是優質學生.cpp",
+      "filename": "我是優質學生.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int id;\n    cin>>id;\n    bool prime=true;\n    for (int i=2;i*i<=id;i++){\n        if (id%i==0){\n            prime=false;\n            break;\n        }\n    }\n    cout<<(prime?\"yes\":\"no\");\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=e484",
+      "notes": "",
+      "created": 1798298987969,
+      "updated": 1798298987969
+    },
+    {
       "id": "eapi51967243705",
       "title": "把單字拼出來.cpp",
       "filename": "把單字拼出來.cpp",
