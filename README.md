@@ -144,6 +144,7 @@
 | [明明愛明明](https://syesjohnny.github.io/AC-Archive/#emxui26oaryd4) | [ZeroJudge a224](https://zerojudge.tw/ShowProblem?problemid=a224) | 未完成 | 原始解法 | [zerojudge/a224.txt](zerojudge/a224.txt) |
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | 原始解法 | [zerojudge/a244.cpp](zerojudge/a244.cpp) |
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | python | [zerojudge/a244 (2).py](zerojudge/a244%20%282%29.py) |
+| [吞食天地.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51956613370) | [ZeroJudge a693](https://zerojudge.tw/ShowProblem?problemid=a693) | 已完成 | 原始解法 | [zerojudge/a693.cpp](zerojudge/a693.cpp) |
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | 原始解法 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | python | [zerojudge/a799 (2).py](zerojudge/a799%20%282%29.py) |
@@ -211,9 +212,9 @@
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
 | [每日一題WORDLE遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51797623372) | [ZeroJudge t256](https://zerojudge.tw/ShowProblem?problemid=t256) | 已完成 | 原始解法 | [zerojudge/t256.cpp](zerojudge/t256.cpp) |
 | [零的安全感.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51804599641) | [ZeroJudge t463](https://zerojudge.tw/ShowProblem?problemid=t463) | 已完成 | 原始解法 | [zerojudge/t463.cpp](zerojudge/t463.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -397,6 +398,16 @@ stoi 等價 python int()
 **心得**
 
 do while可以保證跑一次
+
+### 吞食天地.cpp
+
+**心得**
+
+利用前綴和原理
+跟等差級數找出第 $n$ 項很像 ($a_n = S_n - S_{n-1}$)
+建表時間複雜度 $O(n)$
+查表時間複雜度 $O(m)$
+總共 $O(n+m)$
 
 ### 10041 - Vito's family.cpp
 
@@ -610,14 +621,14 @@ $$
 這題看到先是驚嚇再是驚喜
 雖然算不上很難但是挺有意思的
 
-### 最大子陣列總和.cpp
-
-**心得**
-
-第一次學 DP
-
 ### unnamed1.cpp
 
 **心得**
 
 索引一直搞混
+
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP

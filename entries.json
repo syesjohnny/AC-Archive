@@ -2,6 +2,26 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51956613370",
+      "title": "吞食天地.cpp",
+      "filename": "吞食天地.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long n,m,s,k=0;\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n    while(cin>>n>>m){\n\t    vector<long long> a(n+1);\n\t    a[0]=0;\n\t    s=0;\n\t\tfor(int i=0;i<n;i++){\n\t\t\tcin>>k;\n\t\t\ts+=k;\n\t\t\ta[i+1]=s;\n\t\t}\n\t\tlong long o,p;\n\t\tfor(int i=0;i<m;i++){\n\t\t\tcin>>o>>p;\n\t\t\tcout<<a[p]-a[o-1]<<\"\\n\";\n\t\t}\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [
+        "前綴和"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a693",
+      "notes": "利用前綴和原理\n跟等差級數找出第 $n$ 項很像 ($a_n = S_n - S_{n-1}$)\n建表時間複雜度 $O(n)$\n查表時間複雜度 $O(m)$\n總共 $O(n+m)$",
+      "created": 1798292888465,
+      "updated": 1798292888465
+    },
+    {
       "id": "eapi51804599641",
       "title": "零的安全感.cpp",
       "filename": "零的安全感.cpp",
