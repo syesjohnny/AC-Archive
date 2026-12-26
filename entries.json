@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi51958996746",
+      "title": "加減乘除zerojudge版.cpp",
+      "filename": "加減乘除zerojudge版.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main()\n{\n  int a, b;\n  char c;\n  cin>>a>>c>>b;\n  if(c=='+')\n    cout<<a+b;\n  else if(c=='-')\n    cout<<a-b;\n  else if(c=='*')\n    cout<<a*b;\n  else\n    cout<<a/b;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c382",
+      "notes": "",
+      "created": 1798294154456,
+      "updated": 1798294154456
+    },
+    {
       "id": "eapi51958653554",
       "title": "Bert的三角形 (1).cpp",
       "filename": "Bert的三角形 (1).cpp",
