@@ -1443,9 +1443,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a216",
-      "notes": "",
+      "notes": "$$ \\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6} $$\n",
       "created": 1797689717666,
-      "updated": 1797921723706
+      "updated": 1798331999183
     },
     {
       "id": "emxui0lw3zi15",
