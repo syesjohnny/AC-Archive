@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52089401876",
+      "title": "12149 - Feynman.cpp",
+      "filename": "12149 - Feynman.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int a;\n    while(cin>>a&&a!=0){\n    \tcout<<a*(a+1)*(2*a+1)/6<<\"\\n\";\t\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a111",
+      "notes": "",
+      "created": 1798364380975,
+      "updated": 1798364380975
+    },
+    {
       "id": "eapi52088702051",
       "title": "00494 - Kindergarten Counting Game.cpp",
       "filename": "00494 - Kindergarten Counting Game.cpp",

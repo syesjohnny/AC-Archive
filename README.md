@@ -132,6 +132,7 @@
 | [麥哲倫的陰謀.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhpo7624cs) | [ZeroJudge a095](https://zerojudge.tw/ShowProblem?problemid=a095) | 已完成 | python | [zerojudge/a095 (2).py](zerojudge/a095%20%282%29.py) |
 | [排序.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhrj9uh7sh) | [ZeroJudge a104](https://zerojudge.tw/ShowProblem?problemid=a104) | 已完成 | 原始解法 | [zerojudge/a104.cpp](zerojudge/a104.cpp) |
 | [排序.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhrj9uh7sh) | [ZeroJudge a104](https://zerojudge.tw/ShowProblem?problemid=a104) | 已完成 | python | [zerojudge/a104 (2).py](zerojudge/a104%20%282%29.py) |
+| [12149 - Feynman.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52089401876) | [ZeroJudge a111](https://zerojudge.tw/ShowProblem?problemid=a111) | 已完成 | 原始解法 | [zerojudge/a111.cpp](zerojudge/a111.cpp) |
 | [質數又來囉.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhsdeonk13) | [ZeroJudge a121](https://zerojudge.tw/ShowProblem?problemid=a121) | 未完成 | 原始解法 | [zerojudge/a121.txt](zerojudge/a121.txt) |
 | [Print it all.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhut03hpvj) | [ZeroJudge a147](https://zerojudge.tw/ShowProblem?problemid=a147) | 已完成 | 原始解法 | [zerojudge/a147.cpp](zerojudge/a147.cpp) |
 | [Print it all.cpp](https://syesjohnny.github.io/AC-Archive/#emxuhut03hpvj) | [ZeroJudge a147](https://zerojudge.tw/ShowProblem?problemid=a147) | 已完成 | python | [zerojudge/a147 (2).py](zerojudge/a147%20%282%29.py) |
