@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52040391221",
+      "title": "我愛偶數 (之偶數殺手).cpp",
+      "filename": "我愛偶數 (之偶數殺手).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int n,x;\n    cin>>n;\n    queue<int> q;\n    for(int i=0;i<n;++i){\n        cin>>x;\n        q.push(x);\n    }\n    while(q.size()>1){\n        x=q.front();\n        q.pop();\n        if(x%2==0){\n            q.pop();\n        }\n        q.push(x);\n    }\n    cout<<q.front();\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=n763",
+      "notes": "",
+      "created": 1798336213946,
+      "updated": 1798336213946
+    },
+    {
       "id": "eapi52040159866",
       "title": "盈虧互補 zerojudge版.cpp",
       "filename": "盈虧互補 zerojudge版.cpp",
