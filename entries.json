@@ -53,14 +53,13 @@
       "review": false,
       "status": "done",
       "tags": [
-        "字串",
         "跳脫符號"
       ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d559",
       "notes": "",
       "created": 1798299460611,
-      "updated": 1798331456212
+      "updated": 1798331539830
     },
     {
       "id": "eapi51969101172",
@@ -73,15 +72,12 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [
-        "字串",
-        "迴圈"
-      ],
+      "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d649",
       "notes": "",
       "created": 1798299354854,
-      "updated": 1798331484093
+      "updated": 1798331536493
     },
     {
       "id": "eapi51968327228",
