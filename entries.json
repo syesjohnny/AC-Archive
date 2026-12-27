@@ -3096,7 +3096,7 @@
     },
     {
       "id": "emxudfg8uzxgc",
-      "title": "三人行必有我師.cpp",
+      "title": "三人行必有我師 (1 行版) -.cpp",
       "filename": "三人行必有我師.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\tcin>>a>>b>>c;\n\tcout<<max({a, b, c});\n}\n",
@@ -3110,7 +3110,7 @@
       "source": "https://judge.tcirc.tw/problem/a021,https://zerojudge.tw/ShowProblem?problemid=d065",
       "notes": "max裡要套大括號",
       "created": 1797681968382,
-      "updated": 1798332774895
+      "updated": 1798332829203
     },
     {
       "id": "emxudfg8t8fnx",
