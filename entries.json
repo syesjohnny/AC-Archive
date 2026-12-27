@@ -997,12 +997,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=b558",
       "notes": "純遞迴公式解",
       "created": 1797936077954,
-      "updated": 1797936233204
+      "updated": 1798331385954
     },
     {
       "id": "emxx9n84qtboe",
@@ -1669,12 +1671,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a044",
       "notes": "純遞迴通式",
       "created": 1797688486254,
-      "updated": 1797688494813
+      "updated": 1798331382987
     },
     {
       "id": "emxuh9fdr7fo7",
@@ -1687,12 +1691,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a042",
       "notes": "純遞迴通式",
       "created": 1797688405792,
-      "updated": 1797688414839
+      "updated": 1798331380075
     },
     {
       "id": "emxuh6dvu02ai",
