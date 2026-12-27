@@ -3107,10 +3107,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://judge.tcirc.tw/problem/a021",
+      "source": "https://judge.tcirc.tw/problem/a021,https://zerojudge.tw/ShowProblem?problemid=d065",
       "notes": "max裡要套大括號",
       "created": 1797681968382,
-      "updated": 1797684478416
+      "updated": 1798332774895
     },
     {
       "id": "emxudfg8t8fnx",
