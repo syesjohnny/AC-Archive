@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52033785931",
+      "title": "盈數、虧數和完全數.cpp",
+      "filename": "盈數、虧數和完全數.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a,k=0;\n    cin>>a;\n\tfor(int i=1;i<a;i++){\n      if(a%i==0){\n        k+=i;\n      }\n    }\n    if(a<k){\n    \tcout<<\"盈數\";\n\t}else if(a>k){\n\t\tcout<<\"虧數\";\n\t}else{\n\t\tcout<<\"完全數\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d010",
+      "notes": "",
+      "created": 1798332524891,
+      "updated": 1798332524891
+    },
+    {
       "id": "eapi52031068270",
       "title": "K-I-S-S-I-N-G (一行版).cpp",
       "filename": "K-I-S-S-I-N-G (一行版).cpp",
