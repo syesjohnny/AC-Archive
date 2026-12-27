@@ -1353,9 +1353,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=c636",
-      "notes": "套一個+12取模",
+      "notes": "套一個+12取負數餘",
       "created": 1797690081745,
-      "updated": 1798331938118
+      "updated": 1798331943113
     },
     {
       "id": "emxui562p6640",
