@@ -8,7 +8,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int n;\n    while(cin>>n){\n        for(int i=0;i<(1<<n);i++){\n            for(int j=n-1;j>=0;j--){\n                cout<<((i>>j)&1);\n            }\n            cout<<\"\\n\";\n        }\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "python",
+          "lang": "python",
+          "code": "import sys\nfor n in sys.stdin:\n    n=int(n)\n    for i in range(1<<n):\n        print(f\"{i:0{n}b}\")"
+        }
+      ],
       "pinned": false,
       "review": false,
       "status": "done",
@@ -17,7 +23,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=d471",
       "notes": "",
       "created": 1798382243318,
-      "updated": 1798382243318
+      "updated": 1798382421606
     },
     {
       "id": "eapi52123246515",
