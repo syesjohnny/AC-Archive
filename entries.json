@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52088702051",
+      "title": "00494 - Kindergarten Counting Game.cpp",
+      "filename": "00494 - Kindergarten Counting Game.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){\n    string s;\n    while(getline(cin,s)){\n        int ans=0;\n        for(int i=0;i<s.size();i++){\n            if(isalpha(s[i])&&(i==0||!isalpha(s[i-1]))){\n                ans++;\n            }\n        }\n        cout<<ans<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a011",
+      "notes": "",
+      "created": 1798363996694,
+      "updated": 1798363996694
+    },
+    {
       "id": "eapi52088333526",
       "title": "10055 - Hashmat the Brave Warrior.cpp",
       "filename": "10055 - Hashmat the Brave Warrior.cpp",
