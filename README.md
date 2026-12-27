@@ -29,7 +29,7 @@
 | [經濟大恐慌.cpp](https://syesjohnny.github.io/AC-Archive/#emxufg7g2noi2) | [TCIRC a004](https://judge.tcirc.tw/problem/a004)<br>[ZeroJudge b294](https://zerojudge.tw/ShowProblem?problemid=b294) | 已完成 | 原始解法 | [tcirc/a004.cpp](tcirc/a004.cpp) |
 | [獨角蟲進化計算器.cpp](https://syesjohnny.github.io/AC-Archive/#emxufh3rukwqt) | [TCIRC a005](https://judge.tcirc.tw/problem/a005)<br>[ZeroJudge b860](https://zerojudge.tw/ShowProblem?problemid=b860) | 已完成 | 原始解法 | [tcirc/a005.cpp](tcirc/a005.cpp) |
 | [K-I-S-S-I-N-G.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8r3tbz) | [TCIRC a007](https://judge.tcirc.tw/problem/a007)<br>[ZeroJudge b968](https://zerojudge.tw/ShowProblem?problemid=b968) | 已完成 | 原始解法 | [tcirc/a007.cpp](tcirc/a007.cpp) |
-| [盈虧互補.cpp](https://syesjohnny.github.io/AC-Archive/#emxufj0g6oxhk) | [TCIRC a008](https://judge.tcirc.tw/problem/a008)<br>[ZeroJudge c184](https://zerojudge.tw/ShowProblem?problemid=c184) | 已完成 | 原始解法 | [tcirc/a008.cpp](tcirc/a008.cpp) |
+| [盈虧互補.cpp](https://syesjohnny.github.io/AC-Archive/#emxufj0g6oxhk) | [TCIRC a008](https://judge.tcirc.tw/problem/a008) | 已完成 | 原始解法 | [tcirc/a008.cpp](tcirc/a008.cpp) |
 | [沒有手機的下課時間.cpp](https://syesjohnny.github.io/AC-Archive/#emxufkgi0mrya) | [TCIRC a009](https://judge.tcirc.tw/problem/a009)<br>[ZeroJudge c276](https://zerojudge.tw/ShowProblem?problemid=c276) | 已完成（需要複習） | 原始解法 | [tcirc/a009.cpp](tcirc/a009.cpp) |
 | [加減乘除.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg95bmcd) | [TCIRC a011](https://judge.tcirc.tw/problem/a011) | 已完成 | 原始解法 | [tcirc/a011.cpp](tcirc/a011.cpp) |
 | [Johnny B. Goode.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8qtisu) | [TCIRC a012](https://judge.tcirc.tw/problem/a012) | 已完成（需要複習） | 原始解法 | [tcirc/a012.cpp](tcirc/a012.cpp) |
