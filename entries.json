@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52041523165",
+      "title": "1. 數字遊戲.cpp",
+      "filename": "1. 數字遊戲.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tset<int> s;\n\tint a=3,b;\n\twhile(a--){\n\t\tcin>>b;\n\t\ts.insert(b);\n\t}\n\tcout<<4-s.size()<<\" \";\n\tfor(auto i=s.rbegin();i!=s.rend();++i) {\n        cout<<*i<<\" \";\n    }\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=i399",
+      "notes": "",
+      "created": 1798336890098,
+      "updated": 1798336890098
+    },
+    {
       "id": "eapi52040886359",
       "title": "我愛偶數 (之偶數大道).cpp",
       "filename": "我愛偶數 (之偶數大道).cpp",
