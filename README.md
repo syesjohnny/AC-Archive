@@ -506,6 +506,12 @@ stringstream可以用來分割空格資料
 
 Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設的整數轉字串長度限制。
 
+### 0 與 1 的遊戲.cpp
+
+**心得**
+
+python這直接用fstring二進位ㄐㄧㄡ
+
 ### 共同的數 - 簡易版.cpp
 
 **心得**
