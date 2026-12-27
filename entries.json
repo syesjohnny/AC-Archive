@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52034466480",
+      "title": "三人行必有我師.cpp",
+      "filename": "三人行必有我師.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\tcin>>a>>b>>c;\n\tcout<<max({a, b, c});\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k200",
+      "notes": "",
+      "created": 1798332890845,
+      "updated": 1798332890845
+    },
+    {
       "id": "eapi52033785931",
       "title": "盈數、虧數和完全數.cpp",
       "filename": "盈數、虧數和完全數.cpp",

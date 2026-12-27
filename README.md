@@ -214,6 +214,7 @@
 | [街燈管理員.cpp](https://syesjohnny.github.io/AC-Archive/#emxyp1foj5hjy) | [ZeroJudge k145](https://zerojudge.tw/ShowProblem?problemid=k145) | 已完成 | 原始解法 | [zerojudge/k145.cpp](zerojudge/k145.cpp) |
 | [文文與她的距離 (楚河漢界篇).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783378964) | [ZeroJudge k152](https://zerojudge.tw/ShowProblem?problemid=k152) | 已完成 | 原始解法 | [zerojudge/k152.cpp](zerojudge/k152.cpp) |
 | [圓周率的估算誤差.cpp](https://syesjohnny.github.io/AC-Archive/#emxyppg5mpnof) | [ZeroJudge k175](https://zerojudge.tw/ShowProblem?problemid=k175) | 已完成 | 原始解法 | [zerojudge/k175.cpp](zerojudge/k175.cpp) |
+| [三人行必有我師.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52034466480) | [ZeroJudge k200](https://zerojudge.tw/ShowProblem?problemid=k200) | 已完成 | 原始解法 | [zerojudge/k200.cpp](zerojudge/k200.cpp) |
 | [星期幾？.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783714302) | [ZeroJudge l960](https://zerojudge.tw/ShowProblem?problemid=l960) | 已完成 | 原始解法 | [zerojudge/l960.cpp](zerojudge/l960.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | 原始解法 | [zerojudge/n368.cpp](zerojudge/n368.cpp) |
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
@@ -230,9 +231,9 @@
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
 | [每日一題WORDLE遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51797623372) | [ZeroJudge t256](https://zerojudge.tw/ShowProblem?problemid=t256) | 已完成 | 原始解法 | [zerojudge/t256.cpp](zerojudge/t256.cpp) |
 | [零的安全感.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51804599641) | [ZeroJudge t463](https://zerojudge.tw/ShowProblem?problemid=t463) | 已完成 | 原始解法 | [zerojudge/t463.cpp](zerojudge/t463.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -659,14 +660,14 @@ $$
 這題看到先是驚嚇再是驚喜
 雖然算不上很難但是挺有意思的
 
-### 最大子陣列總和.cpp
-
-**心得**
-
-第一次學 DP
-
 ### unnamed1.cpp
 
 **心得**
 
 索引一直搞混
+
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP
