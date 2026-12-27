@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52123001746",
+      "title": "態度之重要的證明.cpp",
+      "filename": "態度之重要的證明.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    string s;\n    while(cin>>s&&s!=\"0\"){\n        int sum=0;\n        bool b=true;\n        for(char c:s){\n            if(c>='a'&&c<='z'){\n                sum+=c-'a'+1;\n            }\n            else if(c>='A'&&c<='Z'){\n                sum+=c-'A'+1;\n            }\n            else{\n                b=false;\n                break;\n            }\n        }\n        if(b) cout<<sum<<\"\\n\";\n        else cout<<\"Fail\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d086",
+      "notes": "",
+      "created": 1798381803210,
+      "updated": 1798381803210
+    },
+    {
       "id": "eapi52122335034",
       "title": "東東爬階梯.cpp",
       "filename": "東東爬階梯.cpp",
