@@ -621,12 +621,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=h213",
       "notes": "平方和公式$S_n=\\frac{n(n+1)(2n+1)}{6}$",
       "created": 1798200228091,
-      "updated": 1798200335552
+      "updated": 1798331698517
     },
     {
       "id": "eapi51781915798",
