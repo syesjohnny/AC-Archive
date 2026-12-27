@@ -63,7 +63,7 @@
 | [我也愛偶數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg986518) | [TCIRC a036](https://judge.tcirc.tw/problem/a036)<br>[ZeroJudge d490](https://zerojudge.tw/ShowProblem?problemid=d490) | 已完成 | 原始解法 | [tcirc/a036.cpp](tcirc/a036.cpp) |
 | [我也愛偶數 (swap 版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg97ocrr) | [TCIRC a037](https://judge.tcirc.tw/problem/a037) | 已完成 | 原始解法 | [tcirc/a037.cpp](tcirc/a037.cpp) |
 | [我不說髒話.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg99zg77) | [TCIRC a038](https://judge.tcirc.tw/problem/a038)<br>[ZeroJudge d498](https://zerojudge.tw/ShowProblem?problemid=d498) | 已完成 | 原始解法 | [tcirc/a038.cpp](tcirc/a038.cpp) |
-| [小明的作業.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8voupj) | [TCIRC a039](https://judge.tcirc.tw/problem/a039) | 已完成 | 原始解法 | [tcirc/a039.cpp](tcirc/a039.cpp) |
+| [小明的作業.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8voupj) | [TCIRC a039](https://judge.tcirc.tw/problem/a039)<br>[ZeroJudge d511](https://zerojudge.tw/ShowProblem?problemid=d511) | 已完成 | 原始解法 | [tcirc/a039.cpp](tcirc/a039.cpp) |
 | [文文的求婚 (三).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8z01ln) | [TCIRC a040](https://judge.tcirc.tw/problem/a040)<br>[ZeroJudge d532](https://zerojudge.tw/ShowProblem?problemid=d532) | 已完成 | 原始解法 | [tcirc/a040.cpp](tcirc/a040.cpp) |
 | [奇怪的老闆.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9cm1y3) | [TCIRC a041](https://judge.tcirc.tw/problem/a041) | 未完成 | 原始解法 | [tcirc/a041.cpp](tcirc/a041.cpp) |
 | [買鉛筆.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9j0y2y) | [TCIRC a042](https://judge.tcirc.tw/problem/a042)<br>[ZeroJudge d827](https://zerojudge.tw/ShowProblem?problemid=d827) | 已完成 | 原始解法 | [tcirc/a042.cpp](tcirc/a042.cpp) |
