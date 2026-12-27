@@ -100,6 +100,7 @@
 | [Eva 的回家作業.cpp](https://syesjohnny.github.io/AC-Archive/#emxugcbvy7xfy) | [ZeroJudge a005](https://zerojudge.tw/ShowProblem?problemid=a005) | 已完成 | 原始解法 | [zerojudge/a005.cpp](zerojudge/a005.cpp) |
 | [一元二次方程式.cpp](https://syesjohnny.github.io/AC-Archive/#emxugds4d6w24) | [ZeroJudge a006](https://zerojudge.tw/ShowProblem?problemid=a006) | 已完成 | 原始解法 | [zerojudge/a006.cpp](zerojudge/a006.cpp) |
 | [一元二次方程式.cpp](https://syesjohnny.github.io/AC-Archive/#emxugds4d6w24) | [ZeroJudge a006](https://zerojudge.tw/ShowProblem?problemid=a006) | 已完成 | python | [zerojudge/a006 (2).py](zerojudge/a006%20%282%29.py) |
+| [判斷質數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52107736973) | [ZeroJudge a007](https://zerojudge.tw/ShowProblem?problemid=a007) | 已完成 | 原始解法 | [zerojudge/a007.cpp](zerojudge/a007.cpp) |
 | [解碼器.cpp](https://syesjohnny.github.io/AC-Archive/#emxugg2vtfpt7) | [ZeroJudge a009](https://zerojudge.tw/ShowProblem?problemid=a009) | 已完成 | 原始解法 | [zerojudge/a009.cpp](zerojudge/a009.cpp) |
 | [解碼器.cpp](https://syesjohnny.github.io/AC-Archive/#emxugg2vtfpt7) | [ZeroJudge a009](https://zerojudge.tw/ShowProblem?problemid=a009) | 已完成 | python | [zerojudge/a009 (2).py](zerojudge/a009%20%282%29.py) |
 | [因數分解.cpp](https://syesjohnny.github.io/AC-Archive/#emxughi9j5wte) | [ZeroJudge a010](https://zerojudge.tw/ShowProblem?problemid=a010) | 已完成 | 原始解法 | [zerojudge/a010.cpp](zerojudge/a010.cpp) |
@@ -404,6 +405,12 @@ stoi 等價 python int()
 **心得**
 
 因為數列硬要求4個直接硬爆
+
+### 判斷質數.cpp
+
+**心得**
+
+原本直接開大表結果忘了會記憶體爆炸
 
 ### 平面圓形切割.cpp
 

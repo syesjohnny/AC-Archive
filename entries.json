@@ -2,6 +2,26 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52107736973",
+      "title": "判斷質數.cpp",
+      "filename": "判斷質數.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    ios::sync_with_stdio(0);\n    cin.tie(0);\n\n    bool p[46341];\n    fill(p,p+46341,true);\n    p[0]=false;\n    p[1]=false;\n    vector<int> prime;\n    for(int i=2;i<=46340;i++){\n        if(p[i]){\n            prime.push_back(i);\n\n            if(i*i<=46340){\n                for(int j=i*i;j<=46340;j+=i){\n                    p[j]=false;\n                }\n            }\n        }\n    }\n\n    int a;\n    while(cin>>a){\n        bool ans=true;\n        for(int i:prime){\n            if(i*i>a) break;\n            if(a%i==0){\n                ans=false;\n                break;\n            }\n        }\n\n        cout<<(ans?\"質數\":\"非質數\")<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [
+        "質數 建表"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a007",
+      "notes": "原本直接開大表結果忘了會記憶體爆炸",
+      "created": 1798374098217,
+      "updated": 1798374098217
+    },
+    {
       "id": "eapi52092574763",
       "title": "3. 猜拳.cpp",
       "filename": "3. 猜拳.cpp",
