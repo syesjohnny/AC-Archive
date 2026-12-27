@@ -510,7 +510,7 @@ Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設
 
 **心得**
 
-python這直接用fstring二進位ㄐㄧㄡ
+python這直接用fstring二進位就行了
 
 ### 共同的數 - 簡易版.cpp
 
