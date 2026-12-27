@@ -2387,9 +2387,9 @@
       "tags": [],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/a003,https://zerojudge.tw/ShowProblem?problemid=a065",
-      "notes": "to_string 等價 python str()",
+      "notes": "`to_string` 等價 `python str()`",
       "created": 1797685300767,
-      "updated": 1797921588825
+      "updated": 1798332202882
     },
     {
       "id": "emxudfg9wnws5",

@@ -252,7 +252,7 @@
 
 **心得**
 
-to_string 等價 python str()
+`to_string` 等價 `python str()`
 
 ### 沒有手機的下課時間.cpp
 
