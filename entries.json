@@ -2867,10 +2867,10 @@
       "status": "done",
       "tags": [],
       "issues": "原來資測一直過不了，套個ll就行了\n原本直接用了海龍公式，不過題目要的是平方，所以根本不用跟號防止浮點誤差",
-      "source": "https://judge.tcirc.tw/problem/a035",
+      "source": "https://judge.tcirc.tw/problem/a035,https://zerojudge.tw/ShowProblem?problemid=d489",
       "notes": "套long long可防止運算過程溢位",
       "created": 1797681968394,
-      "updated": 1797684154750
+      "updated": 1798334047311
     },
     {
       "id": "emxudfg96y37j",
