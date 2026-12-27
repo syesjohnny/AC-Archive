@@ -2982,7 +2982,7 @@
     },
     {
       "id": "emxudfg90o1my",
-      "title": "文文的求婚--續集 (0 尾版).cpp",
+      "title": "文文的求婚--續集 (0 尾版) / https://zerojudge.tw/ShowProblem?problemid=d070.cpp",
       "filename": "文文的求婚--續集 (0 尾版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    while(cin>>a&&a!=0){\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
@@ -2996,7 +2996,7 @@
       "source": "https://judge.tcirc.tw/problem/a026",
       "notes": "",
       "created": 1797681968388,
-      "updated": 1797684222303
+      "updated": 1798333272526
     },
     {
       "id": "emxudfg8z01ln",
