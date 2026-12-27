@@ -443,6 +443,7 @@ do while可以保證跑一次
 **心得**
 
 經典循環序列
+取模
 
 ### hello, everyone.cpp
 
