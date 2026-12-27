@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52123913363",
+      "title": "0 與 1 的遊戲.cpp",
+      "filename": "0 與 1 的遊戲.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int n;\n    while(cin>>n){\n        for(int i=0;i<(1<<n);i++){\n            for(int j=n-1;j>=0;j--){\n                cout<<((i>>j)&1);\n            }\n            cout<<\"\\n\";\n        }\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d471",
+      "notes": "",
+      "created": 1798382243318,
+      "updated": 1798382243318
+    },
+    {
       "id": "eapi52123246515",
       "title": "字串讀取練習.cpp",
       "filename": "字串讀取練習.cpp",
