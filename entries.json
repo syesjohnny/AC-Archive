@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52122335034",
+      "title": "東東爬階梯.cpp",
+      "filename": "東東爬階梯.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n#define int long long\nunsigned f(int n){\n\tif (n<=2) {\n            return n;\n        }\n        int a=1,b=2;\n        for (int i=3; i<=n;i++) {\n            int temp=a+b;\n            a=b;\n            b=temp;\n        }\n        return b;\n}\nsigned main(){\n\tint k;\n    while(cin>>k){\n    \tcout<<f(k)<<\"\\n\";\n\t}\n    \n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d212",
+      "notes": "",
+      "created": 1798381467192,
+      "updated": 1798381467192
+    },
+    {
       "id": "eapi52109909523",
       "title": "Bit++ (位元++).cpp",
       "filename": "Bit++ (位元++).cpp",
