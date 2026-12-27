@@ -49,7 +49,7 @@
 | [上學去吧！.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8u2589) | [TCIRC a022](https://judge.tcirc.tw/problem/a022)<br>[ZeroJudge d066](https://zerojudge.tw/ShowProblem?problemid=d066) | 已完成 | 原始解法 | [tcirc/a022.cpp](tcirc/a022.cpp) |
 | [文文的求婚--續集 (1 行版) / 格瑞哥里的煩惱 (1 行版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg91y2r4) | [TCIRC a023](https://judge.tcirc.tw/problem/a023)<br>[ZeroJudge d067](https://zerojudge.tw/ShowProblem?problemid=d067) | 已完成 | 原始解法 | [tcirc/a023.cpp](tcirc/a023.cpp) |
 | [該減肥了！.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9kbe2e) | [TCIRC a024](https://judge.tcirc.tw/problem/a024) | 已完成 | 原始解法 | [tcirc/a024.cpp](tcirc/a024.cpp) |
-| [文文的求婚--續集 (n 行版) / 格瑞哥里的煩惱 (t 行版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg941dmb) | [TCIRC a025](https://judge.tcirc.tw/problem/a025) | 已完成 | 原始解法 | [tcirc/a025.cpp](tcirc/a025.cpp) |
+| [文文的求婚--續集 (n 行版) / 格瑞哥里的煩惱 (t 行版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg941dmb) | [TCIRC a025](https://judge.tcirc.tw/problem/a025)<br>[ZeroJudge d069](https://zerojudge.tw/ShowProblem?problemid=d069) | 已完成 | 原始解法 | [tcirc/a025.cpp](tcirc/a025.cpp) |
 | [文文的求婚--續集 (0 尾版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg90o1my) | [TCIRC a026](https://judge.tcirc.tw/problem/a026) | 已完成 | 原始解法 | [tcirc/a026.cpp](tcirc/a026.cpp) |
 | [文文的求婚--續集 (EOF 版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg93woy4) | [TCIRC a027](https://judge.tcirc.tw/problem/a027) | 已完成 | 原始解法 | [tcirc/a027.cpp](tcirc/a027.cpp) |
 | [文文的求婚--續集 (Case 版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg927vht) | [TCIRC a028](https://judge.tcirc.tw/problem/a028) | 已完成 | 原始解法 | [tcirc/a028.cpp](tcirc/a028.cpp) |
