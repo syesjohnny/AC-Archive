@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52030811709",
+      "title": "You can say that again!.cpp",
+      "filename": "You can say that again!.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    string a;\n    getline(cin,a);\n    cout<<a<<\" \"<<a;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c717",
+      "notes": "",
+      "created": 1798330897681,
+      "updated": 1798330897681
+    },
+    {
       "id": "eapi51970027982",
       "title": "共同的數 - 簡易版.cpp",
       "filename": "共同的數 - 簡易版.cpp",

@@ -176,6 +176,7 @@
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | python | [zerojudge/c636 (2).py](zerojudge/c636%20%282%29.py) |
 | [連接詞.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51960041499) | [ZeroJudge c659](https://zerojudge.tw/ShowProblem?problemid=c659) | 已完成 | 原始解法 | [zerojudge/c659.cpp](zerojudge/c659.cpp) |
+| [You can say that again!.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52030811709) | [ZeroJudge c717](https://zerojudge.tw/ShowProblem?problemid=c717) | 已完成 | 原始解法 | [zerojudge/c717.cpp](zerojudge/c717.cpp) |
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | 原始解法 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | python | [zerojudge/d124 (2).py](zerojudge/d124%20%282%29.py) |
 | [矩形之內接三角形面積.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51709704245) | [ZeroJudge d199](https://zerojudge.tw/ShowProblem?problemid=d199) | 已完成 | 原始解法 | [zerojudge/d199.cpp](zerojudge/d199.cpp) |
