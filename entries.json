@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52109909523",
+      "title": "Bit++ (位元++).cpp",
+      "filename": "Bit++ (位元++).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int a,x=0;\n    cin>>a;\n    string b;\n    while(a--){\n    \tcin>>b;\n    \tif(b==\"X++\"||b==\"++X\"){\n    \t\tx++;\n\t\t}else{\n\t\t\tx--;\n\t\t}\n\t}\n\tcout<<x;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k629",
+      "notes": "",
+      "created": 1798375213700,
+      "updated": 1798375213700
+    },
+    {
       "id": "eapi52107736973",
       "title": "判斷質數.cpp",
       "filename": "判斷質數.cpp",
