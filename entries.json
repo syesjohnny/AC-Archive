@@ -1440,12 +1440,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=a216",
-      "notes": "$$ \\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6} $$\n",
+      "notes": "$$ \\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6} $$\n$$ \\sum_{k=1}^{n} k = \\frac{n(n+1)}{2} $$\n",
       "created": 1797689717666,
-      "updated": 1798332002202
+      "updated": 1798332023377
     },
     {
       "id": "emxui0lw3zi15",
