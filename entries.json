@@ -2946,7 +2946,7 @@
     },
     {
       "id": "emxudfg927vht",
-      "title": "文文的求婚--續集 (Case 版).cpp",
+      "title": "文文的求婚--續集 (Case 版) / 格瑞哥里的煩惱 (Case 版).cpp",
       "filename": "文文的求婚--續集 (Case 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a,b;\n    cin>>b;\n    for(int i=0;i<b;i++){\n\t    cin>>a;\n\t    cout<<\"Case \"<<i+1<<\": \";\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
@@ -2960,7 +2960,7 @@
       "source": "https://judge.tcirc.tw/problem/a028,https://zerojudge.tw/ShowProblem?problemid=d072",
       "notes": "",
       "created": 1797681968390,
-      "updated": 1798333289975
+      "updated": 1798333301779
     },
     {
       "id": "emxudfg91y2r4",
