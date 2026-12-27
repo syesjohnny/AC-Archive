@@ -367,12 +367,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "特殊"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=t256",
       "notes": "利用WA提示得到當天答案",
       "created": 1798207888935,
-      "updated": 1798207888935
+      "updated": 1798331655352
     },
     {
       "id": "eapi51793870185",
