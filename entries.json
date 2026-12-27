@@ -73,12 +73,15 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "字串",
+        "跳脫符號"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d649",
       "notes": "",
       "created": 1798299354854,
-      "updated": 1798299354854
+      "updated": 1798331479252
     },
     {
       "id": "eapi51968327228",
