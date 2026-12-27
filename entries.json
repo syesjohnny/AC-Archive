@@ -2214,12 +2214,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://judge.tcirc.tw/problem/b014",
       "notes": "",
       "created": 1797685915737,
-      "updated": 1797686241669
+      "updated": 1798332166738
     },
     {
       "id": "emxufrajg8f2p",
