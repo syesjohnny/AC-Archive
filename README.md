@@ -58,7 +58,7 @@
 | [山六九之旅.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8wrfay) | [TCIRC a031](https://judge.tcirc.tw/problem/a031)<br>[ZeroJudge d460](https://zerojudge.tw/ShowProblem?problemid=d460) | 已完成 | 原始解法 | [tcirc/a031.cpp](tcirc/a031.cpp) |
 | [班際籃球賽.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9g8a2m) | [TCIRC a032](https://judge.tcirc.tw/problem/a032)<br>[ZeroJudge d461](https://zerojudge.tw/ShowProblem?problemid=d461) | 已完成 | 原始解法 | [tcirc/a032.cpp](tcirc/a032.cpp) |
 | [hello, world.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8o10to) | [TCIRC a033](https://judge.tcirc.tw/problem/a033)<br>[ZeroJudge d483](https://zerojudge.tw/ShowProblem?problemid=d483) | 已完成 | 原始解法 | [tcirc/a033.cpp](tcirc/a033.cpp) |
-| [我愛偶數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9a5e88) | [TCIRC a034](https://judge.tcirc.tw/problem/a034) | 已完成 | 原始解法 | [tcirc/a034.cpp](tcirc/a034.cpp) |
+| [我愛偶數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9a5e88) | [TCIRC a034](https://judge.tcirc.tw/problem/a034)<br>[ZeroJudge d485](https://zerojudge.tw/ShowProblem?problemid=d485) | 已完成 | 原始解法 | [tcirc/a034.cpp](tcirc/a034.cpp) |
 | [伏林的三角地.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg96c91z) | [TCIRC a035](https://judge.tcirc.tw/problem/a035) | 已完成 | 原始解法 | [tcirc/a035.cpp](tcirc/a035.cpp) |
 | [我也愛偶數.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg986518) | [TCIRC a036](https://judge.tcirc.tw/problem/a036) | 已完成 | 原始解法 | [tcirc/a036.cpp](tcirc/a036.cpp) |
 | [我也愛偶數 (swap 版).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg97ocrr) | [TCIRC a037](https://judge.tcirc.tw/problem/a037) | 已完成 | 原始解法 | [tcirc/a037.cpp](tcirc/a037.cpp) |
