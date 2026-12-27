@@ -2928,7 +2928,7 @@
     },
     {
       "id": "emxudfg93woy4",
-      "title": "文文的求婚--續集 (EOF 版).cpp",
+      "title": "文文的求婚--續集 (EOF 版) / 格瑞哥里的煩惱 (EOF 版).cpp",
       "filename": "文文的求婚--續集 (EOF 版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    while(cin>>a){\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
@@ -2942,7 +2942,7 @@
       "source": "https://judge.tcirc.tw/problem/a027,https://zerojudge.tw/ShowProblem?problemid=d071",
       "notes": "",
       "created": 1797681968391,
-      "updated": 1798333226373
+      "updated": 1798333237101
     },
     {
       "id": "emxudfg927vht",
