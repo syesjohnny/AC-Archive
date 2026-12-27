@@ -2910,7 +2910,7 @@
     },
     {
       "id": "emxudfg941dmb",
-      "title": "文文的求婚--續集 (n 行版).cpp",
+      "title": "文文的求婚--續集 (n 行版) / 格瑞哥里的煩惱 (t 行版).cpp",
       "filename": "文文的求婚--續集 (n 行版).cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a,b;\n    cin>>b;\n    for(int i=0;i<b;i++){\n\t    cin>>a;\n\t    if(a%4==0&&a%100!=0||a%400==0){\n\t    \tcout<<\"a leap year\\n\";\n\t\t}else{\n\t\t\tcout<<\"a normal year\\n\";\n\t\t}\n\t}\n}\n",
@@ -2924,7 +2924,7 @@
       "source": "https://judge.tcirc.tw/problem/a025",
       "notes": "",
       "created": 1797681968392,
-      "updated": 1797684176652
+      "updated": 1798333206054
     },
     {
       "id": "emxudfg93woy4",
