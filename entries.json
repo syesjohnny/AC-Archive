@@ -12,12 +12,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "字串"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=c726",
       "notes": "",
       "created": 1798331041650,
-      "updated": 1798331127209
+      "updated": 1798331422621
     },
     {
       "id": "eapi51970027982",
