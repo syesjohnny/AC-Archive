@@ -6,7 +6,7 @@
       "title": "K-I-S-S-I-N-G (一行版).cpp",
       "filename": "K-I-S-S-I-N-G (一行版).cpp",
       "lang": "cpp",
-      "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string a,b;\n    getline(cin,a);\n    getline(cin,b);\n    cout<<a<<\" and \"<<b<<\" sitting in the tree\\n\";\n}\n",
+      "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    string a,b;\n    cin>>a>>b;\n    cout<<a<<\" and \"<<b<<\" sitting in the tree\\n\";\n}",
       "solutionName": "原始解法",
       "solutions": [],
       "pinned": false,
@@ -17,7 +17,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=c726",
       "notes": "",
       "created": 1798331041650,
-      "updated": 1798331041650
+      "updated": 1798331127209
     },
     {
       "id": "eapi51970027982",
