@@ -221,6 +221,7 @@
 | [2. Pair.cpp](https://syesjohnny.github.io/AC-Archive/#emxujxiw9dg89) | [ZeroJudge n368](https://zerojudge.tw/ShowProblem?problemid=n368) | 已完成 | python | [zerojudge/n368 (2).py](zerojudge/n368%20%282%29.py) |
 | [我愛偶數 (之偶數殺手).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52040391221) | [ZeroJudge n763](https://zerojudge.tw/ShowProblem?problemid=n763) | 已完成 | 原始解法 | [zerojudge/n763.cpp](zerojudge/n763.cpp) |
 | [我要變得更強!.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51784198674) | [ZeroJudge o254](https://zerojudge.tw/ShowProblem?problemid=o254) | 已完成 | 原始解法 | [zerojudge/o254.cpp](zerojudge/o254.cpp) |
+| [我愛偶數 (之偶數大道).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52040886359) | [ZeroJudge p011](https://zerojudge.tw/ShowProblem?problemid=p011) | 已完成 | 原始解法 | [zerojudge/p011.cpp](zerojudge/p011.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | 原始解法 | [zerojudge/p913.cpp](zerojudge/p913.cpp) |
 | [冪 (Power).cpp](https://syesjohnny.github.io/AC-Archive/#emxukmgue856o) | [ZeroJudge p913](https://zerojudge.tw/ShowProblem?problemid=p913) | 已完成 | python | [zerojudge/p913 (2).py](zerojudge/p913%20%282%29.py) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
@@ -535,6 +536,12 @@ set結束
 
 1. $\pi  = \arccos(-1)$
 2. `scientific<<setprecision(n)<<x` 可以讓浮點數改成科學記號
+
+### 我愛偶數 (之偶數大道).cpp
+
+**心得**
+
+lower_bound可以找到第一個比x大的數
 
 ### 小明的次方和(簡單版).cpp
 

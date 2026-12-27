@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52040886359",
+      "title": "我愛偶數 (之偶數大道).cpp",
+      "filename": "我愛偶數 (之偶數大道).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int m,n,x;\n    long long sum=0;\n    cin>>m>>n;\n    vector<int> v(m);\n    for(int i=0;i<m;++i){\n        cin>>v[i];\n    }\n    for(int i=0;i<n;++i){\n        cin>>x;\n        sum+=2*(lower_bound(v.begin(),v.end(),x)-v.begin()+1);\n    }\n    cout<<sum;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=p011",
+      "notes": "lower_bound可以找到第一個比x大的數",
+      "created": 1798336502538,
+      "updated": 1798336502538
+    },
+    {
       "id": "eapi52040391221",
       "title": "我愛偶數 (之偶數殺手).cpp",
       "filename": "我愛偶數 (之偶數殺手).cpp",
