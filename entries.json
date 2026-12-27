@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52040159866",
+      "title": "盈虧互補 zerojudge版.cpp",
+      "filename": "盈虧互補 zerojudge版.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nlong long sumn(long long n){\n    long long sum=0;\n    vector<long long> v;\n\n    if(n>1){\n        sum=1;\n        v.push_back(1);\n    }\n\n    for(long long i=2;i*i<=n;++i){\n        if(n%i==0){\n            sum+=i;\n            v.push_back(i);\n            if(i!=n/i){\n                sum+=n/i;\n                v.push_back(n/i);\n            }\n        }\n    }\n\n    sort(v.begin(),v.end());\n\n    for(int i=0;i<v.size();++i){\n        if(i!=0) cout<<\"+\";\n        cout<<v[i];\n    }\n    cout<<\"=\"<<sum<<\"\\n\";\n\n    return sum;\n}\n\nint main(){\n    long long a,b;\n    cin>>a;\n    b=sumn(a);\n    if(b==a){\n        cout<<a<<\" is perfect.\\n\";\n    }else if(a==sumn(b)){\n        cout<<a<<\" and \"<<b<<\" are friends.\\n\";\n    }else{\n        cout<<a<<\" has no friends.\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c184",
+      "notes": "",
+      "created": 1798336076218,
+      "updated": 1798336076218
+    },
+    {
       "id": "eapi52034466480",
       "title": "三人行必有我師.cpp",
       "filename": "三人行必有我師.cpp",
