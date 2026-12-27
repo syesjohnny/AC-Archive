@@ -12,12 +12,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d507",
       "notes": "",
       "created": 1798382752100,
-      "updated": 1798382752100
+      "updated": 1798382850999
     },
     {
       "id": "eapi52123913363",
