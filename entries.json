@@ -2125,7 +2125,7 @@
     },
     {
       "id": "emxug7hwmedxp",
-      "title": "哈囉.cpp",
+      "title": "哈囉 zerojudge版.cpp",
       "filename": "",
       "lang": "cpp",
       "code": "#include <iostream>\nusing namespace std;\nstring a;\nint main() {\n\tcin>>a;\n\tcout<<\"hello, \"<<a;\n}",
@@ -2145,7 +2145,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=a001",
       "notes": "",
       "created": 1797686636196,
-      "updated": 1798332994366
+      "updated": 1798333008349
     },
     {
       "id": "emxufy47h3opc",
