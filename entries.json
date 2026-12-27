@@ -94,12 +94,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "質數"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=e484",
       "notes": "",
       "created": 1798298987969,
-      "updated": 1798298987969
+      "updated": 1798331496589
     },
     {
       "id": "eapi51967243705",
