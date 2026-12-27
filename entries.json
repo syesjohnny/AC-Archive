@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52092574763",
+      "title": "3. 猜拳.cpp",
+      "filename": "3. 猜拳.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int k,a,b,sa=0,sb=0;\n    cin>>k;\n    while(k--){\n    \tcin>>a>>b;\n    \tif(a==b){\n\t    \t\tif(a==2) sa-=2,sb-=2;\n\t\t}else if((a<b)^(a+b==5)){\n\t\t\tsa+=1+(a==2);\n\t\t\tsb-=1+(b==2);\n\t\t}else{\n\t\t\tsa-=1+(a==2);\n\t\t\tsb+=1+(b==2);\n\t\t}\n\t}\n\tcout<<sa<<\" \"<<sb;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=r939",
+      "notes": "這題我先預先找規律\n利用xor和邏輯運算符省了一點空間",
+      "created": 1798366070859,
+      "updated": 1798366070859
+    },
+    {
       "id": "eapi52089401876",
       "title": "12149 - Feynman.cpp",
       "filename": "12149 - Feynman.cpp",

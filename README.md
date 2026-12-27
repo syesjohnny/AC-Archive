@@ -234,6 +234,7 @@
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | 原始解法 | [zerojudge/q082.cpp](zerojudge/q082.cpp) |
 | [小明的次方和(簡單版).cpp](https://syesjohnny.github.io/AC-Archive/#emxujq5us9311) | [ZeroJudge q082](https://zerojudge.tw/ShowProblem?problemid=q082) | 未完成（需要複習） | python | [zerojudge/q082 (2).py](zerojudge/q082%20%282%29.py) |
 | [I love Fortnite 1.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783994088) | [ZeroJudge q859](https://zerojudge.tw/ShowProblem?problemid=q859) | 已完成 | 原始解法 | [zerojudge/q859.cpp](zerojudge/q859.cpp) |
+| [3. 猜拳.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52092574763) | [ZeroJudge r939](https://zerojudge.tw/ShowProblem?problemid=r939) | 已完成 | 原始解法 | [zerojudge/r939.cpp](zerojudge/r939.cpp) |
 | [第四個因數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51774999347) | [ZeroJudge s137](https://zerojudge.tw/ShowProblem?problemid=s137) | 已完成 | 原始解法 | [zerojudge/s137.cpp](zerojudge/s137.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
@@ -561,6 +562,13 @@ python 這裡寫起來方便多了
 **心得**
 
 打字比程式難的來了
+
+### 3. 猜拳.cpp
+
+**心得**
+
+這題我先預先找規律
+利用xor和邏輯運算符省了一點空間
 
 ### 第四個因數.cpp
 
