@@ -2892,7 +2892,7 @@
     },
     {
       "id": "emxudfg95bmcd",
-      "title": "加減乘除.cpp",
+      "title": "#include <bits/stdc++.h>  using namespace std; int main() {     double a,b,c;     cin>>a>>b>>c;     double s=(a+b+c).cpp",
       "filename": "加減乘除.cpp",
       "lang": "cpp",
       "code": "#include <bits/stdc++.h> \nusing namespace std;\nint main() {\n    int a,b;\n    string n;\n\twhile(cin>>a>>n>>b){\n\t    if(n==\"+\"){\n\t    \tcout<<a+b;\n\t\t}else if(n==\"-\"){\n\t\t\tcout<<a-b;\n\t\t}else if(n==\"*\"){\n\t\t\tcout<<a*b;\n\t\t}else{\n\t\t\tcout<<a/b;\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}\n",
@@ -2906,7 +2906,7 @@
       "source": "https://judge.tcirc.tw/problem/a011",
       "notes": "",
       "created": 1797681968393,
-      "updated": 1797684163996
+      "updated": 1798334088811
     },
     {
       "id": "emxudfg941dmb",
