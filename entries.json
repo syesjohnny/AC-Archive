@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52125305632",
+      "title": "APCS-2016-1029-1三角形辨別.cpp",
+      "filename": "APCS-2016-1029-1三角形辨別.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int a[3];\n    cin>>a[0]>>a[1]>>a[2];\n    sort(a,a+3);\n    cout<<a[0]<<\" \"<<a[1]<<\" \"<<a[2]<<\"\\n\";\n    int lhs=a[0]*a[0]+a[1]*a[1];\n    int rhs=a[2]*a[2];\n    if(a[0]+a[1]<=a[2])\n        cout<<\"No\";\n    else if(lhs<rhs)\n        cout<<\"Obtuse\";\n    else if(lhs==rhs)\n        cout<<\"Right\";\n    else\n        cout<<\"Acute\";\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c294",
+      "notes": "跟d507差不多",
+      "created": 1798382929713,
+      "updated": 1798382929713
+    },
+    {
       "id": "eapi52124945039",
       "title": "三角形的判斷.cpp",
       "filename": "三角形的判斷.cpp",

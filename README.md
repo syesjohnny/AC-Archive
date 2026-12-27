@@ -167,6 +167,7 @@
 | [蝸牛老師的點名單.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961724622) | [ZeroJudge c186](https://zerojudge.tw/ShowProblem?problemid=c186) | 已完成 | 原始解法 | [zerojudge/c186.cpp](zerojudge/c186.cpp) |
 | [APCS 2017-0304-1秘密差.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk0nx5gnzq) | [ZeroJudge c290](https://zerojudge.tw/ShowProblem?problemid=c290) | 已完成 | 原始解法 | [zerojudge/c290.cpp](zerojudge/c290.cpp) |
 | [APCS 2017-0304-1秘密差.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk0nx5gnzq) | [ZeroJudge c290](https://zerojudge.tw/ShowProblem?problemid=c290) | 已完成 | python | [zerojudge/c290 (2).py](zerojudge/c290%20%282%29.py) |
+| [APCS-2016-1029-1三角形辨別.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52125305632) | [ZeroJudge c294](https://zerojudge.tw/ShowProblem?problemid=c294) | 已完成 | 原始解法 | [zerojudge/c294.cpp](zerojudge/c294.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | 原始解法 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | python | [zerojudge/c295 (2).py](zerojudge/c295%20%282%29.py) |
 | [成為出題者.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51959241514) | [ZeroJudge c379](https://zerojudge.tw/ShowProblem?problemid=c379) | 已完成 | 原始解法 | [zerojudge/c379.cpp](zerojudge/c379.cpp) |
@@ -250,9 +251,9 @@
 | [多項式 - 判斷正負.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780149811) | [ZeroJudge s573](https://zerojudge.tw/ShowProblem?problemid=s573) | 已完成 | 原始解法 | [zerojudge/s573.cpp](zerojudge/s573.cpp) |
 | [每日一題WORDLE遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51797623372) | [ZeroJudge t256](https://zerojudge.tw/ShowProblem?problemid=t256) | 已完成 | 原始解法 | [zerojudge/t256.cpp](zerojudge/t256.cpp) |
 | [零的安全感.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51804599641) | [ZeroJudge t463](https://zerojudge.tw/ShowProblem?problemid=t463) | 已完成 | 原始解法 | [zerojudge/t463.cpp](zerojudge/t463.cpp) |
-| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 | [unnamed1.cpp](https://syesjohnny.github.io/AC-Archive/#emxx9n84qtboe) | — | 已完成 | 原始解法 | [unsorted/femboy.cpp](unsorted/femboy.cpp) |
 | [unnamed2.cpp](https://syesjohnny.github.io/AC-Archive/#emxzh9eg5oe90) | — | 已完成 | 原始解法 | [unsorted/unnamed2.cpp](unsorted/unnamed2.cpp) |
+| [最大子陣列總和.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ax6mw) | — | 已完成 | 原始解法 | [unsorted/1.cpp](unsorted/1.cpp) |
 
 ## 問題與心得
 
@@ -495,6 +496,12 @@ stringstream可以用來分割空格資料
 後來發現公差<0時for迴圈會自己跳出
 還有int範圍太小所以有些結果是錯誤的
 
+### APCS-2016-1029-1三角形辨別.cpp
+
+**心得**
+
+跟d507差不多
+
 ### 十二生肖 (延伸)
 
 **心得**
@@ -710,14 +717,14 @@ $$
 這題看到先是驚嚇再是驚喜
 雖然算不上很難但是挺有意思的
 
-### 最大子陣列總和.cpp
-
-**心得**
-
-第一次學 DP
-
 ### unnamed1.cpp
 
 **心得**
 
 索引一直搞混
+
+### 最大子陣列總和.cpp
+
+**心得**
+
+第一次學 DP
