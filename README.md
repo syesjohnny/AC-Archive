@@ -103,6 +103,7 @@
 | [解碼器.cpp](https://syesjohnny.github.io/AC-Archive/#emxugg2vtfpt7) | [ZeroJudge a009](https://zerojudge.tw/ShowProblem?problemid=a009) | 已完成 | 原始解法 | [zerojudge/a009.cpp](zerojudge/a009.cpp) |
 | [解碼器.cpp](https://syesjohnny.github.io/AC-Archive/#emxugg2vtfpt7) | [ZeroJudge a009](https://zerojudge.tw/ShowProblem?problemid=a009) | 已完成 | python | [zerojudge/a009 (2).py](zerojudge/a009%20%282%29.py) |
 | [因數分解.cpp](https://syesjohnny.github.io/AC-Archive/#emxughi9j5wte) | [ZeroJudge a010](https://zerojudge.tw/ShowProblem?problemid=a010) | 已完成 | 原始解法 | [zerojudge/a010.cpp](zerojudge/a010.cpp) |
+| [10055 - Hashmat the Brave Warrior.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52088333526) | [ZeroJudge a012](https://zerojudge.tw/ShowProblem?problemid=a012) | 已完成 | 原始解法 | [zerojudge/a012.cpp](zerojudge/a012.cpp) |
 | [羅馬數字.cpp](https://syesjohnny.github.io/AC-Archive/#emxugjp30efb5) | [ZeroJudge a013](https://zerojudge.tw/ShowProblem?problemid=a013) | 未完成 | 原始解法 | [zerojudge/a013.cpp](zerojudge/a013.cpp) |
 | [矩陣的翻轉.cpp](https://syesjohnny.github.io/AC-Archive/#emxugkb0cgofb) | [ZeroJudge a015](https://zerojudge.tw/ShowProblem?problemid=a015) | 未完成 | 原始解法 | [zerojudge/a015.cpp](zerojudge/a015.cpp) |
 | [矩陣的翻轉.cpp](https://syesjohnny.github.io/AC-Archive/#emxugkb0cgofb) | [ZeroJudge a015](https://zerojudge.tw/ShowProblem?problemid=a015) | 未完成 | python | [zerojudge/a015 (2).py](zerojudge/a015%20%282%29.py) |

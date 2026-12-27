@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52088333526",
+      "title": "10055 - Hashmat the Brave Warrior.cpp",
+      "filename": "10055 - Hashmat the Brave Warrior.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    long long x,y;\n    while(cin>>x>>y){\n        cout<<abs(x-y)<<'\\n';\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a012",
+      "notes": "",
+      "created": 1798363811803,
+      "updated": 1798363811803
+    },
+    {
       "id": "eapi52043097690",
       "title": "一、連續元素的和.cpp",
       "filename": "一、連續元素的和.cpp",
