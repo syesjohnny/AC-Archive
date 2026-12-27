@@ -1281,9 +1281,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=s207",
-      "notes": "LLONG_MIN LLONG_MAX 快速調取正負上限",
+      "notes": "`LLONG_MIN LLONG_MAX` 快速調取正負上限",
       "created": 1797692707386,
-      "updated": 1797922976730
+      "updated": 1798331906730
     },
     {
       "id": "emxujq5us9311",

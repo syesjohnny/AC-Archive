@@ -571,7 +571,7 @@ $n=k^2-1=(k-1)(k+1)$
 
 **心得**
 
-LLONG_MIN LLONG_MAX 快速調取正負上限
+`LLONG_MIN LLONG_MAX` 快速調取正負上限
 
 ### 多項式 - 湊出 a_n.cpp
 
