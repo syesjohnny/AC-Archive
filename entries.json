@@ -3203,10 +3203,10 @@
       "status": "done",
       "tags": [],
       "issues": "原資測沒過 因為有些人名有空格",
-      "source": "https://judge.tcirc.tw/problem/a012",
+      "source": "https://judge.tcirc.tw/problem/a012,https://zerojudge.tw/ShowProblem?problemid=c716",
       "notes": "getline 可取得整行 不像直接cin會用空格分開",
       "created": 1797681968378,
-      "updated": 1797774853876
+      "updated": 1798334315605
     },
     {
       "id": "emxudfg8ptxkx",
