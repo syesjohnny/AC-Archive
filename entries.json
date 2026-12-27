@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52042705180",
+      "title": "三、平均值.cpp",
+      "filename": "三、平均值.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int t,n,x;\n    cin>>t;\n    while(t--){\n        cin>>n;\n        double sum=0;\n        for(int i=0;i<n;++i){\n            cin>>x;\n            sum+=x;\n        }\n        cout<<fixed<<setprecision(2)<<sum/n<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d786",
+      "notes": "",
+      "created": 1798337528677,
+      "updated": 1798337528677
+    },
+    {
       "id": "eapi52042177703",
       "title": "文文採西瓜.cpp",
       "filename": "文文採西瓜.cpp",
