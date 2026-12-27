@@ -32,12 +32,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "set"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=d478",
       "notes": "set結束",
       "created": 1798299833672,
-      "updated": 1798299833672
+      "updated": 1798331434195
     },
     {
       "id": "eapi51969261270",
