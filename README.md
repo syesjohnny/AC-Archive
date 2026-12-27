@@ -33,7 +33,7 @@
 | [沒有手機的下課時間.cpp](https://syesjohnny.github.io/AC-Archive/#emxufkgi0mrya) | [TCIRC a009](https://judge.tcirc.tw/problem/a009) | 已完成（需要複習） | 原始解法 | [tcirc/a009.cpp](tcirc/a009.cpp) |
 | [加減乘除.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg95bmcd) | [TCIRC a011](https://judge.tcirc.tw/problem/a011) | 已完成 | 原始解法 | [tcirc/a011.cpp](tcirc/a011.cpp) |
 | [Johnny B. Goode.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8qtisu) | [TCIRC a012](https://judge.tcirc.tw/problem/a012) | 已完成（需要複習） | 原始解法 | [tcirc/a012.cpp](tcirc/a012.cpp) |
-| [You can say that again!.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8s63ts) | [TCIRC a013](https://judge.tcirc.tw/problem/a013) | 已完成 | 原始解法 | [tcirc/a013.cpp](tcirc/a013.cpp) |
+| [You can say that again!.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8s63ts) | [TCIRC a013](https://judge.tcirc.tw/problem/a013)<br>[ZeroJudge c717](https://zerojudge.tw/ShowProblem?problemid=c717) | 已完成 | 原始解法 | [tcirc/a013.cpp](tcirc/a013.cpp) |
 | [中華民國萬歲.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8xua2e) | [TCIRC a014](https://judge.tcirc.tw/problem/a014)<br>[ZeroJudge d049](https://zerojudge.tw/ShowProblem?problemid=d049) | 已完成 | 原始解法 | [tcirc/a014.cpp](tcirc/a014.cpp) |
 | [中華民國萬歲.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8xua2e) | [TCIRC a014](https://judge.tcirc.tw/problem/a014)<br>[ZeroJudge d049](https://zerojudge.tw/ShowProblem?problemid=d049) | 已完成 | python | [tcirc/a014 (2).py](tcirc/a014%20%282%29.py) |
 | [妳那裡現在幾點了.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9d2wrt) | [TCIRC a015](https://judge.tcirc.tw/problem/a015) | 已完成 | 原始解法 | [tcirc/a015.cpp](tcirc/a015.cpp) |
