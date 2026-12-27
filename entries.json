@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52043097690",
+      "title": "一、連續元素的和.cpp",
+      "filename": "一、連續元素的和.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    int t,n,x;\n    cin>>t;\n    while(t--){\n        cin>>n;\n        int sum=0,ans=INT_MIN;\n        for(int i=0;i<n;++i){\n            cin>>x;\n            sum=max(x,sum+x);\n            ans=max(ans,sum);\n        }\n        cout<<ans<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d784",
+      "notes": "",
+      "created": 1798337748477,
+      "updated": 1798337748477
+    },
+    {
       "id": "eapi52042705180",
       "title": "三、平均值.cpp",
       "filename": "三、平均值.cpp",
