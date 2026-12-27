@@ -871,12 +871,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=k145",
       "notes": "找規律\n注意到只有完全平方數會亮\n所以只要求$\\lfloor \\sqrt{x} \\rfloor$",
       "created": 1797943334563,
-      "updated": 1798158434080
+      "updated": 1798331768781
     },
     {
       "id": "emxyocjdw4oex",
