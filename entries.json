@@ -2142,10 +2142,10 @@
       "status": "done",
       "tags": [],
       "issues": "",
-      "source": "https://zerojudge.tw/ShowProblem?problemid=a001",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a001,https://zerojudge.tw/ShowProblem?problemid=b860",
       "notes": "",
       "created": 1797686636196,
-      "updated": 1798333008349
+      "updated": 1798333056089
     },
     {
       "id": "emxufy47h3opc",

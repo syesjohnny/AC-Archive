@@ -89,8 +89,8 @@
 | [例題 P-1-1. 合成函數(1).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9bg432) | [TCIRC d001](https://judge.tcirc.tw/problem/d001) | 已完成 | 原始解法 | [tcirc/d001.cpp](tcirc/d001.cpp) |
 | [習題 Q-1-2. 合成函數(2) (APCS201902).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9ib5ub) | [TCIRC d002](https://judge.tcirc.tw/problem/d002) | 已完成 | 原始解法 | [tcirc/d002.cpp](tcirc/d002.cpp) |
 | [例題 P-3-2. 括弧配對.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9bf7oa) | [TCIRC d026](https://judge.tcirc.tw/problem/d026) | 已完成 | 原始解法 | [tcirc/d026.cpp](tcirc/d026.cpp) |
-| [哈囉 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | 原始解法 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
-| [哈囉 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001) | 已完成 | python | [zerojudge/a001 (2).py](zerojudge/a001%20%282%29.py) |
+| [哈囉 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001)<br>[ZeroJudge b860](https://zerojudge.tw/ShowProblem?problemid=b860) | 已完成 | 原始解法 | [zerojudge/a001.cpp](zerojudge/a001.cpp) |
+| [哈囉 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#emxug7hwmedxp) | [ZeroJudge a001](https://zerojudge.tw/ShowProblem?problemid=a001)<br>[ZeroJudge b860](https://zerojudge.tw/ShowProblem?problemid=b860) | 已完成 | python | [zerojudge/a001 (2).py](zerojudge/a001%20%282%29.py) |
 | [簡易加法.cpp](https://syesjohnny.github.io/AC-Archive/#emxug8tjw2rob) | [ZeroJudge a002](https://zerojudge.tw/ShowProblem?problemid=a002) | 已完成 | 原始解法 | [zerojudge/a002.cpp](zerojudge/a002.cpp) |
 | [簡易加法.cpp](https://syesjohnny.github.io/AC-Archive/#emxug8tjw2rob) | [ZeroJudge a002](https://zerojudge.tw/ShowProblem?problemid=a002) | 已完成 | python | [zerojudge/a002 (2).py](zerojudge/a002%20%282%29.py) |
 | [兩光法師占卜術.cpp](https://syesjohnny.github.io/AC-Archive/#emxuga7563dlm) | [ZeroJudge a003](https://zerojudge.tw/ShowProblem?problemid=a003) | 已完成 | 原始解法 | [zerojudge/a003.cpp](zerojudge/a003.cpp) |
