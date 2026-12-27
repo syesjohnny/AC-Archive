@@ -67,7 +67,7 @@
 | [文文的求婚 (三).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8z01ln) | [TCIRC a040](https://judge.tcirc.tw/problem/a040) | 已完成 | 原始解法 | [tcirc/a040.cpp](tcirc/a040.cpp) |
 | [奇怪的老闆.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9cm1y3) | [TCIRC a041](https://judge.tcirc.tw/problem/a041) | 未完成 | 原始解法 | [tcirc/a041.cpp](tcirc/a041.cpp) |
 | [買鉛筆.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9j0y2y) | [TCIRC a042](https://judge.tcirc.tw/problem/a042)<br>[ZeroJudge d827](https://zerojudge.tw/ShowProblem?problemid=d827) | 已完成 | 原始解法 | [tcirc/a042.cpp](tcirc/a042.cpp) |
-| [棄保效應.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9hs3u3) | [TCIRC a043](https://judge.tcirc.tw/problem/a043) | 已完成 | 原始解法 | [tcirc/a043.cpp](tcirc/a043.cpp) |
+| [棄保效應.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9hs3u3) | [TCIRC a043](https://judge.tcirc.tw/problem/a043)<br>[ZeroJudge d984](https://zerojudge.tw/ShowProblem?problemid=d984) | 已完成 | 原始解法 | [tcirc/a043.cpp](tcirc/a043.cpp) |
 | [電電的強迫症.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9q2hzg) | [TCIRC b001](https://judge.tcirc.tw/problem/b001) | 已完成 | 原始解法 | [tcirc/b001.cpp](tcirc/b001.cpp) |
 | [誰比較長 (一).cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg9s5wty) | [TCIRC b002](https://judge.tcirc.tw/problem/b002) | 已完成 | 原始解法 | [tcirc/b002.cpp](tcirc/b002.cpp) |
 | [Hello,TCFSH!.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8ptxkx) | [TCIRC b003](https://judge.tcirc.tw/problem/b003) | 已完成 | 原始解法 | [tcirc/b003.cpp](tcirc/b003.cpp) |
