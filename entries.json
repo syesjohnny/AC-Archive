@@ -928,13 +928,14 @@
       "review": false,
       "status": "done",
       "tags": [
-        "dp"
+        "dp",
+        "數學"
       ],
       "issues": "",
       "source": "https://leetcode.com/problems/climbing-stairs/",
       "notes": "很容易找到規律，可以注意到其為少了第一項的費氏數列",
       "created": 1797941356374,
-      "updated": 1797941356374
+      "updated": 1798331802631
     },
     {
       "id": "emxymbdc0bgzo",
