@@ -165,7 +165,7 @@
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | 原始解法 | [zerojudge/c295.cpp](zerojudge/c295.cpp) |
 | [APCS-2016-1029-2最大和.cpp](https://syesjohnny.github.io/AC-Archive/#emxuk3kbsf517) | [ZeroJudge c295](https://zerojudge.tw/ShowProblem?problemid=c295) | 已完成 | python | [zerojudge/c295 (2).py](zerojudge/c295%20%282%29.py) |
 | [成為出題者.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51959241514) | [ZeroJudge c379](https://zerojudge.tw/ShowProblem?problemid=c379) | 已完成 | 原始解法 | [zerojudge/c379.cpp](zerojudge/c379.cpp) |
-| [加減乘除zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958996746) | [ZeroJudge c382](https://zerojudge.tw/ShowProblem?problemid=c382) | 已完成 | 原始解法 | [zerojudge/c382.cpp](zerojudge/c382.cpp) |
+| [加減乘除 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958996746) | [ZeroJudge c382](https://zerojudge.tw/ShowProblem?problemid=c382) | 已完成 | 原始解法 | [zerojudge/c382.cpp](zerojudge/c382.cpp) |
 | [Bert的三角形 (1).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958653554) | [ZeroJudge c418](https://zerojudge.tw/ShowProblem?problemid=c418) | 已完成 | 原始解法 | [zerojudge/c418.cpp](zerojudge/c418.cpp) |
 | [Bert的三角形 (2).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51958504166) | [ZeroJudge c419](https://zerojudge.tw/ShowProblem?problemid=c419) | 已完成 | 原始解法 | [zerojudge/c419.cpp](zerojudge/c419.cpp) |
 | [Bert的三角形 (3).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961970450) | [ZeroJudge c420](https://zerojudge.tw/ShowProblem?problemid=c420) | 已完成 | 原始解法 | [zerojudge/c420.cpp](zerojudge/c420.cpp) |
