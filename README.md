@@ -183,6 +183,7 @@
 | [連接詞.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51960041499) | [ZeroJudge c659](https://zerojudge.tw/ShowProblem?problemid=c659) | 已完成 | 原始解法 | [zerojudge/c659.cpp](zerojudge/c659.cpp) |
 | [K-I-S-S-I-N-G (一行版).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52031068270) | [ZeroJudge c726](https://zerojudge.tw/ShowProblem?problemid=c726) | 已完成 | 原始解法 | [zerojudge/c726.cpp](zerojudge/c726.cpp) |
 | [盈數、虧數和完全數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52033785931) | [ZeroJudge d010](https://zerojudge.tw/ShowProblem?problemid=d010) | 已完成 | 原始解法 | [zerojudge/d010.cpp](zerojudge/d010.cpp) |
+| [字串讀取練習.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123246515) | [ZeroJudge d018](https://zerojudge.tw/ShowProblem?problemid=d018) | 已完成 | 原始解法 | [zerojudge/d018.cpp](zerojudge/d018.cpp) |
 | [文文採西瓜.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52042177703) | [ZeroJudge d046](https://zerojudge.tw/ShowProblem?problemid=d046) | 已完成 | 原始解法 | [zerojudge/d046.cpp](zerojudge/d046.cpp) |
 | [態度之重要的證明.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123001746) | [ZeroJudge d086](https://zerojudge.tw/ShowProblem?problemid=d086) | 已完成 | 原始解法 | [zerojudge/d086.cpp](zerojudge/d086.cpp) |
 | [3的倍数.cpp](https://syesjohnny.github.io/AC-Archive/#emxuiddkddjke) | [ZeroJudge d124](https://zerojudge.tw/ShowProblem?problemid=d124) | 已完成 | 原始解法 | [zerojudge/d124.cpp](zerojudge/d124.cpp) |

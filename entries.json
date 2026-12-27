@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52123246515",
+      "title": "字串讀取練習.cpp",
+      "filename": "字串讀取練習.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    string s;\n    while(getline(cin,s)){\n        stringstream ss(s);\n        int n;\n        char c;\n        double x,sum=0;\n        while(ss>>n>>c>>x){\n            if(n%2==1)\n                sum+=x;\n            else\n                sum-=x;\n        }\n        cout<<sum<<\"\\n\";\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d018",
+      "notes": "",
+      "created": 1798381914451,
+      "updated": 1798381914451
+    },
+    {
       "id": "eapi52123001746",
       "title": "態度之重要的證明.cpp",
       "filename": "態度之重要的證明.cpp",
