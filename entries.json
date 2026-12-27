@@ -695,12 +695,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=s573",
       "notes": "跟s562很像\n觀察規律，可以發現二進位有偶數個 $1$ 的是 $+$ 奇數為 $-$",
       "created": 1798199245439,
-      "updated": 1798199245439
+      "updated": 1798331721253
     },
     {
       "id": "eapi51779499629",
@@ -713,12 +715,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=s562",
       "notes": "很容易注意到因為次方為 $2$ 的冪所以只要把十進位改成二進位算 $1$ 的數量就能得出答案",
       "created": 1798198929284,
-      "updated": 1798198929284
+      "updated": 1798331723927
     },
     {
       "id": "eapi51774999347",
