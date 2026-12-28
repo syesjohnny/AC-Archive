@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52318880146",
+      "title": "物件排序.cpp",
+      "filename": "物件排序.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(0);\n\tcin.tie(0);\n\tint a,b,k;\n\tcin>>a>>b;\n\tvector<vector<long long>> v(a); \n\tfor(int i=0;i<a;i++){\n\t\tfor(int j=0;j<b;j++){\n\t\t\tcin>>k;\n\t\t\tv[i].push_back(k);\n\t\t}\n\t}\n\tsort(v.begin(),v.end());\n\tfor(int i=0;i<a;i++){\n\t\tfor(int j=0;j<b;j++){\n\t\t\tcout<<v[i][j]<<\" \";\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d550",
+      "notes": "用雙層vector自動排序",
+      "created": 1798469332356,
+      "updated": 1798469332356
+    },
+    {
       "id": "eapi52314401548",
       "title": "程式設計師的面試問題(三).cpp",
       "filename": "程式設計師的面試問題(三).cpp",
