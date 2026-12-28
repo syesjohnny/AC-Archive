@@ -195,6 +195,7 @@
 | [0 與 1 的遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123913363) | [ZeroJudge d471](https://zerojudge.tw/ShowProblem?problemid=d471) | 已完成 | python | [zerojudge/d471 (2).py](zerojudge/d471%20%282%29.py) |
 | [共同的數 - 簡易版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51970027982) | [ZeroJudge d478](https://zerojudge.tw/ShowProblem?problemid=d478) | 已完成 | 原始解法 | [zerojudge/d478.cpp](zerojudge/d478.cpp) |
 | [三角形的判斷.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52124945039) | [ZeroJudge d507](https://zerojudge.tw/ShowProblem?problemid=d507) | 已完成 | 原始解法 | [zerojudge/d507.cpp](zerojudge/d507.cpp) |
+| [程式設計師的面試問題(三).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52314401548) | [ZeroJudge d527](https://zerojudge.tw/ShowProblem?problemid=d527) | 已完成 | 原始解法 | [zerojudge/d527.cpp](zerojudge/d527.cpp) |
 | [班號.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969261270) | [ZeroJudge d559](https://zerojudge.tw/ShowProblem?problemid=d559) | 已完成 | 原始解法 | [zerojudge/d559.cpp](zerojudge/d559.cpp) |
 | [數字三角形.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969101172) | [ZeroJudge d649](https://zerojudge.tw/ShowProblem?problemid=d649) | 已完成 | 原始解法 | [zerojudge/d649.cpp](zerojudge/d649.cpp) |
 | [一、連續元素的和.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52043097690) | [ZeroJudge d784](https://zerojudge.tw/ShowProblem?problemid=d784) | 已完成 | 原始解法 | [zerojudge/d784.cpp](zerojudge/d784.cpp) |

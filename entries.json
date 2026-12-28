@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52314401548",
+      "title": "程式設計師的面試問題(三).cpp",
+      "filename": "程式設計師的面試問題(三).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    cout<<\"     House     Color    Nation     Drink Cigarette       Pet\\n\";\n    cout<<\"H1         4         9        15        20        23\\n\"; \n    cout<<\"H2         5         8        11        17        24\\n\";\n    cout<<\"H3         1         6        13        16        22\\n\";\n    cout<<\"H4         2        10        12        19        25\\n\";\n    cout<<\"H5         3         7        14        18        21\\n\";\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d527",
+      "notes": "",
+      "created": 1798467795381,
+      "updated": 1798467795381
+    },
+    {
       "id": "eapi52125305632",
       "title": "APCS-2016-1029-1三角形辨別.cpp",
       "filename": "APCS-2016-1029-1三角形辨別.cpp",
