@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52321322319",
+      "title": "1. 七言對聯.cpp",
+      "filename": "1. 七言對聯.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,k;\n\tcin>>a;\n\twhile(a--){\n\t\tvector<int> q(7);\n\t\tvector<int> w(7);\n\t\tfor(int i=0;i<7;i++){\n\t\t\tcin>>k;\n\t\t\tq[i]=k;\n\t\t}\n\t\tfor(int i=0;i<7;i++){\n\t\t\tcin>>k;\n\t\t\tw[i]=k;\n\t\t}\n\t\tint result=0;\n\t\tif(q[1]!=q[3]&&q[1]==q[5]&&w[1]!=w[3]&&w[1]==w[5]){\n\t\t\tresult++;\n\t\t}else{\n\t\t\tcout<<\"A\";\n\t\t}\n\t\tif(q[6]==1&&w[6]==0){\n\t\t\tresult++;\n\t\t}else{\n\t\t\tcout<<\"B\";\n\t\t}\n\t\tif(q[1]!=w[1]&&q[3]!=w[3]&&q[5]!=w[5]){\n\t\t\tresult++;\n\t\t}else{\n\t\t\tcout<<\"C\";\n\t\t}\n\t\tif(result==3){\n\t\t\tcout<<\"None\";\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=g275",
+      "notes": "",
+      "created": 1798470145595,
+      "updated": 1798470145595
+    },
+    {
       "id": "eapi52318880146",
       "title": "物件排序.cpp",
       "filename": "物件排序.cpp",
