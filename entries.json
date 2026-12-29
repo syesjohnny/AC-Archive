@@ -2,6 +2,26 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52518949095",
+      "title": "COVID-101.cpp",
+      "filename": "COVID-101.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint n(int x){\n\tif(x==1)return 1;\n\treturn n(x-1)+x*x-x+1;\n}\nint main(){\n\tint x;\n\tcin>>x;\n\tcout<<n(x);\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [
+        "遞迴"
+      ],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=g488",
+      "notes": "",
+      "created": 1798546716909,
+      "updated": 1798546716909
+    },
+    {
       "id": "eapi52518216064",
       "title": "快樂學幾何4.cpp",
       "filename": "快樂學幾何4.cpp",
