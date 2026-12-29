@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52511719474",
+      "title": "矩陣的翻轉 (單筆測資版).cpp",
+      "filename": "矩陣的翻轉 (單筆測資版).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint m,n,k;\n\tcin>>m>>n;\n\tint vector[m][n];\n\tfor(int i=0;i<m;i++){\n\t\tfor(int j=0;j<n;j++){\n\t\t\tcin>>vector[i][j];\n\t\t}\n\t}\n\tfor(int i=0;i<n;i++){\n\t\tfor(int j=0;j<m;j++){\n\t\t\tcout<<vector[j][i]<<\" \";\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=s143",
+      "notes": "",
+      "created": 1798544024252,
+      "updated": 1798544024252
+    },
+    {
       "id": "eapi52510258268",
       "title": "成為出題者(fr).cpp",
       "filename": "成為出題者(fr).cpp",

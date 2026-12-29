@@ -252,6 +252,7 @@
 | [成為出題者(fr).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52510258268) | [ZeroJudge q860](https://zerojudge.tw/ShowProblem?problemid=q860) | 已完成 | 原始解法 | [zerojudge/q860.cpp](zerojudge/q860.cpp) |
 | [3. 猜拳.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52092574763) | [ZeroJudge r939](https://zerojudge.tw/ShowProblem?problemid=r939) | 已完成 | 原始解法 | [zerojudge/r939.cpp](zerojudge/r939.cpp) |
 | [第四個因數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51774999347) | [ZeroJudge s137](https://zerojudge.tw/ShowProblem?problemid=s137) | 已完成 | 原始解法 | [zerojudge/s137.cpp](zerojudge/s137.cpp) |
+| [矩陣的翻轉 (單筆測資版).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52511719474) | [ZeroJudge s143](https://zerojudge.tw/ShowProblem?problemid=s143) | 已完成 | 原始解法 | [zerojudge/s143.cpp](zerojudge/s143.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | 原始解法 | [zerojudge/s207.cpp](zerojudge/s207.cpp) |
 | [找最大值、最小值與其出現的位置.cpp](https://syesjohnny.github.io/AC-Archive/#emxujtmiiogbm) | [ZeroJudge s207](https://zerojudge.tw/ShowProblem?problemid=s207) | 已完成（需要複習） | python | [zerojudge/s207 (2).py](zerojudge/s207%20%282%29.py) |
 | [多項式 - 湊出 a_n.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51779499629) | [ZeroJudge s562](https://zerojudge.tw/ShowProblem?problemid=s562) | 已完成 | 原始解法 | [zerojudge/s562.cpp](zerojudge/s562.cpp) |
