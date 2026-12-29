@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52548882358",
+      "title": "NOIP2011 1.数字反转.cpp",
+      "filename": "NOIP2011 1.数字反转.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcin.sync_with_stdio(0);\n    cin.tie(0);\n    int n,neg;\n    while(cin>>n){\n    \tneg=1;\n    \tif(n<0)neg=-1;\n    \tstring s=to_string(n);\n    \treverse(s.begin(),s.end());\n    \tint result=stoi(s);\n    \tcout<<result*neg<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=a307",
+      "notes": "",
+      "created": 1798556943892,
+      "updated": 1798556943892
+    },
+    {
       "id": "eapi52547703239",
       "title": "文意字彙.cpp",
       "filename": "文意字彙.cpp",

@@ -148,6 +148,7 @@
 | [明明愛明明](https://syesjohnny.github.io/AC-Archive/#emxui26oaryd4) | [ZeroJudge a224](https://zerojudge.tw/ShowProblem?problemid=a224) | 未完成 | 原始解法 | [zerojudge/a224.txt](zerojudge/a224.txt) |
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | 原始解法 | [zerojudge/a244.cpp](zerojudge/a244.cpp) |
 | [新手訓練 ~ for + if.cpp](https://syesjohnny.github.io/AC-Archive/#emxui35ahnrgz) | [ZeroJudge a244](https://zerojudge.tw/ShowProblem?problemid=a244) | 已完成 | python | [zerojudge/a244 (2).py](zerojudge/a244%20%282%29.py) |
+| [NOIP2011 1.数字反转.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52548882358) | [ZeroJudge a307](https://zerojudge.tw/ShowProblem?problemid=a307) | 已完成 | 原始解法 | [zerojudge/a307.cpp](zerojudge/a307.cpp) |
 | [吞食天地.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51956613370) | [ZeroJudge a693](https://zerojudge.tw/ShowProblem?problemid=a693) | 已完成 | 原始解法 | [zerojudge/a693.cpp](zerojudge/a693.cpp) |
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | 原始解法 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
