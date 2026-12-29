@@ -635,8 +635,8 @@ python 這裡寫起來方便多了
 直接用爆的
 $$
 \begin{aligned}
-\text{面積} &= \frac{1}{2} \begin{vmatrix} 0 & a+b & a & 0 \\ 0 & b & a & 0 \end{vmatrix} \\
-&= \frac{a^2 + ab - ab}{2} \\
+\text{面積} &= \frac{1}{2} \begin{vmatrix} 0 & b+a & b & 0 \\ 0 & a & b & 0 \end{vmatrix} \\
+&= \frac{b^2 + ab - ab}{2} \\
 &= \frac{a^2}{2}
 \end{aligned}
 $$
