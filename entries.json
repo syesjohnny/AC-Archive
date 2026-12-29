@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52547061775",
+      "title": "神龍見首不見尾.cpp",
+      "filename": "神龍見首不見尾.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tcin>>a;\n\twhile(!a.empty()) {\n\t\tcout<<a<<\"\\n\";\n        a.pop_back();\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d570",
+      "notes": "",
+      "created": 1798556365954,
+      "updated": 1798556365954
+    },
+    {
       "id": "eapi52546429076",
       "title": "蝸牛老師的點名單 (懶憜篇).cpp",
       "filename": "蝸牛老師的點名單 (懶憜篇).cpp",

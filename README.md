@@ -205,6 +205,7 @@
 | [程式設計師的面試問題(三).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52314401548) | [ZeroJudge d527](https://zerojudge.tw/ShowProblem?problemid=d527) | 已完成 | 原始解法 | [zerojudge/d527.cpp](zerojudge/d527.cpp) |
 | [物件排序.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52318880146) | [ZeroJudge d550](https://zerojudge.tw/ShowProblem?problemid=d550) | 已完成 | 原始解法 | [zerojudge/d550.cpp](zerojudge/d550.cpp) |
 | [班號.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969261270) | [ZeroJudge d559](https://zerojudge.tw/ShowProblem?problemid=d559) | 已完成 | 原始解法 | [zerojudge/d559.cpp](zerojudge/d559.cpp) |
+| [神龍見首不見尾.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52547061775) | [ZeroJudge d570](https://zerojudge.tw/ShowProblem?problemid=d570) | 已完成 | 原始解法 | [zerojudge/d570.cpp](zerojudge/d570.cpp) |
 | [數字三角形.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969101172) | [ZeroJudge d649](https://zerojudge.tw/ShowProblem?problemid=d649) | 已完成 | 原始解法 | [zerojudge/d649.cpp](zerojudge/d649.cpp) |
 | [一、連續元素的和.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52043097690) | [ZeroJudge d784](https://zerojudge.tw/ShowProblem?problemid=d784) | 已完成 | 原始解法 | [zerojudge/d784.cpp](zerojudge/d784.cpp) |
 | [三、平均值.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52042705180) | [ZeroJudge d786](https://zerojudge.tw/ShowProblem?problemid=d786) | 已完成 | 原始解法 | [zerojudge/d786.cpp](zerojudge/d786.cpp) |
