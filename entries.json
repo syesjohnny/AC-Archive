@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52545438282",
+      "title": "牛仔(ㄗˇ)很忙.cpp",
+      "filename": "牛仔(ㄗˇ)很忙.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint h,m;\n\tcin>>h>>m;\n\tm+=150;\n\th+=m/60;\n\tm%=60;\n\th%=24;\n\tif(h<10)cout<<0;\n\tcout<<h<<\":\";\n\tif(m<10)cout<<0;\n\tcout<<m;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b758",
+      "notes": "",
+      "created": 1798555830410,
+      "updated": 1798555830410
+    },
+    {
       "id": "eapi52544440622",
       "title": "求數列第 n 項.cpp",
       "filename": "求數列第 n 項.cpp",
