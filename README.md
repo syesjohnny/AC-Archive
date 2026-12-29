@@ -155,6 +155,7 @@
 | [NOIP2005 1.陶陶摘苹果.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52543957206) | [ZeroJudge b138](https://zerojudge.tw/ShowProblem?problemid=b138) | 已完成 | 原始解法 | [zerojudge/b138.cpp](zerojudge/b138.cpp) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | 原始解法 | [zerojudge/b558.cpp](zerojudge/b558.cpp) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | python | [zerojudge/b558 (2).py](zerojudge/b558%20%282%29.py) |
+| [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52544440622) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | 原始解法 | [zerojudge/b558 (2).cpp](zerojudge/b558%20%282%29.cpp) |
 | [我是電視迷.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961154618) | [ZeroJudge b877](https://zerojudge.tw/ShowProblem?problemid=b877) | 已完成 | 原始解法 | [zerojudge/b877.cpp](zerojudge/b877.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | 原始解法 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | python | [zerojudge/b964 (2).py](zerojudge/b964%20%282%29.py) |
@@ -482,6 +483,12 @@ $$ \sum_{k=1}^{n} k = \frac{n(n+1)}{2} $$
 **心得**
 
 很直覺的直接求和對於中位數的距離
+
+### 求數列第 n 項.cpp
+
+**心得**
+
+純遞迴通式
 
 ### 求數列第 n 項.cpp
 

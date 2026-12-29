@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52544440622",
+      "title": "求數列第 n 項.cpp",
+      "filename": "求數列第 n 項.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint n;\n\twhile(cin>>n){\n\t\tcout<<1+n*(n-1)/2<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b558",
+      "notes": "純遞迴通式",
+      "created": 1798555502973,
+      "updated": 1798555502973
+    },
+    {
       "id": "eapi52543957206",
       "title": "NOIP2005 1.陶陶摘苹果.cpp",
       "filename": "NOIP2005 1.陶陶摘苹果.cpp",
