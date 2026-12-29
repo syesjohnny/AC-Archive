@@ -152,6 +152,7 @@
 | [10041 - Vito's family.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8chb2s) | [ZeroJudge a737](https://zerojudge.tw/ShowProblem?problemid=a737) | 已完成 | 原始解法 | [zerojudge/a737.cpp](zerojudge/a737.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | 原始解法 | [zerojudge/a799.cpp](zerojudge/a799.cpp) |
 | [正值國.cpp](https://syesjohnny.github.io/AC-Archive/#emxui562p6640) | [ZeroJudge a799](https://zerojudge.tw/ShowProblem?problemid=a799) | 已完成 | python | [zerojudge/a799 (2).py](zerojudge/a799%20%282%29.py) |
+| [NOIP2005 1.陶陶摘苹果.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52543957206) | [ZeroJudge b138](https://zerojudge.tw/ShowProblem?problemid=b138) | 已完成 | 原始解法 | [zerojudge/b138.cpp](zerojudge/b138.cpp) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | 原始解法 | [zerojudge/b558.cpp](zerojudge/b558.cpp) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | python | [zerojudge/b558 (2).py](zerojudge/b558%20%282%29.py) |
 | [我是電視迷.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961154618) | [ZeroJudge b877](https://zerojudge.tw/ShowProblem?problemid=b877) | 已完成 | 原始解法 | [zerojudge/b877.cpp](zerojudge/b877.cpp) |

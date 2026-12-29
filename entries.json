@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52543957206",
+      "title": "NOIP2005 1.陶陶摘苹果.cpp",
+      "filename": "NOIP2005 1.陶陶摘苹果.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a[10],b,c=0;\n\tfor(int i=0;i<10;i++)cin>>a[i];\n\tcin>>b;\n\tfor(int i=0;i<10;i++){\n\t\tif(a[i]<=b+30)c++;\n\t}\n\tcout<<c;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b138",
+      "notes": "",
+      "created": 1798555336299,
+      "updated": 1798555336299
+    },
+    {
       "id": "eapi52525646263",
       "title": "清朝年號轉換.cpp",
       "filename": "清朝年號轉換.cpp",
