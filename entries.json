@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52505925578",
+      "title": "_421_循環.cpp",
+      "filename": "_421_循環.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(0);\n\tcin.tie(0);\n\tlong long a;\n\twhile(cin>>a){\n\t\tlong long counter=0;\n\t\twhile(a!=4){\n\t\t\tcounter++;\n\t\t\tif(a%2){\n\t\t\t\ta=a*3+1;\n\t\t\t}else{\n\t\t\t\ta/=2;\n\t\t\t}\n\t\t}\n\t\tcout<<counter<<\"\\n\";\n\t}\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q001",
+      "notes": "",
+      "created": 1798541915141,
+      "updated": 1798541915141
+    },
+    {
       "id": "eapi52502850454",
       "title": "Compressed String.cpp",
       "filename": "Compressed String.cpp",
