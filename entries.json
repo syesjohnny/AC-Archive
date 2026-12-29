@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52545961811",
+      "title": "我明明就有說過= =.cpp",
+      "filename": "我明明就有說過= =.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tcin>>a;\n\tint len=a.size();\n\tfor(int i=0;i<len;i++){\n\t\tfor(int j=0;j<len;j++){\n\t\t\tcout<<a[(i+j)%len];\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b759",
+      "notes": "",
+      "created": 1798556009293,
+      "updated": 1798556009293
+    },
+    {
       "id": "eapi52545438282",
       "title": "牛仔(ㄗˇ)很忙.cpp",
       "filename": "牛仔(ㄗˇ)很忙.cpp",
