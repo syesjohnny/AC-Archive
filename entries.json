@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52516200346",
+      "title": "數學好好玩1.cpp",
+      "filename": "數學好好玩1.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n\tfor(int i=1;i<=100;i++){\n\t\tint n=2*i*i+i;\n\t\tfor(int j=1;j<i+2;j++,n++){\n\t\t\tcout<<n<<\"^2 \";\n\t\t\tif(j!=i+1){\n\t\t\t\tcout<<\"+ \";\n\t\t\t}\n\t\t}\n\t\tcout<<\"= \";\n\t\tfor(int j=1;j<i+1;j++,n++){\n\t\t\tcout<<n<<\"^2 \";\n\t\t\tif(j!=i){\n\t\t\t\tcout<<\"+ \";\n\t\t\t}\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n    \n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=r001",
+      "notes": "$2i^2 + i$ 即可得到第 $i$ 行第 $1$ 個數",
+      "created": 1798545714892,
+      "updated": 1798545714892
+    },
+    {
       "id": "eapi52513765856",
       "title": "Bert 爬樓梯.cpp",
       "filename": "Bert 爬樓梯.cpp",
