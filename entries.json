@@ -12,12 +12,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=b558",
       "notes": "純遞迴通式",
       "created": 1798555502973,
-      "updated": 1798555502973
+      "updated": 1798555518718
     },
     {
       "id": "eapi52543957206",
