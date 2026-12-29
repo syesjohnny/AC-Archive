@@ -75,13 +75,14 @@
       "review": false,
       "status": "done",
       "tags": [
-        "遞迴"
+        "遞迴",
+        "數學"
       ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=g488",
       "notes": "",
       "created": 1798546716909,
-      "updated": 1798546795904
+      "updated": 1798555547186
     },
     {
       "id": "eapi52518216064",
@@ -94,12 +95,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=q896",
       "notes": "切一切就能發現左右為 $30-60-90$ 三角形\n上底跟左右腰等長 下底為其 $2$ 倍\n可得總周長為小周長 $2$ 倍",
       "created": 1798546452619,
-      "updated": 1798546582903
+      "updated": 1798555549787
     },
     {
       "id": "eapi52517006998",
@@ -112,12 +115,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=q881",
       "notes": "直接用坐標系硬爆的\n$$\n\\begin{aligned}\n\\text{面積} &= \\frac{1}{2} \\begin{vmatrix} 0 & b+a & b & 0 \\\\ 0 & a & b & 0 \\end{vmatrix} \\\\\n&= \\frac{b^2 + ab - ab}{2} \\\\\n&= \\frac{b^2}{2}\n\\end{aligned}\n$$",
       "created": 1798546018950,
-      "updated": 1798546097236
+      "updated": 1798555552548
     },
     {
       "id": "eapi52516200346",
