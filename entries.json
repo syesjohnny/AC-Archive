@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52502850454",
+      "title": "Compressed String.cpp",
+      "filename": "Compressed String.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\twhile(cin>>a){\n\t\tchar temp=a[0];\n\t\tint counter=0;\n\t\tfor(int i=0;i<a.size();i++){\n\t\t\tif(a[i]==temp){\n\t\t\t\tcounter++;\n\t\t\t}else{\n\t\t\t\tif(counter==2){\n\t\t\t\t\tcout<<temp;\n\t\t\t\t}else if(counter>2){\n\t\t\t\t\tcout<<counter;\n\t\t\t\t}\n\t\t\t\tcout<<temp;\n\t\t\t\tcounter=1;\n\t\t\t\ttemp=a[i];\n\t\t\t}\n\t\t}\n\t\tif(counter==2){\n\t\t\tcout<<temp;\n\t\t}else if(counter>2){\n\t\t\tcout<<counter;\n\t\t}\n\t\tcout<<temp<<\"\\n\";\n\t}\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d139",
+      "notes": "",
+      "created": 1798540760687,
+      "updated": 1798540760687
+    },
+    {
       "id": "eapi52321322319",
       "title": "1. 七言對聯.cpp",
       "filename": "1. 七言對聯.cpp",
