@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52518216064",
+      "title": "快樂學幾何4.cpp",
+      "filename": "快樂學幾何4.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n\tdouble a;\n\twhile(cin>>a){\n\t\tcout<<fixed<<setprecision(1)<<a/2<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q896",
+      "notes": "",
+      "created": 1798546452619,
+      "updated": 1798546452619
+    },
+    {
       "id": "eapi52517006998",
       "title": "快樂學幾何2.cpp",
       "filename": "快樂學幾何2.cpp",
