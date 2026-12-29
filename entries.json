@@ -2,24 +2,6 @@
   "version": 3,
   "entries": [
     {
-      "id": "eapi52511819255",
-      "title": "矩陣的翻轉.cpp",
-      "filename": "矩陣的翻轉.cpp",
-      "lang": "cpp",
-      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint m,n;\n\twhile(cin>>m>>n){\n\t\tint vector[m][n];\n\t\tfor(int i=0;i<m;i++){\n\t\t\tfor(int j=0;j<n;j++){\n\t\t\t\tcin>>vector[i][j];\n\t\t\t}\n\t\t}\n\t\tfor(int i=0;i<n;i++){\n\t\t\tfor(int j=0;j<m;j++){\n\t\t\t\tcout<<vector[j][i]<<\" \";\n\t\t\t}\n\t\t\tcout<<\"\\n\";\n\t\t}\n\t}\n} ",
-      "solutionName": "原始解法",
-      "solutions": [],
-      "pinned": false,
-      "review": false,
-      "status": "done",
-      "tags": [],
-      "issues": "",
-      "source": "https://zerojudge.tw/ShowProblem?problemid=a015",
-      "notes": "",
-      "created": 1798544059141,
-      "updated": 1798544059141
-    },
-    {
       "id": "eapi52511719474",
       "title": "矩陣的翻轉 (單筆測資版).cpp",
       "filename": "矩陣的翻轉 (單筆測資版).cpp",
