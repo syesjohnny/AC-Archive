@@ -186,6 +186,7 @@
 | [apcs 邏輯運算子 (Logic Operators).cpp](https://syesjohnny.github.io/AC-Archive/#emxuk72y7q2hy) | [ZeroJudge c461](https://zerojudge.tw/ShowProblem?problemid=c461) | 已完成 | python | [zerojudge/c461 (2).py](zerojudge/c461%20%282%29.py) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | 原始解法 | [zerojudge/c462.cpp](zerojudge/c462.cpp) |
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | python | [zerojudge/c462 (2).py](zerojudge/c462%20%282%29.py) |
+| [去蟲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52553130583) | [ZeroJudge c508](https://zerojudge.tw/ShowProblem?problemid=c508) | 已完成 | 原始解法 | [zerojudge/c508.cpp](zerojudge/c508.cpp) |
 | [Bert 爬樓梯.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52513765856) | [ZeroJudge c547](https://zerojudge.tw/ShowProblem?problemid=c547) | 已完成 | 原始解法 | [zerojudge/c547.cpp](zerojudge/c547.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | python | [zerojudge/c636 (2).py](zerojudge/c636%20%282%29.py) |
@@ -533,6 +534,13 @@ stringstream可以用來分割空格資料
 **心得**
 
 跟d507差不多
+
+### 去蟲.cpp
+
+**心得**
+
+auto配合for列印出vector set
+利用set單一性和greater函數直接秒殺
 
 ### 十二生肖 (延伸)
 

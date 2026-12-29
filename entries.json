@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52553130583",
+      "title": "去蟲.cpp",
+      "filename": "去蟲.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,k;\t\n\tcin>>a;\n\tvector<int> b;\n\tset<int,greater<int>> c;\n\tfor(int i=0;i<a;i++){\n\t\tcin>>k;\n\t\tb.push_back(k);\n\t\tc.insert(k);\n\t}\n\tsort(b.begin(),b.end());\n\tfor(auto x:b){\n\t\tcout<<x<<\" \";\n\t}\n\tcout<<\"\\n\";\n\tfor(auto x:c){\n\t\tcout<<x<<\" \";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c508",
+      "notes": "auto配合for列印出vector set\n利用set單一性和greater函數直接秒殺",
+      "created": 1798558286887,
+      "updated": 1798558286887
+    },
+    {
       "id": "eapi52550864114",
       "title": "電腦教室的傑克.cpp",
       "filename": "電腦教室的傑克.cpp",
