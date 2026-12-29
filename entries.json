@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52510258268",
+      "title": "成為出題者(fr).cpp",
+      "filename": "成為出題者(fr).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcout<<\"我要成為出題者\";\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q860",
+      "notes": "",
+      "created": 1798543480493,
+      "updated": 1798543480493
+    },
+    {
       "id": "eapi52509873733",
       "title": "快樂學幾何.cpp",
       "filename": "快樂學幾何.cpp",
