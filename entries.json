@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52525646263",
+      "title": "清朝年號轉換.cpp",
+      "filename": "清朝年號轉換.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    map<string,int> qing={\n        {\"ShunZhi\",1644},\n        {\"KangXi\",1662},\n        {\"YongZheng\",1723},\n        {\"QianLong\",1736},\n        {\"JiaQing\",1796},\n        {\"DaoGuang\",1821},\n        {\"XianFeng\",1851},\n        {\"TongZhi\",1862},\n        {\"GuangXu\",1875},\n        {\"XuanTong\",1909}\n    };\n    string e;\n    int year;\n    cin>>e>>year;\n    cout<<qing[e]+year-1;\n}\n",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=k863",
+      "notes": "",
+      "created": 1798549132042,
+      "updated": 1798549132042
+    },
+    {
       "id": "eapi52518949095",
       "title": "COVID-101.cpp",
       "filename": "COVID-101.cpp",
