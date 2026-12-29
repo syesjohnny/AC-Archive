@@ -8,7 +8,13 @@
       "lang": "cpp",
       "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\tcin>>a;\n\twhile(!a.empty()) {\n\t\tcout<<a<<\"\\n\";\n        a.pop_back();\n    }\n}",
       "solutionName": "原始解法",
-      "solutions": [],
+      "solutions": [
+        {
+          "solutionName": "數學解",
+          "lang": "cpp",
+          "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n\tcin>>a;\n\twhile(a>0) {\n\t\tcout<<a<<\"\\n\";\n        a/=10;\n    }\n}"
+        }
+      ],
       "pinned": false,
       "review": false,
       "status": "done",
@@ -17,7 +23,7 @@
       "source": "https://zerojudge.tw/ShowProblem?problemid=d570",
       "notes": "",
       "created": 1798556365954,
-      "updated": 1798556365954
+      "updated": 1798556423193
     },
     {
       "id": "eapi52546429076",
