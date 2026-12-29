@@ -130,12 +130,14 @@
       "pinned": false,
       "review": false,
       "status": "done",
-      "tags": [],
+      "tags": [
+        "數學"
+      ],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=r001",
       "notes": "$2i^2 + i$ 即可得到第 $i$ 行第 $1$ 個數",
       "created": 1798545714892,
-      "updated": 1798545714892
+      "updated": 1798555522291
     },
     {
       "id": "eapi52513765856",
