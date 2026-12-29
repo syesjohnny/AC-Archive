@@ -188,6 +188,7 @@
 | [apcs 交錯字串 (Alternating Strings).cpp](https://syesjohnny.github.io/AC-Archive/#emxukgq0m9p29) | [ZeroJudge c462](https://zerojudge.tw/ShowProblem?problemid=c462) | 未完成 | python | [zerojudge/c462 (2).py](zerojudge/c462%20%282%29.py) |
 | [去蟲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52553130583) | [ZeroJudge c508](https://zerojudge.tw/ShowProblem?problemid=c508) | 已完成 | 原始解法 | [zerojudge/c508.cpp](zerojudge/c508.cpp) |
 | [Bert 爬樓梯.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52513765856) | [ZeroJudge c547](https://zerojudge.tw/ShowProblem?problemid=c547) | 已完成 | 原始解法 | [zerojudge/c547.cpp](zerojudge/c547.cpp) |
+| [Puyu 愛數論.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52554511570) | [ZeroJudge c562](https://zerojudge.tw/ShowProblem?problemid=c562) | 已完成 | 原始解法 | [zerojudge/c562.cpp](zerojudge/c562.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | 原始解法 | [zerojudge/c636.cpp](zerojudge/c636.cpp) |
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | python | [zerojudge/c636 (2).py](zerojudge/c636%20%282%29.py) |
 | [連接詞.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51960041499) | [ZeroJudge c659](https://zerojudge.tw/ShowProblem?problemid=c659) | 已完成 | 原始解法 | [zerojudge/c659.cpp](zerojudge/c659.cpp) |
@@ -541,6 +542,14 @@ stringstream可以用來分割空格資料
 
 auto配合for列印出vector set
 利用set單一性和greater函數直接秒殺
+
+### Puyu 愛數論.cpp
+
+**心得**
+
+看數字多少洞
+$0, 6, 9 \rightarrow 1個$
+$8 \rightarrow 2個$
 
 ### 十二生肖 (延伸)
 

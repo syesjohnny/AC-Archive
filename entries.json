@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52554511570",
+      "title": "Puyu 愛數論.cpp",
+      "filename": "Puyu 愛數論.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\t\n\twhile(cin>>a){\n\t\tint counter=0;\n\t\tfor(int i=0;i<a.size();i++){\n\t\t\tif(a[i]=='0'||a[i]=='6'||a[i]=='9')counter+=1;\n\t\t\tif(a[i]=='8')counter+=2;\n\t\t}\n\t\tcout<<counter<<\"\\n\";\n\t}\n\t\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c562",
+      "notes": "看數字多少洞\n$0, 6, 9 \\rightarrow 1個$\n$8 \\rightarrow 2個$",
+      "created": 1798558727653,
+      "updated": 1798558727653
+    },
+    {
       "id": "eapi52553130583",
       "title": "去蟲.cpp",
       "filename": "去蟲.cpp",
