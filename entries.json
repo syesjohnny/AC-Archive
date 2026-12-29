@@ -15,9 +15,9 @@
       "tags": [],
       "issues": "",
       "source": "https://zerojudge.tw/ShowProblem?problemid=q881",
-      "notes": "直接用爆的\n$$\n\\begin{aligned}\n\\text{面積} &= \\frac{1}{2} \\begin{vmatrix} 0 & b+a & b & 0 \\\\ 0 & a & b & 0 \\end{vmatrix} \\\\\n&= \\frac{b^2 + ab - ab}{2} \\\\\n&= \\frac{a^2}{2}\n\\end{aligned}\n$$",
+      "notes": "直接用爆的\n$$\n\\begin{aligned}\n\\text{面積} &= \\frac{1}{2} \\begin{vmatrix} 0 & b+a & b & 0 \\\\ 0 & a & b & 0 \\end{vmatrix} \\\\\n&= \\frac{b^2 + ab - ab}{2} \\\\\n&= \\frac{b^2}{2}\n\\end{aligned}\n$$",
       "created": 1798546018950,
-      "updated": 1798546067285
+      "updated": 1798546072246
     },
     {
       "id": "eapi52516200346",
