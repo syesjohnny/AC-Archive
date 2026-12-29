@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52550864114",
+      "title": "電腦教室的傑克.cpp",
+      "filename": "電腦教室的傑克.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,m,n;\n\tcin>>a;\n\twhile(a--){\n\t\tcin>>m>>n;\n\t\tint yee=100-abs(m+n);\n\t\tif(0<yee&&yee<=30){\n\t\t\tcout<<\"sad!\";\n\t\t}else if(yee>30&&yee<=60){\n\t\t\tcout<<\"hmm~~\";\n\t\t}else if(yee>60&&yee<100){\n\t\t\tcout<<\"Happyyummy\";\n\t\t}else{\n\t\t\tcout<<\"evil!!\";\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b884",
+      "notes": "",
+      "created": 1798557570778,
+      "updated": 1798557570778
+    },
+    {
       "id": "eapi52549132750",
       "title": "頸美椰子樹.cpp",
       "filename": "頸美椰子樹.cpp",

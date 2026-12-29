@@ -161,6 +161,7 @@
 | [牛仔(ㄗˇ)很忙.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52545438282) | [ZeroJudge b758](https://zerojudge.tw/ShowProblem?problemid=b758) | 已完成 | 原始解法 | [zerojudge/b758.cpp](zerojudge/b758.cpp) |
 | [我明明就有說過= =.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52545961811) | [ZeroJudge b759](https://zerojudge.tw/ShowProblem?problemid=b759) | 已完成 | 原始解法 | [zerojudge/b759.cpp](zerojudge/b759.cpp) |
 | [我是電視迷.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961154618) | [ZeroJudge b877](https://zerojudge.tw/ShowProblem?problemid=b877) | 已完成 | 原始解法 | [zerojudge/b877.cpp](zerojudge/b877.cpp) |
+| [電腦教室的傑克.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52550864114) | [ZeroJudge b884](https://zerojudge.tw/ShowProblem?problemid=b884) | 已完成 | 原始解法 | [zerojudge/b884.cpp](zerojudge/b884.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | 原始解法 | [zerojudge/b964.cpp](zerojudge/b964.cpp) |
 | [1. 成績指標.cpp](https://syesjohnny.github.io/AC-Archive/#emxujyyop8y58) | [ZeroJudge b964](https://zerojudge.tw/ShowProblem?problemid=b964) | 已完成 | python | [zerojudge/b964 (2).py](zerojudge/b964%20%282%29.py) |
 | [hello, everyone.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51771589612) | [ZeroJudge b969](https://zerojudge.tw/ShowProblem?problemid=b969) | 已完成（需要複習） | 原始解法 | [zerojudge/b969.cpp](zerojudge/b969.cpp) |
