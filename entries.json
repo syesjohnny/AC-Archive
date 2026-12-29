@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52513765856",
+      "title": "Bert 爬樓梯.cpp",
+      "filename": "Bert 爬樓梯.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n\tios::sync_with_stdio(0);\n    cin.tie(0);\n    long long d[10000];\n    d[1]=1;d[2]=2;\n    for(int i=3;i<=10000;i++){\n    \td[i]=(d[i-1]+d[i-2])%1000000007;\n\t}\n\tint k;\n    while(cin>>k){\n    \tcout<<d[k]<<\"\\n\";\n\t}\n    \n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c547",
+      "notes": "",
+      "created": 1798544787467,
+      "updated": 1798544787467
+    },
+    {
       "id": "eapi52511719474",
       "title": "矩陣的翻轉 (單筆測資版).cpp",
       "filename": "矩陣的翻轉 (單筆測資版).cpp",
