@@ -188,6 +188,7 @@
 | [十二生肖 (延伸)](https://syesjohnny.github.io/AC-Archive/#emxui9cjila25) | [ZeroJudge c636](https://zerojudge.tw/ShowProblem?problemid=c636) | 已完成（需要複習） | python | [zerojudge/c636 (2).py](zerojudge/c636%20%282%29.py) |
 | [連接詞.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51960041499) | [ZeroJudge c659](https://zerojudge.tw/ShowProblem?problemid=c659) | 已完成 | 原始解法 | [zerojudge/c659.cpp](zerojudge/c659.cpp) |
 | [K-I-S-S-I-N-G (一行版).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52031068270) | [ZeroJudge c726](https://zerojudge.tw/ShowProblem?problemid=c726) | 已完成 | 原始解法 | [zerojudge/c726.cpp](zerojudge/c726.cpp) |
+| [蝸牛老師的點名單 (懶憜篇).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52546429076) | [ZeroJudge c760](https://zerojudge.tw/ShowProblem?problemid=c760) | 已完成 | 原始解法 | [zerojudge/c760.cpp](zerojudge/c760.cpp) |
 | [盈數、虧數和完全數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52033785931) | [ZeroJudge d010](https://zerojudge.tw/ShowProblem?problemid=d010) | 已完成 | 原始解法 | [zerojudge/d010.cpp](zerojudge/d010.cpp) |
 | [字串讀取練習.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123246515) | [ZeroJudge d018](https://zerojudge.tw/ShowProblem?problemid=d018) | 已完成 | 原始解法 | [zerojudge/d018.cpp](zerojudge/d018.cpp) |
 | [文文採西瓜.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52042177703) | [ZeroJudge d046](https://zerojudge.tw/ShowProblem?problemid=d046) | 已完成 | 原始解法 | [zerojudge/d046.cpp](zerojudge/d046.cpp) |

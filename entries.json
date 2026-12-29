@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52546429076",
+      "title": "蝸牛老師的點名單 (懶憜篇).cpp",
+      "filename": "蝸牛老師的點名單 (懶憜篇).cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a;\n\twhile(cin>>a){\n\t\ta[0]=a[0]-32;\n\t\tcout<<a<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c760",
+      "notes": "",
+      "created": 1798556152492,
+      "updated": 1798556152492
+    },
+    {
       "id": "eapi52545961811",
       "title": "我明明就有說過= =.cpp",
       "filename": "我明明就有說過= =.cpp",
