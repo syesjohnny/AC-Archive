@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52509873733",
+      "title": "快樂學幾何.cpp",
+      "filename": "快樂學幾何.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a,b,c;\n\twhile(cin>>a>>b>>c){\n\t\tcout<<a+b+c<<\"\\n\";\n\t}\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q853",
+      "notes": "",
+      "created": 1798543340892,
+      "updated": 1798543340892
+    },
+    {
       "id": "eapi52505925578",
       "title": "_421_循環.cpp",
       "filename": "_421_循環.cpp",
