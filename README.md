@@ -632,7 +632,7 @@ python 這裡寫起來方便多了
 
 **心得**
 
-直接用爆的
+直接用ㄗㄨ爆的
 $$
 \begin{aligned}
 \text{面積} &= \frac{1}{2} \begin{vmatrix} 0 & b+a & b & 0 \\ 0 & a & b & 0 \end{vmatrix} \\
