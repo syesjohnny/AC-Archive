@@ -157,6 +157,7 @@
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | 原始解法 | [zerojudge/b558.cpp](zerojudge/b558.cpp) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#emxykpwg2m8dg) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | python | [zerojudge/b558 (2).py](zerojudge/b558%20%282%29.py) |
 | [求數列第 n 項.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52544440622) | [ZeroJudge b558](https://zerojudge.tw/ShowProblem?problemid=b558) | 已完成 | 原始解法 | [zerojudge/b558 (2).cpp](zerojudge/b558%20%282%29.cpp) |
+| [頸美椰子樹.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52549132750) | [ZeroJudge b757](https://zerojudge.tw/ShowProblem?problemid=b757) | 已完成 | 原始解法 | [zerojudge/b757.cpp](zerojudge/b757.cpp) |
 | [牛仔(ㄗˇ)很忙.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52545438282) | [ZeroJudge b758](https://zerojudge.tw/ShowProblem?problemid=b758) | 已完成 | 原始解法 | [zerojudge/b758.cpp](zerojudge/b758.cpp) |
 | [我明明就有說過= =.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52545961811) | [ZeroJudge b759](https://zerojudge.tw/ShowProblem?problemid=b759) | 已完成 | 原始解法 | [zerojudge/b759.cpp](zerojudge/b759.cpp) |
 | [我是電視迷.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51961154618) | [ZeroJudge b877](https://zerojudge.tw/ShowProblem?problemid=b877) | 已完成 | 原始解法 | [zerojudge/b877.cpp](zerojudge/b877.cpp) |

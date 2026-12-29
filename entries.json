@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52549132750",
+      "title": "頸美椰子樹.cpp",
+      "filename": "頸美椰子樹.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tcin.sync_with_stdio(0);\n    cin.tie(0);\n    double n;\n    while(cin>>n){\n    \tcout<<(n*9)/5+32<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=b757",
+      "notes": "",
+      "created": 1798557024532,
+      "updated": 1798557024532
+    },
+    {
       "id": "eapi52548882358",
       "title": "NOIP2011 1.数字反转.cpp",
       "filename": "NOIP2011 1.数字反转.cpp",
