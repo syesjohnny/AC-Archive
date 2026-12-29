@@ -251,6 +251,7 @@
 | [快樂學幾何.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52509873733) | [ZeroJudge q853](https://zerojudge.tw/ShowProblem?problemid=q853) | 已完成 | 原始解法 | [zerojudge/q853.cpp](zerojudge/q853.cpp) |
 | [I love Fortnite 1.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51783994088) | [ZeroJudge q859](https://zerojudge.tw/ShowProblem?problemid=q859) | 已完成 | 原始解法 | [zerojudge/q859.cpp](zerojudge/q859.cpp) |
 | [成為出題者(fr).cpp](https://syesjohnny.github.io/AC-Archive/#eapi52510258268) | [ZeroJudge q860](https://zerojudge.tw/ShowProblem?problemid=q860) | 已完成 | 原始解法 | [zerojudge/q860.cpp](zerojudge/q860.cpp) |
+| [快樂學幾何2.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52517006998) | [ZeroJudge q881](https://zerojudge.tw/ShowProblem?problemid=q881) | 已完成 | 原始解法 | [zerojudge/q881.cpp](zerojudge/q881.cpp) |
 | [數學好好玩1.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52516200346) | [ZeroJudge r001](https://zerojudge.tw/ShowProblem?problemid=r001) | 已完成 | 原始解法 | [zerojudge/r001.cpp](zerojudge/r001.cpp) |
 | [3. 猜拳.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52092574763) | [ZeroJudge r939](https://zerojudge.tw/ShowProblem?problemid=r939) | 已完成 | 原始解法 | [zerojudge/r939.cpp](zerojudge/r939.cpp) |
 | [第四個因數.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51774999347) | [ZeroJudge s137](https://zerojudge.tw/ShowProblem?problemid=s137) | 已完成 | 原始解法 | [zerojudge/s137.cpp](zerojudge/s137.cpp) |

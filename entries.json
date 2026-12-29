@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52517006998",
+      "title": "快樂學幾何2.cpp",
+      "filename": "快樂學幾何2.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main(){\n\tint a,b;\n\twhile(cin>>a>>b){\n\t\tcout<<b*b/2<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=q881",
+      "notes": "",
+      "created": 1798546018950,
+      "updated": 1798546018950
+    },
+    {
       "id": "eapi52516200346",
       "title": "數學好好玩1.cpp",
       "filename": "數學好好玩1.cpp",
