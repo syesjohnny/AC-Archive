@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52784442750",
+      "title": "矩形对角线.cpp",
+      "filename": "矩形对角线.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a;\n\twhile(cin>>a){\n\t\tcout<<a/2*2<<\"\\n\";\n\t}\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d277",
+      "notes": "$2 \\lfloor \\frac{x}{2} \\rfloor$",
+      "created": 1798645689895,
+      "updated": 1798645689895
+    },
+    {
       "id": "eapi52781640807",
       "title": "BMI 計算.cpp",
       "filename": "BMI 計算.cpp",

@@ -203,6 +203,7 @@
 | [Compressed String.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52502850454) | [ZeroJudge d139](https://zerojudge.tw/ShowProblem?problemid=d139) | 已完成 | 原始解法 | [zerojudge/d139.cpp](zerojudge/d139.cpp) |
 | [矩形之內接三角形面積.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51709704245) | [ZeroJudge d199](https://zerojudge.tw/ShowProblem?problemid=d199) | 已完成 | 原始解法 | [zerojudge/d199.cpp](zerojudge/d199.cpp) |
 | [東東爬階梯.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52122335034) | [ZeroJudge d212](https://zerojudge.tw/ShowProblem?problemid=d212) | 已完成 | 原始解法 | [zerojudge/d212.cpp](zerojudge/d212.cpp) |
+| [矩形对角线.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52784442750) | [ZeroJudge d277](https://zerojudge.tw/ShowProblem?problemid=d277) | 已完成 | 原始解法 | [zerojudge/d277.cpp](zerojudge/d277.cpp) |
 | [0 與 1 的遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123913363) | [ZeroJudge d471](https://zerojudge.tw/ShowProblem?problemid=d471) | 已完成 | 原始解法 | [zerojudge/d471.cpp](zerojudge/d471.cpp) |
 | [0 與 1 的遊戲.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52123913363) | [ZeroJudge d471](https://zerojudge.tw/ShowProblem?problemid=d471) | 已完成 | python | [zerojudge/d471 (2).py](zerojudge/d471%20%282%29.py) |
 | [共同的數 - 簡易版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51970027982) | [ZeroJudge d478](https://zerojudge.tw/ShowProblem?problemid=d478) | 已完成 | 原始解法 | [zerojudge/d478.cpp](zerojudge/d478.cpp) |
@@ -567,6 +568,12 @@ $8 \rightarrow 2個$
 **問題**
 
 Python 解法需要使用 `sys.set_int_max_str_digits(0)`，解除 Python 預設的整數轉字串長度限制。
+
+### 矩形对角线.cpp
+
+**心得**
+
+$2 \lfloor \frac{x}{2} \rfloor$
 
 ### 0 與 1 的遊戲.cpp
 
