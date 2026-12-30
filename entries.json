@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52772468470",
+      "title": "微分入門課.cpp",
+      "filename": "微分入門課.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(0);cin.tie(0);\n\tint a;\n\twhile(cin>>a){\n\t\tif(a==1)cout<<\"0\";\n\t\twhile(a--){\n\t\t\tint k;\n\t\t\tcin>>k;\n\t\t\tif(a!=0)cout<<a*k<<\" \";\n\t\t}\n\t\tcout<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "忘記a=1要直接輸出0...",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=e273",
+      "notes": "",
+      "created": 1798641711780,
+      "updated": 1798641711780
+    },
+    {
       "id": "eapi52769837523",
       "title": "Add Digits - 面試題.cpp",
       "filename": "Add Digits - 面試題.cpp",

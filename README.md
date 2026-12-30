@@ -216,6 +216,7 @@
 | [一、連續元素的和.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52043097690) | [ZeroJudge d784](https://zerojudge.tw/ShowProblem?problemid=d784) | 已完成 | 原始解法 | [zerojudge/d784.cpp](zerojudge/d784.cpp) |
 | [三、平均值.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52042705180) | [ZeroJudge d786](https://zerojudge.tw/ShowProblem?problemid=d786) | 已完成 | 原始解法 | [zerojudge/d786.cpp](zerojudge/d786.cpp) |
 | [文意字彙.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52547703239) | [ZeroJudge e051](https://zerojudge.tw/ShowProblem?problemid=e051) | 已完成 | 原始解法 | [zerojudge/e051.cpp](zerojudge/e051.cpp) |
+| [微分入門課.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52772468470) | [ZeroJudge e273](https://zerojudge.tw/ShowProblem?problemid=e273) | 已完成 | 原始解法 | [zerojudge/e273.cpp](zerojudge/e273.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
 | [Add Digits - 面試題.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52769837523) | [ZeroJudge e345](https://zerojudge.tw/ShowProblem?problemid=e345) | 已完成 | 原始解法 | [zerojudge/e345.cpp](zerojudge/e345.cpp) |
@@ -596,6 +597,12 @@ set結束
 **心得**
 
 用雙層vector自動排序
+
+### 微分入門課.cpp
+
+**問題**
+
+忘記a=1要直接輸出0...
 
 ### Add Digits - 面試題.cpp
 
