@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52769837523",
+      "title": "Add Digits - 面試題.cpp",
+      "filename": "Add Digits - 面試題.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tint a;\n\twhile(cin>>a){\n\t\tcout<<a%9+9*(a%9==0)*(a!=0)<<\"\\n\";\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=e345",
+      "notes": "數根公式\n$$\\text{dr}(a) = \\begin{cases} \n0, & \\text{if } a = 0 \\\\ \n9, & \\text{if } a \\equiv 0 \\pmod 9 \\text{ and } a \\neq 0 \\\\ \na \\bmod 9, & \\text{otherwise} \n\\end{cases}$$\n",
+      "created": 1798640820331,
+      "updated": 1798640820331
+    },
+    {
       "id": "eapi52554511570",
       "title": "Puyu 愛數論.cpp",
       "filename": "Puyu 愛數論.cpp",

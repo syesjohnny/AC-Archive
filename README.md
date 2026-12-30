@@ -218,6 +218,7 @@
 | [文意字彙.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52547703239) | [ZeroJudge e051](https://zerojudge.tw/ShowProblem?problemid=e051) | 已完成 | 原始解法 | [zerojudge/e051.cpp](zerojudge/e051.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
+| [Add Digits - 面試題.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52769837523) | [ZeroJudge e345](https://zerojudge.tw/ShowProblem?problemid=e345) | 已完成 | 原始解法 | [zerojudge/e345.cpp](zerojudge/e345.cpp) |
 | [我是優質學生.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51968327228) | [ZeroJudge e484](https://zerojudge.tw/ShowProblem?problemid=e484) | 已完成 | 原始解法 | [zerojudge/e484.cpp](zerojudge/e484.cpp) |
 | [把單字拼出來.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51967243705) | [ZeroJudge f017](https://zerojudge.tw/ShowProblem?problemid=f017) | 已完成 | 原始解法 | [zerojudge/f017.cpp](zerojudge/f017.cpp) |
 | [1. 小豪的回家作業 (Homework).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51966650734) | [ZeroJudge f043](https://zerojudge.tw/ShowProblem?problemid=f043) | 已完成 | 原始解法 | [zerojudge/f043.cpp](zerojudge/f043.cpp) |
@@ -595,6 +596,17 @@ set結束
 **心得**
 
 用雙層vector自動排序
+
+### Add Digits - 面試題.cpp
+
+**心得**
+
+數根公式
+$$\text{dr}(a) = \begin{cases} 
+0, & \text{if } a = 0 \\ 
+9, & \text{if } a \equiv 0 \pmod 9 \text{ and } a \neq 0 \\ 
+a \bmod 9, & \text{otherwise} 
+\end{cases}$$
 
 ### 社團點點名.cpp
 
