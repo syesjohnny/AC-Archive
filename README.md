@@ -230,6 +230,7 @@
 | [1. 人力分配.cpp](https://syesjohnny.github.io/AC-Archive/#emxukjj7yo5e1) | [ZeroJudge f312](https://zerojudge.tw/ShowProblem?problemid=f312) | 已完成 | 原始解法 | [zerojudge/f312.cpp](zerojudge/f312.cpp) |
 | [新手練習題—陣列.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51786494400) | [ZeroJudge f345](https://zerojudge.tw/ShowProblem?problemid=f345) | 已完成 | 原始解法 | [zerojudge/f345.cpp](zerojudge/f345.cpp) |
 | [接觸不良的空白鍵.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51787063204) | [ZeroJudge f351](https://zerojudge.tw/ShowProblem?problemid=f351) | 已完成 | 原始解法 | [zerojudge/f351.cpp](zerojudge/f351.cpp) |
+| [連接字詞.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52776540080) | [ZeroJudge f701](https://zerojudge.tw/ShowProblem?problemid=f701) | 已完成 | 原始解法 | [zerojudge/f701.cpp](zerojudge/f701.cpp) |
 | [我只是個輸出。.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51784342664) | [ZeroJudge f775](https://zerojudge.tw/ShowProblem?problemid=f775) | 已完成 | 原始解法 | [zerojudge/f775.cpp](zerojudge/f775.cpp) |
 | [Is CIA Today_.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51780821671) | [ZeroJudge f925](https://zerojudge.tw/ShowProblem?problemid=f925) | 已完成 | 原始解法 | [zerojudge/f925.cpp](zerojudge/f925.cpp) |
 | [1. 七言對聯.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52321322319) | [ZeroJudge g275](https://zerojudge.tw/ShowProblem?problemid=g275) | 已完成 | 原始解法 | [zerojudge/g275.cpp](zerojudge/g275.cpp) |

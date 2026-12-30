@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52776540080",
+      "title": "連接字詞.cpp",
+      "filename": "連接字詞.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tstring a,b,k;\n\tgetline(cin,a);getline(cin,b);\n\tstringstream ss(a);\n\tbool first=true;\n\twhile(ss>>k){\n\t\tif(!first)cout<<b<<\" \";\n\t\tfirst=false;\n\t\tcout<<k<<\" \";\n\t}\n\t\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f701",
+      "notes": "",
+      "created": 1798643093695,
+      "updated": 1798643093695
+    },
+    {
       "id": "eapi52772468470",
       "title": "微分入門課.cpp",
       "filename": "微分入門課.cpp",
