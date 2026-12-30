@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52780114501",
+      "title": "抽籤.cpp",
+      "filename": "抽籤.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tlong long a,s=0,c=0;\n\twhile(cin>>a){\n\t\ts+=a;\n\t\tc++;\n\t}\n\tcout<<s%c+c*(s%c==0);\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=f717",
+      "notes": "",
+      "created": 1798644253321,
+      "updated": 1798644253321
+    },
+    {
       "id": "eapi52776540080",
       "title": "連接字詞.cpp",
       "filename": "連接字詞.cpp",
