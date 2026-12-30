@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi52781640807",
+      "title": "BMI 計算.cpp",
+      "filename": "BMI 計算.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tdouble a,b;\n\tcin>>a>>b;\n\tcout<<fixed<<setprecision(1)<<a/b/b;\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=e343",
+      "notes": "",
+      "created": 1798644754091,
+      "updated": 1798644754091
+    },
+    {
       "id": "eapi52780114501",
       "title": "抽籤.cpp",
       "filename": "抽籤.cpp",

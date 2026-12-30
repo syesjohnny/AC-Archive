@@ -219,6 +219,7 @@
 | [微分入門課.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52772468470) | [ZeroJudge e273](https://zerojudge.tw/ShowProblem?problemid=e273) | 已完成 | 原始解法 | [zerojudge/e273.cpp](zerojudge/e273.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | 原始解法 | [zerojudge/e283.cpp](zerojudge/e283.cpp) |
 | [APCS 類似題 - 小崴的特殊編碼.cpp](https://syesjohnny.github.io/AC-Archive/#emxukhrl2e30d) | [ZeroJudge e283](https://zerojudge.tw/ShowProblem?problemid=e283) | 已完成 | python | [zerojudge/e283 (2).py](zerojudge/e283%20%282%29.py) |
+| [BMI 計算.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52781640807) | [ZeroJudge e343](https://zerojudge.tw/ShowProblem?problemid=e343) | 已完成 | 原始解法 | [zerojudge/e343.cpp](zerojudge/e343.cpp) |
 | [Add Digits - 面試題.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52769837523) | [ZeroJudge e345](https://zerojudge.tw/ShowProblem?problemid=e345) | 已完成 | 原始解法 | [zerojudge/e345.cpp](zerojudge/e345.cpp) |
 | [我是優質學生.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51968327228) | [ZeroJudge e484](https://zerojudge.tw/ShowProblem?problemid=e484) | 已完成 | 原始解法 | [zerojudge/e484.cpp](zerojudge/e484.cpp) |
 | [把單字拼出來.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51967243705) | [ZeroJudge f017](https://zerojudge.tw/ShowProblem?problemid=f017) | 已完成 | 原始解法 | [zerojudge/f017.cpp](zerojudge/f017.cpp) |
