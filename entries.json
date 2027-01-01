@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi53084341716",
+      "title": "山寨版磁力蜈蚣.cpp",
+      "filename": "山寨版磁力蜈蚣.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int a;\n    \n    while(cin>>a){\n        vector<int> v(a);\n        for(int i=0;i<a;i++){\n            cin>>v[i];\n        }\n        for(int i=0;i<a;i++){\n            for(auto x:v){\n                cout<<x<<\" \";\n            }\n            cout<<\"\\n\";\n            reverse(v.begin(),v.end());\n            v.pop_back();\n        }\n    }\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d562",
+      "notes": "",
+      "created": 1798775286205,
+      "updated": 1798775286205
+    },
+    {
       "id": "eapi52784442750",
       "title": "矩形对角线.cpp",
       "filename": "矩形对角线.cpp",
