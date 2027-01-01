@@ -212,6 +212,7 @@
 | [物件排序.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52318880146) | [ZeroJudge d550](https://zerojudge.tw/ShowProblem?problemid=d550) | 已完成 | 原始解法 | [zerojudge/d550.cpp](zerojudge/d550.cpp) |
 | [班號.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969261270) | [ZeroJudge d559](https://zerojudge.tw/ShowProblem?problemid=d559) | 已完成 | 原始解法 | [zerojudge/d559.cpp](zerojudge/d559.cpp) |
 | [山寨版磁力蜈蚣.cpp](https://syesjohnny.github.io/AC-Archive/#eapi53084341716) | [ZeroJudge d562](https://zerojudge.tw/ShowProblem?problemid=d562) | 已完成 | 原始解法 | [zerojudge/d562.cpp](zerojudge/d562.cpp) |
+| [等值首尾和.cpp](https://syesjohnny.github.io/AC-Archive/#eapi53097817310) | [ZeroJudge d563](https://zerojudge.tw/ShowProblem?problemid=d563) | 已完成 | 原始解法 | [zerojudge/d563.cpp](zerojudge/d563.cpp) |
 | [神龍見首不見尾.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52547061775) | [ZeroJudge d570](https://zerojudge.tw/ShowProblem?problemid=d570) | 已完成 | 原始解法 | [zerojudge/d570.cpp](zerojudge/d570.cpp) |
 | [神龍見首不見尾.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52547061775) | [ZeroJudge d570](https://zerojudge.tw/ShowProblem?problemid=d570) | 已完成 | 數學解 | [zerojudge/d570 (2).cpp](zerojudge/d570%20%282%29.cpp) |
 | [數字三角形.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51969101172) | [ZeroJudge d649](https://zerojudge.tw/ShowProblem?problemid=d649) | 已完成 | 原始解法 | [zerojudge/d649.cpp](zerojudge/d649.cpp) |

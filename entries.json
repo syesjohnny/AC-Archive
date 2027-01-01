@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi53097817310",
+      "title": "等值首尾和.cpp",
+      "filename": "等值首尾和.cpp",
+      "lang": "cpp",
+      "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n\tint a;\n\tcin>>a;\n\tvector<int> v(a); \n\tfor(int i=0;i<a;i++){\n\t\tcin>>v[i];\n\t}\n\tint ls=v[0],rs=v[a-1],s=0,li=0,ri=a-1;\n\twhile(li<a&&ri>-1){\n\t\tif(ls>rs){\n\t\t\tri--;\n\t\t\trs+=v[ri];\n\t\t}else if(ls<rs){\n\t\t\tli++;\n\t\t\tls+=v[li];\n\t\t}else{\n\t\t\ts++;li++;ri--;\n\t\t\trs+=v[ri];ls+=v[li];\n\t\t}\n\t}\n\tcout<<s;\n} ",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=d563",
+      "notes": "",
+      "created": 1798783269277,
+      "updated": 1798783269277
+    },
+    {
       "id": "eapi53084341716",
       "title": "山寨版磁力蜈蚣.cpp",
       "filename": "山寨版磁力蜈蚣.cpp",
