@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi53310474032",
+      "title": "00488 - Triangle Wave.cpp",
+      "filename": "00488 - Triangle Wave.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tios::sync_with_stdio(0);cin.tie(0);\n\tint a;\n\tcin>>a;\n\twhile(a--){\n\t\tint a,f;\n\t\tcin>>a>>f;\n\t\tfor(int i=0;i<f;i++){\n\t\t\tfor(int j=0;j<a;j++){\n\t\t\t\tfor(int k=0;k<j;k++){\n\t\t\t\t\tcout<<j;\n\t\t\t\t}\n\t\t\t\tcout<<\"\\n\";\n\t\t\t}\n\t\t\tfor(int j=a;j>0;j--){\n\t\t\t\tfor(int k=0;k<j;k++){\n\t\t\t\t\tcout<<j;\n\t\t\t\t}\n\t\t\t\tcout<<\"\\n\";\n\t\t\t}\n\t\t\tcout<<\"\\n\";\n\t\t}\n\t}\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c013",
+      "notes": "for套for套for已嚇哭",
+      "created": 1798900032030,
+      "updated": 1798900032030
+    },
+    {
       "id": "eapi53306236075",
       "title": "天干地支.cpp",
       "filename": "天干地支.cpp",

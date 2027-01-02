@@ -168,6 +168,7 @@
 | [hello, everyone.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51771589612) | [ZeroJudge b969](https://zerojudge.tw/ShowProblem?problemid=b969) | 已完成（需要複習） | python | [zerojudge/b969 (2).py](zerojudge/b969%20%282%29.py) |
 | [我不說髒話 (續).cpp](https://syesjohnny.github.io/AC-Archive/#eapi51767836069) | [ZeroJudge b970](https://zerojudge.tw/ShowProblem?problemid=b970) | 已完成 | 原始解法 | [zerojudge/b970.cpp](zerojudge/b970.cpp) |
 | [等差數列.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51769073267) | [ZeroJudge b971](https://zerojudge.tw/ShowProblem?problemid=b971) | 已完成 | 原始解法 | [zerojudge/b971.cpp](zerojudge/b971.cpp) |
+| [00488 - Triangle Wave.cpp](https://syesjohnny.github.io/AC-Archive/#eapi53310474032) | [ZeroJudge c013](https://zerojudge.tw/ShowProblem?problemid=c013) | 已完成 | 原始解法 | [zerojudge/c013.cpp](zerojudge/c013.cpp) |
 | [00514 - Rails.cpp](https://syesjohnny.github.io/AC-Archive/#emxudfg8kg5br) | [ZeroJudge c123](https://zerojudge.tw/ShowProblem?problemid=c123) | 已完成 | 原始解法 | [zerojudge/c123.cpp](zerojudge/c123.cpp) |
 | [盈虧互補 zerojudge版.cpp](https://syesjohnny.github.io/AC-Archive/#eapi52040159866) | [ZeroJudge c184](https://zerojudge.tw/ShowProblem?problemid=c184) | 已完成 | 原始解法 | [zerojudge/c184.cpp](zerojudge/c184.cpp) |
 | [Hey Jude.cpp](https://syesjohnny.github.io/AC-Archive/#eapi51957627877) | [ZeroJudge c185](https://zerojudge.tw/ShowProblem?problemid=c185) | 已完成 | 原始解法 | [zerojudge/c185.cpp](zerojudge/c185.cpp) |
@@ -538,6 +539,12 @@ stringstream可以用來分割空格資料
 一開始沒過
 後來發現公差<0時for迴圈會自己跳出
 還有int範圍太小所以有些結果是錯誤的
+
+### 00488 - Triangle Wave.cpp
+
+**心得**
+
+for套for套for已嚇哭
 
 ### APCS-2016-1029-1三角形辨別.cpp
 
