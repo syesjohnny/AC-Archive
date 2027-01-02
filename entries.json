@@ -2,6 +2,24 @@
   "version": 3,
   "entries": [
     {
+      "id": "eapi53306236075",
+      "title": "天干地支.cpp",
+      "filename": "天干地支.cpp",
+      "lang": "cpp",
+      "code": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n\tlong long n;\n    while(cin>>n)cout<<vector<string>{\"庚\",\"辛\",\"壬\",\"癸\",\"甲\",\"乙\",\"丙\",\"丁\",\"戊\",\"己\"}[n%10]<<vector<string>{\"申\",\"酉\",\"戌\",\"亥\",\"子\",\"丑\",\"寅\",\"卯\",\"辰\",\"巳\",\"午\",\"未\"}[n%12]<<\"\\n\";\n}",
+      "solutionName": "原始解法",
+      "solutions": [],
+      "pinned": false,
+      "review": false,
+      "status": "done",
+      "tags": [],
+      "issues": "",
+      "source": "https://zerojudge.tw/ShowProblem?problemid=c638",
+      "notes": "",
+      "created": 1798897795583,
+      "updated": 1798897795583
+    },
+    {
       "id": "eapi53097817310",
       "title": "等值首尾和.cpp",
       "filename": "等值首尾和.cpp",
